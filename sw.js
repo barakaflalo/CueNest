@@ -20,9 +20,9 @@
 })();
 
 /* CueNest service worker — network-first for pages (never a bare error), cache-first for files */
-const VERSION = 'cuenest-1.2.1';
+const VERSION = 'cuenest-2.0.0';
 const CORE = ['./', 'manifest.json', 'icon-192.png', 'icon-512.png', 'privacy_policy.html'];
-const ART = ["art/snk-cue.webp","art/snk-felt.webp","art/snk-wood.webp","art/tile-c3.webp","art/tile-p10.webp","art/tile-p14.webp","art/tile-p8.webp","art/tile-p9.webp","art/tile-pb.webp","art/tile-snk.webp","art/tile-snk6.webp"];
+const ART = ["art/snk-cue.webp","art/snk-felt.webp","art/snk-wood.webp","art/tile-c3.webp","art/tile-p10.webp","art/tile-p14.webp","art/tile-p8.webp","art/tile-p9.webp","art/tile-pb.webp","art/tile-snk.webp","art/tile-snk6.webp","cue3d.js","cast/av-01-happy.webp","cast/av-01-think.webp","cast/av-01-upset.webp","cast/av-01.webp","cast/av-02-happy.webp","cast/av-02-think.webp","cast/av-02-upset.webp","cast/av-02-wow.webp","cast/av-02.webp","cast/av-03-happy.webp","cast/av-03-think.webp","cast/av-03-upset.webp","cast/av-03-wow.webp","cast/av-03.webp","cast/av-04-happy.webp","cast/av-04-think.webp","cast/av-04-upset.webp","cast/av-04.webp","cast/av-05-happy.webp","cast/av-05-think.webp","cast/av-05-upset.webp","cast/av-05.webp","cast/av-06-happy.webp","cast/av-06-think.webp","cast/av-06-upset.webp","cast/av-06.webp","cast/av-07-happy.webp","cast/av-07-think.webp","cast/av-07-upset.webp","cast/av-07.webp","cast/av-08-happy.webp","cast/av-08-think.webp","cast/av-08-upset.webp","cast/av-08.webp","cast/av-09-happy.webp","cast/av-09-think.webp","cast/av-09-upset.webp","cast/av-09.webp","cast/av-10-happy.webp","cast/av-10-think.webp","cast/av-10-upset.webp","cast/av-10.webp","cast/av-11-happy.webp","cast/av-11-think.webp","cast/av-11-upset.webp","cast/av-11-wow.webp","cast/av-11.webp","cast/av-12-happy.webp","cast/av-12-think.webp","cast/av-12-upset.webp","cast/av-12.webp","room/club.webp"];
 const ROOT = new URL('./', self.registration.scope).pathname;
 self.addEventListener('install', e => { e.waitUntil(caches.open(VERSION).then(c => Promise.allSettled(CORE.concat(ART).map(u => c.add(u)))).then(() => self.skipWaiting())); });
 self.addEventListener('activate', e => { e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== VERSION).map(k => caches.delete(k)))).then(() => self.clients.claim())); });
