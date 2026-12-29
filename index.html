@@ -266,6 +266,42 @@ input.txt:focus{border-color:var(--acc)}
 .banner{top:calc(34px + var(--hud,52px) + env(safe-area-inset-top))}.banner .b{padding:7px 18px}.banner b{font-size:18px}
 .brand.gm .art img{-webkit-mask-image:linear-gradient(90deg,#000 84%,transparent),linear-gradient(180deg,#000 84%,transparent);-webkit-mask-composite:source-in;mask-composite:intersect}
 @media not all and (orientation:landscape) and (max-height:520px){.pc:has(.chips){flex-wrap:wrap;row-gap:3px}.pc .chips{flex:1 0 100%;flex-wrap:nowrap;justify-content:center;gap:1px;margin:0}}
+
+/* ---- 2.1: map, talk, home ---- */
+.tmap{position:absolute;left:6px;top:calc(36px + var(--hud,52px) + env(safe-area-inset-top));z-index:3;padding:0;border:2px solid rgba(255,255,255,.35);border-radius:9px;overflow:hidden;background:#000;box-shadow:0 4px 14px rgba(0,0,0,.6);line-height:0}
+#play.lefty .tmap{left:auto;right:6px}
+.say{position:absolute;right:58px;top:calc(44px + var(--hud,52px) + env(safe-area-inset-top));max-width:62%;padding:8px 14px;border-radius:16px 4px 16px 16px;background:#f6efdf;color:#20160c;font-weight:700;font-size:15px;line-height:1.25;opacity:0;transform:translateY(-6px);transition:opacity .2s,transform .2s;pointer-events:none;z-index:5;box-shadow:0 4px 14px rgba(0,0,0,.5)}
+.say.on{opacity:1;transform:none}
+.fpsb{left:auto;right:56px}
+.rvend{display:flex;align-items:center;gap:12px;justify-content:center;margin:4px 0 12px}.rvend .face{width:84px;height:84px;border:3px solid var(--acc)}.rvend p{margin:0;flex:1;background:#f6efdf;color:#20160c;border-radius:16px;padding:10px 14px;font-weight:700}
+@media (orientation:landscape) and (max-height:520px){.tmap{top:calc(12px + var(--hud,44px))}}
+
+#home .toprow{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:10px}
+.wordmark.sm{font-size:26px;line-height:1;margin:0}
+.hcard{position:relative;border-radius:22px;overflow:hidden;border:1px solid color-mix(in srgb,var(--acc) 55%,transparent);box-shadow:0 10px 30px rgba(0,0,0,.45);touch-action:pan-y;background:#0c1a12}
+.hcard>img{display:block;width:100%;aspect-ratio:38/33;object-fit:cover}
+.hcard .hin{position:absolute;left:0;right:0;bottom:0;padding:70px 16px 14px;text-align:center;background:linear-gradient(180deg,transparent,rgba(6,10,8,.72) 45%,rgba(6,10,8,.94));color:#fff}
+.hcard h2{margin:0;font-size:30px;line-height:1.1;text-shadow:0 2px 8px #000}.hcard p{margin:3px 0 10px;font-size:14px;color:#e8e2d2}
+.hplay{display:flex;flex-direction:column;align-items:center;gap:1px;width:100%;padding:11px;border:0;border-radius:18px;background:linear-gradient(180deg,var(--acc2,#ffd978),var(--acc));color:#1a1206;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.45);font-family:inherit}
+.hplay b{font-size:24px;line-height:1.1}.hplay small{font-size:13px;font-weight:700;opacity:.8}
+.hopt{margin-top:8px;padding:9px 18px;min-height:42px;border-radius:14px;border:1px solid rgba(255,255,255,.35);background:rgba(0,0,0,.35);color:#fff;font:700 14px/1 inherit;font-family:inherit;cursor:pointer}
+.har{position:absolute;top:26%;width:46px;height:58px;border:0;border-radius:14px;background:rgba(0,0,0,.38);color:#fff;font-size:34px;line-height:1;cursor:pointer;z-index:2}.har.pv{inset-inline-start:8px}.har.nx{inset-inline-end:8px}
+[dir=rtl] .har{transform:scaleX(-1)}
+.gstrip{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:12px 0}
+.gt{padding:6px 2px 7px;border-radius:15px;border:1px solid var(--line);background:var(--card);color:var(--ink,inherit);cursor:pointer;font:700 12px/1.15 inherit;font-family:inherit;min-width:0;display:flex;flex-direction:column;align-items:center;gap:4px}
+.gt img,.gt svg{width:100%;height:52px;object-fit:contain}.gt.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+@media (orientation:landscape) and (min-width:700px){.hcard>img{aspect-ratio:21/9}.gstrip{grid-template-columns:repeat(8,1fr)}.hcard .hin{padding-top:30px}}
+.hcard,.gstrip,#home .toprow,#home .week,#home .tools{flex-shrink:0}
+#home .me{display:flex;align-items:center;gap:8px;min-width:0;max-width:38%;padding:4px 12px 4px 4px;border-radius:26px;border:1px solid var(--line);background:var(--card);color:inherit;font-weight:700;font-size:15px;font-family:inherit;cursor:pointer}
+[dir=rtl] #home .me{padding:4px 4px 4px 12px}
+#home .me .av{width:44px;height:44px;flex:none}#home .me span:last-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.hcard>img{aspect-ratio:38/25;object-position:50% 62%}
+.hcard .hin{position:relative;margin-top:-46px;padding:20px 14px 14px;background:linear-gradient(180deg,transparent,rgba(8,14,10,.92) 34px)}
+.hcard h2{font-size:28px}.har{top:16%}
+.gt span{font-size:12.5px;font-weight:700;line-height:1.15}
+.hplay{background:linear-gradient(180deg,#ffd978,#e6b54a)}
+@media (max-width:380px){.wordmark.sm{font-size:22px}#home .me{max-width:40%;font-size:14px;gap:6px;padding-inline-end:10px}#home .me .av{width:38px;height:38px}}
+@media (orientation:landscape) and (min-width:560px){.hcard{display:grid;grid-template-columns:1.15fr 1fr}.hcard>img{aspect-ratio:auto;height:230px;object-position:50% 60%}.hcard .hin{margin:0;padding:12px 58px;display:flex;flex-direction:column;justify-content:center;background:none}.hopt{align-self:center}.har{top:calc(50% - 29px)}.gstrip{grid-template-columns:repeat(8,1fr)}}
 </style>
 </head>
 <body>
@@ -280,10 +316,98 @@ input.txt:focus{border-color:var(--acc)}
 <div id="album" class="sc"></div>
 <div id="about" class="sc"></div>
 <script>
-const ART_FILES = ["snk-cue","snk-felt","snk-wood","tile-c3","tile-p10","tile-p14","tile-p8","tile-p9","tile-pb","tile-snk","tile-snk6"];
+const ART_FILES = ["hero-c3","hero-p10","hero-p14","hero-p8","hero-p9","hero-pb","hero-snk","hero-snk6","snk-cue","snk-felt","snk-wood","tile-c3","tile-p10","tile-p14","tile-p8","tile-p9","tile-pb","tile-snk","tile-snk6"];
 /* ===== src/nestlink.js ===== */
 /* =====================================================================
-   NestLink 1.1 — AppNest online multiplayer module (WebRTC via PeerJS)
+   NestRelay 1.0 — a detour for NestLink when two phones cannot reach each
+   other directly (router isolation, carrier NAT). Small MQTT 3.1.1 client
+   over WebSocket; every payload is AES-GCM encrypted with a key made from
+   the room code. Connections look like PeerJS data connections:
+   { open, send(obj), on(event, fn), close() }.
+   ===================================================================== */
+const NestRelay = (() => {
+  const BROKERS = ['wss://broker.hivemq.com:8884/mqtt', 'wss://broker.emqx.io:8084/mqtt']   // best first (measured from Israel);
+  const te = new TextEncoder(), td = new TextDecoder();
+  const rid = () => Math.random().toString(36).slice(2, 12);
+  const str = s => { const b = te.encode(s); return [b.length >> 8, b.length & 255, ...b]; };
+  function packet(type, head, body) {
+    let n = head.length + (body ? body.length : 0); const len = [];
+    do { let d = n % 128; n = Math.floor(n / 128); if (n) d |= 128; len.push(d); } while (n);
+    const out = new Uint8Array(1 + len.length + head.length + (body ? body.length : 0));
+    out[0] = type; out.set(len, 1); out.set(head, 1 + len.length); if (body) out.set(body, 1 + len.length + head.length);
+    return out;
+  }
+  function line(url, topics, onMsg, onState) {           // one broker, kept alive
+    let ws = null, up = false, dead = false, ping = 0, retry = 0, buf = new Uint8Array(0), pong = 0;
+    const set = v => { if (up !== v) { up = v; onState(v); } };
+    function open() {
+      clearTimeout(retry); if (dead) return;
+      try { ws = new WebSocket(url, 'mqtt'); } catch (e) { retry = setTimeout(open, 4000); return; }
+      const me = ws; ws.binaryType = 'arraybuffer'; buf = new Uint8Array(0);
+      const giveUp = setTimeout(() => { if (me === ws && !up) me.close(); }, 9000);
+      ws.onopen = () => me.send(packet(0x10, [...str('MQTT'), 4, 2, 0, 60, ...str('nest' + rid() + rid())]));
+      ws.onmessage = e => { const a = new Uint8Array(e.data), b = new Uint8Array(buf.length + a.length); b.set(buf); b.set(a, buf.length); buf = b; parse(me); };
+      ws.onerror = () => {};
+      ws.onclose = () => { clearTimeout(giveUp); if (me !== ws) return; clearInterval(ping); ws = null; set(false); if (!dead) retry = setTimeout(open, 2000); };
+    }
+    function parse(me) {
+      for (;;) {
+        let n = 0, m = 1, i = 1; if (buf.length < 2) return;
+        for (;;) { if (i >= buf.length) return; const d = buf[i++]; n += (d & 127) * m; m *= 128; if (!(d & 128)) break; }
+        if (buf.length < i + n) return;
+        const t = buf[0] >> 4, b = buf.slice(i, i + n); buf = buf.slice(i + n);
+        if (t === 2) { if (b[1]) { me.close(); return; } me.send(packet(0x82, [0, 1, ...topics.flatMap(x => [...str(x), 0])])); }
+        else if (t === 9) { pong = Date.now(); clearInterval(ping); ping = setInterval(() => { if (Date.now() - pong > 45000) { me.close(); return; } try { me.send(new Uint8Array([0xc0, 0])); } catch (e) {} }, 15000); set(true); }
+        else if (t === 13) pong = Date.now();
+        else if (t === 3) { const l = b[0] << 8 | b[1]; onMsg(b.slice(2 + l)); }
+      }
+    }
+    open();
+    return {
+      get up() { return up; }, backed: () => !!ws && ws.bufferedAmount > 24000,
+      pub: (topic, body) => { if (up) try { ws.send(packet(0x30, str(topic), body)); } catch (e) {} },
+      kick: () => { if (dead) return; if (ws) { const w = ws; ws = null; clearInterval(ping); try { w.close(); } catch (e) {} set(false); } open(); },
+      stop: () => { dead = true; clearTimeout(retry); clearInterval(ping); if (ws) { const w = ws; ws = null; setTimeout(() => { try { w.close(); } catch (e) {} }, 150); } }
+    };
+  }
+  /* role 'host': onConn(conn) for every guest who asks in · role 'guest': onConn(conn) once the host has answered */
+  function create(o) {
+    const me = rid(), conns = {}, lines = []; let key = null, base = '', stopped = false, syn = 0, out = Promise.resolve(), inn = Promise.resolve();
+    const host = o.role === 'host';
+    function seal(ln, topic, m) {
+      out = out.then(async () => { const iv = crypto.getRandomValues(new Uint8Array(12)), c = new Uint8Array(await crypto.subtle.encrypt({ name: 'AES-GCM', iv }, key, te.encode(JSON.stringify(m)))), b = new Uint8Array(12 + c.length); b.set(iv); b.set(c, 12); ln.pub(topic, b); }).catch(() => {});
+    }
+    function conn(ln, other) {
+      const h = {}, c = { open: true, relay: true, peer: 'relay-' + other, ln, other, on: (k, f) => { (h[k] = h[k] || []).push(f); }, emit: (k, a) => (h[k] || []).forEach(f => f(a)),
+        send: d => { if (c.open) seal(ln, base + (host ? '/g/' + other : '/h'), { f: me, d }); }, backed: () => ln.backed(),
+        close: quiet => { if (!c.open) return; if (!quiet) seal(ln, base + (host ? '/g/' + other : '/h'), { f: me, x: 1 }); c.open = false; if (conns[other] === c) delete conns[other]; setTimeout(() => c.emit('close'), 0); } };
+      return c;
+    }
+    function got(ln, raw) {
+      inn = inn.then(async () => {
+        let m; try { m = JSON.parse(td.decode(await crypto.subtle.decrypt({ name: 'AES-GCM', iv: raw.slice(0, 12) }, key, raw.slice(12)))); } catch (e) { return; }
+        if (stopped || !m || !m.f) return; let c = conns[m.f];
+        if (m.s && host) { if (!c || !c.open || c.ln !== ln) { if (c) c.close(true); c = conns[m.f] = conn(ln, m.f); o.onConn(c); } seal(ln, base + '/g/' + m.f, { f: me, a: 1 }); return; }
+        if (m.a && !host) { if (!Object.keys(conns).length) { clearInterval(syn); c = conns[m.f] = conn(ln, m.f); o.onConn(c); } return; }
+        if (!c || c.ln !== ln) return;
+        if (m.x) { c.close(true); return; } if (m.d) c.emit('data', m.d);
+      });
+    }
+    function ask() { clearInterval(syn); let k = 0; const f = () => { if (stopped || Object.keys(conns).length) return; const n = k++, up = n < 4 ? lines.slice(0, 1).filter(l => l.up) : lines.filter(l => l.up); if (up.length) seal(up[Math.floor(n / 4) % up.length], base + '/h', { f: me, s: 1 }); }; f(); syn = setInterval(f, 1000); }
+    (async () => {
+      const dig = async s => new Uint8Array(await crypto.subtle.digest('SHA-256', te.encode(s)));
+      const id = await dig('nest-room|' + o.app + '|' + o.code), k = await dig('nest-key|' + o.app + '|' + o.code + '|' + o.app);
+      key = await crypto.subtle.importKey('raw', k, 'AES-GCM', false, ['encrypt', 'decrypt']); base = 'appnest/' + Array.from(id.slice(0, 16), x => x.toString(16).padStart(2, '0')).join('');
+      if (stopped) return;
+      (o.brokers || BROKERS).forEach(u => { const ln = line(u, [base + (host ? '/h' : '/g/' + me)], raw => got(ln, raw), v => { if (!v) for (const q in conns) if (conns[q].ln === ln) conns[q].close(true); if (o.onState) o.onState(); }); lines.push(ln); });
+      if (!host) ask();
+    })();
+    return { ask, wake: () => lines.forEach(l => l.kick()), get up() { return lines.some(l => l.up); }, stop: () => { for (const q in conns) conns[q].close(); clearInterval(syn); stopped = true; out.then(() => lines.forEach(l => l.stop())); } };
+  }
+  return { create };
+})();
+/* =====================================================================
+   NestLink 1.7 — AppNest online multiplayer module (WebRTC via PeerJS)
    One file, drop into any AppNest game. No server of our own:
    - a public PeerJS server only introduces the phones; game data, voice
      and voice messages then travel directly phone-to-phone.
@@ -299,6 +423,22 @@ const ART_FILES = ["snk-cue","snk-felt","snk-wood","tile-c3","tile-p10","tile-p1
         After a reconnect, if the other side already got more messages than we
         remember sending (we restored an older saved session), numbering continues
         after theirs instead of being silently ignored.
+   1.7: a voice message is confirmed by the other phone and sent again when it is not (onVoiceSent);
+        recording opens the microphone only while recording, so Android keeps the loudspeaker.
+   1.6: a failed voice call or a late 'peer-unavailable' no longer marks an open room as lost;
+        no PeerJS calls to friends who are on the relay.
+   1.5: over a relay the greeting is repeated until answered (one lost message used to leave
+        both sides waiting for ever).
+   1.4: opt.relay — when the phones cannot reach each other directly within a few seconds,
+        the room goes through NestRelay (encrypted). No live calls there: push-to-talk
+        is sent as a short voice message when the button is let go. api.relayed tells.
+   1.3: the room survives the host leaving the screen (sending the invite in WhatsApp!):
+        a lost line to the introduction server is not an error — we reconnect with the
+        same code and the same token, at once when the page is visible again. The code
+        never changes after it was shown. L.problem = null | 'nf' | 'slow' | 'net'.
+   1.2: a guest who reloads the page returns to the same seat.
+   1.2: fast(d) — live state for real-time games: goes out only on an open line, is not
+        numbered, stored or re-sent (onFast). Use send() for anything that must arrive.
    ===================================================================== */
 const NestLink = (() => {
   const CDNS = ['https://cdn.jsdelivr.net/npm/peerjs@1.5.5/dist/peerjs.min.js', 'https://unpkg.com/peerjs@1.5.5/dist/peerjs.min.js', 'https://cdnjs.cloudflare.com/ajax/libs/peerjs/1.5.5/peerjs.min.js'];
@@ -312,7 +452,7 @@ const NestLink = (() => {
   const unb64 = s => { const b = atob(s), a = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) a[i] = b.charCodeAt(i); return a; };
 
   function create(opt) {
-    const L = { status: 'off', lastErr: null, peer: null, conns: {}, retry: null, chunks: {}, calls: {}, audio: {}, mic: null, talking: false, openMic: false, rec: null, seen: {}, hb: {}, hbT: null };
+    const L = { status: 'off', lastErr: null, peer: null, conns: {}, retry: null, chunks: {}, calls: {}, audio: {}, mic: null, talking: false, openMic: false, rec: null, seen: {}, hb: {}, hbT: null, problem: null, fails: 0, idFails: 0, tried: 0, wanted: 0, hidden: 0, relay: null, since: 0, ptt: false };
     let S = null;                                         // the session — owned and persisted by the game
     const ev = (k, ...a) => { try { opt[k] && opt[k](...a); } catch (e) { console.error(e); } };
     const persist = () => ev('persist', S);
@@ -332,51 +472,92 @@ const NestLink = (() => {
 
     /* ---------- starting ---------- */
     async function start(session) {
-      close(true); S = session; persist();
+      close(true); S = session; if (!S.token) S.token = uid() + uid(); persist(); L.tried = L.since = Date.now(); if (isHost()) relayOn();
       L.hbT = setInterval(beat, 3000);                   // after close(), which clears it
       setStatus('connecting');
-      if (!(await loadPeer())) { setStatus('error', 'load'); return false; }
-      const peer = L.peer = new Peer(isHost() ? roomId(S.code) : undefined, peerOpts());
+      if (!(await loadPeer())) { if (!opt.relay || !S) { setStatus('error', 'load'); return false; } relayOn(); return true; }
+      if (S !== session) return false;
+      const peer = L.peer = new Peer(isHost() ? roomId(S.code) : undefined, Object.assign(peerOpts(), { token: S.token }));
       peer.on('open', id => {
+        L.fails = 0; L.idFails = 0; if (L.problem === 'net') L.problem = null;
         S.pid = id; if (isHost()) { const me = rosterEntry(0); if (me) { me.pid = id; me.online = true; } }
-        persist(); setStatus(isHost() ? 'waiting' : 'connecting'); if (!isHost()) connectHost();
+        persist(); if (!isOpen()) { setStatus(isHost() ? 'waiting' : 'connecting'); if (!isHost()) connectHost(); }
       });
       peer.on('connection', c => { if (isHost()) attach(c, null); });
       peer.on('call', onCall);
-      peer.on('disconnected', () => setTimeout(() => { try { if (L.peer === peer && !peer.destroyed) peer.reconnect(); } catch (e) {} }, 1500));
+      peer.on('disconnected', () => setTimeout(() => { if (L.peer === peer) revive(); }, 1200));
       peer.on('error', e => {
         const t = e && e.type;
-        if (t === 'unavailable-id') {                     // room id still held (e.g. after reload) — new code while nobody joined, else retry
-          if (S.roster.length < 2) { S.code = genCode(); persist(); ev('onCode', S.code); }
-          setTimeout(() => start(S), S.roster.length < 2 ? 300 : 4000); return;
+        if (t === 'unavailable-id') {                     // someone else holds the id
+          if (++L.idFails > 8 && S.roster.length < 2) { L.idFails = 0; S.code = genCode(); persist(); ev('onCode', S.code); }
+          return;                                         // beat() starts again with the same code
         }
-        if (t === 'peer-unavailable') { setStatus('notfound', 'nf'); scheduleRetry(); return; }
-        if (/network|server-error|socket/.test(t || '')) setStatus('error', 'net');
+        if (t === 'peer-unavailable') { if (isHost() || isOpen()) return; L.wanted = 0; L.problem = 'nf'; setStatus('notfound', 'nf'); scheduleRetry(); return; }
+        if (/network|server-error|socket/.test(t || '')) { if (++L.fails > 3) L.problem = 'net'; if (!isOpen()) setStatus('connecting', 'net'); }
       });
       return true;
     }
     function host(code) {
       return start({ role: 'host', code: code || genCode(), seat: 0, cid: uid(), roster: [{ seat: 0, name: opt.name ? opt.name() : '', online: true, cid: null, voice: false }], links: {} });
     }
-    function join(code) { return start({ role: 'guest', code: code.toUpperCase(), seat: null, cid: uid(), roster: [], links: {} }); }
+    function join(code) { let id = uid(); try { const k = 'nl_' + code.toUpperCase(); id = sessionStorage.getItem(k) || id; sessionStorage.setItem(k, id); } catch (e) {} return start({ role: 'guest', code: code.toUpperCase(), seat: null, cid: id, roster: [], links: {} }); }
     function resume(session) { return start(session); }
-    function scheduleRetry() { clearTimeout(L.retry); if (S && !isHost() && !(L.conns[0] && L.conns[0].open)) L.retry = setTimeout(connectHost, 3000); }
-    function connectHost() { if (!L.peer || L.peer.destroyed || (L.conns[0] && L.conns[0].open)) return; attach(L.peer.connect(roomId(S.code), { reliable: true, serialization: 'json' }), 0); scheduleRetry(); }
+    const forced = typeof location !== 'undefined' && /[?&]relay=1/.test(location.search);   // tests: pretend there is no direct way
+    function relayOn() {
+      if (!opt.relay || L.relay || !S) return;
+      const q = new URLSearchParams(location.search).get('relayhost');
+      L.relay = NestRelay.create({ app: opt.app || 'nest', code: S.code, role: S.role, brokers: q ? q.split(',') : undefined, onConn: c => {
+        if (!isHost() && L.conns[0] && L.conns[0].open) { c.close(); return; }
+        attach(c, isHost() ? null : 0);
+      } });
+    }
+    const relayed = () => Object.values(L.conns).some(c => c.relay && c.open);
+    function revive() {                                   // line to the introduction server is down → bring it back, same id
+      const p = L.peer; if (!S || !p) return;
+      if (p.destroyed || (!p.open && !p.disconnected && Date.now() - L.tried > 15000)) { if (!isOpen()) start(S); return; }
+      if (p.disconnected) { L.tried = Date.now(); try { p.reconnect(); } catch (e) {} }
+    }
+    function wake() {                                     // the page is on screen again, or the network is back
+      if (S && L.relay && L.hidden && Date.now() - L.hidden > 8000 && !(isOpen() && !relayed())) L.relay.wake();
+      if (!S || !L.peer) { L.hidden = 0; return; }
+      const away = L.hidden ? Date.now() - L.hidden : 99999, p = L.peer; L.hidden = 0;
+      if (away > 8000 && !p.destroyed && p.open) { try { p.disconnect(); } catch (e) {} }   // the socket may be dead without knowing it
+      revive(); if (!isHost() && !isOpen()) scheduleRetry();
+    }
+    if (typeof document !== 'undefined') {
+      document.addEventListener('visibilitychange', () => { if (document.hidden) L.hidden = Date.now(); else wake(); });
+      window.addEventListener('online', wake);
+    }
+    function scheduleRetry() { clearTimeout(L.retry); if (S && !isHost() && !(L.conns[0] && L.conns[0].open)) L.retry = setTimeout(connectHost, L.wanted ? 9000 : 3000); }
+    function connectHost() {
+      if (!isHost() && S && !isOpen() && (forced || Date.now() - L.since > 6000)) { if (L.relay) L.relay.ask(); else relayOn(); }
+      if (forced) { scheduleRetry(); return; }
+      if (!L.peer || L.peer.destroyed || (L.conns[0] && L.conns[0].open)) return; if (!L.peer.open) { revive(); L.wanted = 0; scheduleRetry(); return; } if (!L.wanted) L.wanted = Date.now(); else if (Date.now() - L.wanted > 25000) { L.problem = 'slow'; setStatus('connecting', 'slow'); } attach(L.peer.connect(roomId(S.code), { reliable: true, serialization: 'json' }), 0); scheduleRetry(); }
 
     /* ---------- connections ---------- */
     function attach(c, seat) {
+      let greeted = false, tries = 0;                     // 1.5
       let mySeat = seat;                                  // the seat at the other end of this connection
       const onOpen = () => {
-        if (!isHost()) { L.conns[0] = c; rawTo(0, { t: 'hi', cid: S.cid, name: opt.name ? opt.name() : '', have: link(0).lastIn, v: opt.version, hb: 1 }); }
+        if (!isHost()) { L.conns[0] = c; const greet = () => {
+          if (greeted || !S || L.conns[0] !== c || !c.open) return;
+          if (++tries > 9) { try { c.close(); } catch (e) {} return; }     // 1.5: nobody answers on this line → ask for a new one
+          if (c.relay) setTimeout(greet, 900);            // 1.5: a relay may drop the greeting or its answer → say it again until answered
+          rawTo(0, { t: 'hi', cid: S.cid, name: opt.name ? opt.name() : '', have: link(0).lastIn, fresh: !link(0).lastIn && !link(0).seq, v: opt.version, hb: 1 }); }; greet(); }
       };
       if (c.open) onOpen(); else c.on('open', onOpen);
       c.on('data', m => {
         if (!m || !m.t) return;
         const key = isHost() ? mySeat : 0;                // 1.1 heartbeat: remember when we last heard from them
         if (key != null) L.seen[key] = Date.now();
-        if (m.t === 'ping') { if (key != null) L.hb[key] = 1; return; }
+        if (m.t === 'ping') { if (key != null) { L.hb[key] = 1; if (m.q > link(key).lastIn) rawTo(key, { t: 'need', have: link(key).lastIn }); } return; }   // 1.4: q = last number sent → a lost message is asked for again
+        if (isHost() && m.t === 'hi' && mySeat != null && L.conns[mySeat] === c) {   // 1.5: the same greeting again — our answer was lost
+          rawTo(mySeat, { t: 'hi', seat: mySeat, have: link(mySeat).lastIn, roster: S.roster, v: opt.version, hb: 1 }); return;
+        }
         if (isHost() && m.t === 'hi') {                   // a guest introduces itself → give it a seat (same seat when it comes back)
           let p = S.roster.find(x => x.cid === m.cid);
+          if (!p && S.roster.length >= max()) { p = S.roster.find(x => x.seat && !x.online); if (p) { p.cid = m.cid; delete S.links[p.seat]; } }   // 1.2: a friend who reopened the page gets the empty seat back
+          else if (p && m.fresh) delete S.links[p.seat];                       // 1.2: page was reloaded — old messages are of no use to it
           if (!p) {
             if (S.roster.length >= max()) { try { c.send({ t: 'full' }); c.close(); } catch (e) {} return; }
             let s = 1; while (S.roster.some(x => x.seat === s)) s++;
@@ -390,23 +571,24 @@ const NestLink = (() => {
           rawTo(mySeat, { t: 'hi', seat: mySeat, have: link(mySeat).lastIn, roster: S.roster, v: opt.version, hb: 1 });
           link(mySeat).out.filter(x => x.seq > (m.have || 0)).forEach(x => rawTo(mySeat, x));
           if (m.v && opt.version && m.v.split('.')[0] !== opt.version.split('.')[0]) ev('onVersion', m.v);
-          persist(); broadcastRoster(); setStatus('open'); callEveryone();
+          L.problem = null; persist(); broadcastRoster(); setStatus('open'); callEveryone();
           return;
         }
         if (!isHost() && m.t === 'hi') {
+          if (greeted) return; greeted = true;
           S.seat = m.seat; S.roster = m.roster || []; L.seen[0] = Date.now(); L.hb[0] = m.hb ? 1 : 0;
           if ((m.have || 0) > link(0).seq) link(0).seq = m.have;            // 1.1: same protection on the guest side
           persist();
           link(0).out.filter(x => x.seq > (m.have || 0)).forEach(x => rawTo(0, x));
           if (m.v && opt.version && m.v.split('.')[0] !== opt.version.split('.')[0]) ev('onVersion', m.v);
-          clearTimeout(L.retry); setStatus('open'); ev('onRoster', S.roster); callEveryone(); return;
+          clearTimeout(L.retry); L.wanted = 0; L.problem = null; setStatus('open'); ev('onRoster', S.roster); callEveryone(); return;
         }
         if (m.t === 'full') { setStatus('full', 'full'); close(true); return; }
         onData(m, isHost() ? mySeat : 0);
       });
       const gone = () => {
         if (isHost()) { if (mySeat == null || L.conns[mySeat] !== c) return; delete L.conns[mySeat]; const p = rosterEntry(mySeat); if (p) p.online = false; persist(); broadcastRoster(); setStatus(Object.keys(L.conns).length ? 'open' : 'waiting'); }
-        else { if (L.conns[0] !== c) return; delete L.conns[0]; setStatus('reconnecting'); scheduleRetry(); }
+        else { if (L.conns[0] !== c) return; delete L.conns[0]; L.since = c.relay ? 0 : Date.now(); setStatus('reconnecting'); scheduleRetry(); }
         stopAudioFrom(mySeat);
       };
       c.on('close', gone); c.on('error', gone);
@@ -415,13 +597,15 @@ const NestLink = (() => {
 
     /* ---------- messages ---------- */
     function onData(m, via) {
+      if (m.t === 'f') { ev('onFast', m.d, via); return; }
       if (m.t === 'roster') { S.roster = m.roster; persist(); ev('onRoster', S.roster); callEveryone(); return; }
       if (m.t === 'need') { link(via).out.filter(x => x.seq > m.have).forEach(x => rawTo(via, x)); return; }
+      if (m.t === 'va') { const o = L.vmOut && L.vmOut[m.id]; if (o) { clearTimeout(o.t); delete L.vmOut[m.id]; ev('onVoiceSent', true); } return; }
       if (m.t === 'emo' || m.t === 'talk' || m.t === 'vm') {
         if (isHost()) rawAll(m, via);                     // relay to the other guests
         if (m.t === 'emo') ev('onEmoji', m.e, m.from);
         else if (m.t === 'talk') { const p = rosterEntry(m.from); if (p) p.talking = m.on; ev('onTalk', m.from, m.on); }
-        else gotChunk(m);
+        else gotChunk(m, via);
         return;
       }
       if (m.t === 'voice') { const p = rosterEntry(m.from); if (p) p.voice = m.on; if (isHost()) { rawAll(m, via); broadcastRoster(); } callEveryone(); return; }
@@ -436,7 +620,8 @@ const NestLink = (() => {
     function seqTo(seat, d, from, priv) {
       const lk = link(seat), m = { t: 'm', seq: ++lk.seq, from, d }; if (priv) m.p = 1;
       lk.out.push(m); if (lk.out.length > 300) lk.out.splice(0, lk.out.length - 300);
-      rawTo(seat, m);
+      rawTo(seat, m); const c = L.conns[seat];
+      if (c && c.relay) [350, 900, 1700].forEach(ms => setTimeout(() => { if (L.conns[seat] === c) rawTo(seat, m); }, ms));   // a relay may drop one; copies are ignored by number
     }
     function send(d) {                                    // reliable, ordered, reaches every other player
       if (!S) return;
@@ -449,6 +634,11 @@ const NestLink = (() => {
       if (isHost()) { if (S.roster.some(p => p.seat === seat)) seqTo(seat, d, 0, true); }
       else seqTo(0, d, S.seat, true);
       persist();
+    }
+    function fast(d) {                                    // false = the line is backed up, try again with fresher state
+      if (!S) return false;
+      for (const s in L.conns) { const c = L.conns[s], dc = c && c.dataChannel; if (c && c.backed && c.backed() || dc && dc.bufferedAmount > 24000 || c && c.bufferSize > 2) return false; }
+      rawAll({ t: 'f', d }); return true;
     }
     function emoji(e) { if (S) rawAll({ t: 'emo', e, from: S.seat }); }
     const isOpen = () => !!S && (isHost() ? Object.values(L.conns).some(c => c.open) : !!(L.conns[0] && L.conns[0].open));
@@ -466,7 +656,7 @@ const NestLink = (() => {
     function callEveryone() {                             // each phone with a mic sends its own one-way audio call to every other phone
       if (!L.mic || !L.peer || !S) return;
       for (const p of S.roster) {
-        if (p.seat === S.seat || !p.online || !p.pid) continue;
+        if (p.seat === S.seat || !p.online || !p.pid || /^relay-/.test(p.pid) || (L.conns[p.seat] || {}).relay) continue;
         const c = L.calls[p.seat]; if (c && !c._dead) continue;
         try { const call = L.peer.call(p.pid, L.mic, { metadata: { seat: S.seat } }); L.calls[p.seat] = call; call.on('close', () => { call._dead = true; }); call.on('error', () => { call._dead = true; }); } catch (e) {}
       }
@@ -481,38 +671,51 @@ const NestLink = (() => {
     }
     function stopAudioFrom(seat) { const a = L.audio[seat]; if (a) { a.srcObject = null; a.remove(); delete L.audio[seat]; } const c = L.calls[seat]; if (c) { try { c.close(); } catch (e) {} delete L.calls[seat]; } }
     async function talk(on) {
+      if (relayed()) {                                    // walkie-talkie: record while held, send on release
+        L.ptt = on; if (!on) { recStop(); rawAll({ t: 'talk', on: false, from: S.seat }); return true; }
+        const ok = await recStart(20); if (ok) { rawAll({ t: 'talk', on: true, from: S.seat }); if (!L.ptt) recStop(); } return ok;
+      }
       if (on && !(await micOn())) return false;
       if (!L.mic) return false;
       L.talking = on || L.openMic; L.mic.getAudioTracks().forEach(t => t.enabled = L.talking);
       rawAll({ t: 'talk', on: L.talking, from: S.seat }); return true;
     }
-    async function setOpenMic(on) { L.openMic = on; if (on && !(await micOn())) { L.openMic = false; return false; } return talk(on); }
+    async function setOpenMic(on) { if (on && relayed()) { ev('onRelayNoLive'); return false; } L.openMic = on; if (on && !(await micOn())) { L.openMic = false; return false; } return talk(on); }
 
     /* ---------- voice messages ---------- */
     async function recStart(maxSec) {
-      if (L.rec || !(await micOn())) return false;
-      const track = L.mic.getAudioTracks()[0].clone(); track.enabled = true;
+      if (L.rec || L.recWait) return false;
+      let src = null; L.recWait = true;
+      if (!L.mic) try { src = await navigator.mediaDevices.getUserMedia({ audio: { echoCancellation: true, noiseSuppression: true, autoGainControl: true } }); } catch (e) { L.recWait = false; ev('onMicError', e && e.name); return false; }
+      L.recWait = false; const track = (src || L.mic).getAudioTracks()[0].clone(); track.enabled = true; const free = () => { track.stop(); if (src) src.getTracks().forEach(t => t.stop()); };
+      if (!S) { free(); return false; }
       const st = new MediaStream([track]), mime = ['audio/webm;codecs=opus', 'audio/ogg;codecs=opus', 'audio/webm', 'audio/mp4'].find(t => window.MediaRecorder && MediaRecorder.isTypeSupported(t)) || '';
-      let r; try { r = new MediaRecorder(st, mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : undefined); } catch (e) { ev('onMicError', 'rec'); return false; }
+      let r; try { r = new MediaRecorder(st, mime ? { mimeType: mime, audioBitsPerSecond: 24000 } : undefined); } catch (e) { free(); ev('onMicError', 'rec'); return false; }
       const parts = [], t0 = Date.now();
       L.rec = { r, track, t0, timer: setTimeout(() => recStop(), (maxSec || 20) * 1000) };
       r.ondataavailable = e => { if (e.data && e.data.size) parts.push(e.data); };
       r.onstop = async () => {
-        track.stop();
+        free();
         const dur = Math.round((Date.now() - t0) / 100) / 10, blob = new Blob(parts, { type: r.mimeType || mime || 'audio/webm' });
         if (L.rec && L.rec.cancel || dur < .4 || !blob.size) { L.rec = null; ev('onRecState', false); return; }
         L.rec = null; ev('onRecState', false);
         const data = b64(await blob.arrayBuffer()), id = uid(), CH = 12000, n = Math.ceil(data.length / CH);
-        for (let i = 0; i < n; i++) rawAll({ t: 'vm', id, i, n, dur, mime: blob.type, from: S.seat, data: data.slice(i * CH, (i + 1) * CH) });
+        if (!S) return; L.vmOut = L.vmOut || {}; const o = L.vmOut[id] = { tries: 0 }, from = S.seat;
+        const out = () => {
+          if (!S || L.vmOut[id] !== o) return; if (o.tries++ > 3) { delete L.vmOut[id]; ev('onVoiceSent', false); return; }
+          for (let i = 0; i < n; i++) rawAll({ t: 'vm', id, i, n, dur, mime: blob.type, from, data: data.slice(i * CH, (i + 1) * CH) });
+          o.t = setTimeout(out, 2500 + n * 250);
+        }; out();
         ev('onVoiceMsg', URL.createObjectURL(blob), dur, S.seat, true);
       };
       r.start(); ev('onRecState', true, t0); return true;
     }
     function recStop(cancel) { if (!L.rec) return; clearTimeout(L.rec.timer); L.rec.cancel = !!cancel; try { L.rec.r.stop(); } catch (e) {} }
-    function gotChunk(m) {
+    function gotChunk(m, via) {
+      L.vmIn = L.vmIn || []; if (L.vmIn.includes(m.id)) { rawTo(via, { t: 'va', id: m.id }); return; }
       const c = L.chunks[m.id] || (L.chunks[m.id] = { parts: [], got: 0, t: Date.now() });
       if (c.parts[m.i] == null) { c.parts[m.i] = m.data; c.got++; }
-      if (c.got === m.n) { delete L.chunks[m.id]; const blob = new Blob([unb64(c.parts.join(''))], { type: m.mime || 'audio/webm' }); ev('onVoiceMsg', URL.createObjectURL(blob), m.dur, m.from, false); }
+      if (c.got === m.n) { delete L.chunks[m.id]; L.vmIn.push(m.id); if (L.vmIn.length > 40) L.vmIn.shift(); rawTo(via, { t: 'va', id: m.id }); const blob = new Blob([unb64(c.parts.join(''))], { type: m.mime || 'audio/webm' }); ev('onVoiceMsg', URL.createObjectURL(blob), m.dur, m.from, false); }
       for (const k in L.chunks) if (Date.now() - L.chunks[k].t > 60000) delete L.chunks[k];
     }
 
@@ -522,9 +725,10 @@ const NestLink = (() => {
        Peers on 1.0 never ping, so they are never dropped by mistake. */
     function beat() {
       if (!S) return;
-      const now = Date.now();
+      const now = Date.now(); revive();
+      if (!isHost() && !isOpen()) { if (!L.peer) connectHost(); else if (!L.relay && now - L.since > 4000) relayOn(); }
       for (const k in L.conns) {
-        const s = +k; rawTo(s, { t: 'ping' });
+        const s = +k; rawTo(s, { t: 'ping', q: link(s).seq });
         if (!L.hb[s] || now - (L.seen[s] || now) < 10000) continue;
         L.hb[s] = 0; const c = L.conns[s]; delete L.conns[s]; try { c.close(); } catch (e) {}
         stopAudioFrom(s);
@@ -541,13 +745,14 @@ const NestLink = (() => {
       L.conns = {};
       if (L.mic) { L.mic.getTracks().forEach(t => t.stop()); L.mic = null; }
       L.calls = {}; L.talking = false;
+      if (L.relay) { L.relay.stop(); L.relay = null; }
       try { if (L.peer) L.peer.destroy(); } catch (e) {}
       L.peer = null; if (!keepSession) S = null; setStatus('off');
     }
 
     return {
-      host, join, resume, close, send, sendTo, emoji, isOpen, talk, setOpenMic, recStart, recStop,
-      get status() { return L.status; }, get error() { return L.lastErr; }, get session() { return S; },
+      host, join, resume, close, send, sendTo, fast, emoji, isOpen, talk, setOpenMic, recStart, recStop,
+      get status() { return L.status; }, get error() { return L.lastErr; }, get problem() { return L.problem; }, get relayed() { return relayed(); }, isLive: () => isOpen(), get session() { return S; },
       get seat() { return S ? S.seat : null; }, get roster() { return S ? S.roster : []; },
       get micReady() { return !!L.mic; }, get talking() { return L.talking; }, get openMic() { return L.openMic; }, get recording() { return !!L.rec; },
       inviteURL: () => location.origin + location.pathname + '?join=' + (S ? S.code : ''),
@@ -2292,6 +2497,7 @@ ar: {
 (function () {
   const A = {
     he: {
+      h_play: "שחק", h_vs: "מול {n}", h_opts: "עוד אפשרויות", c_map: "מפת השולחן", c_talk: "היריבים מדברים", v_relay: "החיבור עובר דרך שרת ביניים, אז אין שיחה פתוחה. החזיקו ודברו, והקול נשלח בשחרור", v_sent: "הקול הגיע", v_unsent: "הקול לא הגיע. נסו שוב", on_nf_wait: "מחפש את החדר… בקשו מהחבר שהמשחק יהיה פתוח אצלו", tk_2_pot: "לאט ובטוח.|ככה עושים את זה בנחת.", tk_2_miss: "אוי, כמעט.|לא נורא, יש לי סבלנות.", tk_2_yp: "יפה מאוד, חמוד!|איזו מכה נקייה.", tk_2_yf: "זה קורה לכולם.|תודה על המתנה.", tk_2_win: "היה תענוג. עוד אחד?", tk_2_lose: "כל הכבוד! מגיע לך.", tk_3_pot: "בום! ראית את זה?|תתרגל, זה הסגנון שלי.", tk_3_miss: "מה?! השולחן עקום!|זה לא ייאמן.", tk_3_yp: "מזל של מתחילים.|נו נו, לא רע.", tk_3_yf: "חה! תודה רבה.|עכשיו תראה איך עושים.", tk_3_win: "אמרתי לך. אני בוס פה.", tk_3_lose: "רגע, רגע. משחק חוזר!", tk_4_pot: "הכדור יודע לאן ללכת.|זווית פשוטה.", tk_4_miss: "גם העץ הישן נכפף.|מעניין. למדתי משהו.", tk_4_yp: "עין טובה.|חשבת מהלך קדימה, רואים.", tk_4_yf: "הסבלנות תבוא.|הלבן ברח לך.", tk_4_win: "שיחקת טוב. שוב, כשתרצה.", tk_4_lose: "התלמיד ניצח את המורה.",
       c_net3d: 'קובץ של התלת־ממד לא ירד. בינתיים מבט שטוח, וננסה שוב במשחק הבא',
       rv_1: 'המחשב', rv_2: 'רותי', rv_3: 'בני', rv_4: 'שמעון', c_view: 'תצוגה', c_view3: 'תלת־ממד', c_view2: 'מבט שטוח', c_view_d: 'בתלת־ממד המצלמה עומדת מאחורי המקל. אם הטלפון איטי, אפשר לעבור למבט השטוח.', c_no3d: 'אין תלת־ממד במכשיר הזה, עוברים למבט השטוח', c_fps: 'הצג קצב תמונות (FPS)',
       g_c3: 'שלוש דפנות', d_c3: 'קראם: שלוש דפנות לפני הכדור השני', ru_c3: '<p>שולחן בלי כיסים ושלושה כדורים: הלבן, הצהוב והאדום. כל שחקן משחק עם כדור אחד (לבן או צהוב). נקודה מקבלים כשהכדור שלך פוגע בשני הכדורים האחרים, ולפני הפגיעה בכדור השני הוא נגע בשלוש דפנות לפחות. נקודה משאירה אותך בתור, החטאה מעבירה את התור. המנצח הוא הראשון שמגיע ל־10 נקודות.</p>', c_m_c3few: 'פחות משלוש דפנות', c_m_c3one: 'לא פגע בשני הכדורים', c_m_win3: 'הגעת ליעד! ניצחון', c_c3_hint: 'פוגעים בשני הכדורים, אחרי שלוש דפנות לפחות',
@@ -2320,6 +2526,7 @@ ar: {
       ru_snk6: '<p>כמו סנוקר, אבל עם 6 אדומים בלבד. המשחק קצר ומהיר יותר, וההתקדמות בצבעוניים זהה: צהוב 2 עד שחור 7. אותם חוקי עבירה וכדור חופשי.</p>'
     },
     en: {
+      h_play: "Play", h_vs: "vs {n}", h_opts: "More options", c_map: "Table map", c_talk: "Rivals talk", v_relay: "You are connected through a relay, so there is no open call. Hold to talk; it is sent when you let go", v_sent: "Voice delivered", v_unsent: "Voice did not arrive. Try again", on_nf_wait: "Looking for the room… ask your friend to keep the game open", tk_2_pot: "Slow and steady.|Nice and easy does it.", tk_2_miss: "Oh, so close.|Never mind, I have patience.", tk_2_yp: "Lovely shot, dear!|Such a clean pot.", tk_2_yf: "It happens to everyone.|Thank you for the gift.", tk_2_win: "That was a pleasure. One more?", tk_2_lose: "Well done! You earned it.", tk_3_pot: "Boom! Did you see that?|Get used to it.", tk_3_miss: "What?! This table is crooked!|Unbelievable.", tk_3_yp: "Beginner's luck.|Hm, not bad.", tk_3_yf: "Ha! Thank you very much.|Now watch how it is done.", tk_3_win: "Told you. I run this place.", tk_3_lose: "Wait, wait. Rematch!", tk_4_pot: "The ball knows where to go.|A simple angle.", tk_4_miss: "Even an old tree bends.|Interesting. I learned something.", tk_4_yp: "A good eye.|You thought one shot ahead.", tk_4_yf: "Patience will come.|The white got away from you.", tk_4_win: "You played well. Again, whenever you like.", tk_4_lose: "The student beat the teacher.",
       c_net3d: 'A 3D file did not load. Flat view for now, we will try again next game',
       rv_1: 'Computer', rv_2: 'Ruth', rv_3: 'Benny', rv_4: 'Simon', c_view: 'View', c_view3: '3D', c_view2: 'Flat', c_view_d: 'In 3D the camera stands behind the cue. If the phone is slow, switch to the flat view.', c_no3d: '3D is not available here, using the flat view', c_fps: 'Show frame rate (FPS)',
       g_c3: 'Three-Cushion', d_c3: 'Carom: three cushions before the second ball', ru_c3: '<p>A table with no pockets and three balls: white, yellow and red. Each player has one cue ball (white or yellow). You score when your ball hits both other balls and has touched at least three cushions before it hits the second one. A point keeps your turn, a miss passes it. First to 10 points wins.</p>', c_m_c3few: 'Fewer than three cushions', c_m_c3one: 'Did not hit both balls', c_m_win3: 'Target reached! Win', c_c3_hint: 'Hit both balls, after at least three cushions',
@@ -2348,6 +2555,7 @@ ar: {
       ru_snk6: '<p>Like snooker, but with only 6 reds. The game is shorter and quicker; the colours work the same, yellow 2 up to black 7. Same fouls and free-ball rule.</p>'
     },
     ru: {
+      h_play: "Играть", h_vs: "против: {n}", h_opts: "Другие режимы", c_map: "Карта стола", c_talk: "Соперники говорят", v_relay: "Связь идёт через промежуточный сервер, открытого разговора нет. Удерживайте и говорите, отправим при отпускании", v_sent: "Голос доставлен", v_unsent: "Голос не дошёл. Попробуйте ещё раз", on_nf_wait: "Ищем комнату… попросите друга держать игру открытой", tk_2_pot: "Тихо едешь — дальше будешь.|Спокойно и точно.", tk_2_miss: "Ой, почти.|Ничего, я терпеливая.", tk_2_yp: "Прекрасный удар!|Как чисто.", tk_2_yf: "Со всеми бывает.|Спасибо за подарок.", tk_2_win: "Одно удовольствие. Ещё партию?", tk_2_lose: "Молодец! Заслуженно.", tk_3_pot: "Бум! Видел?|Привыкай, это мой стиль.", tk_3_miss: "Что?! Стол кривой!|Не может быть.", tk_3_yp: "Новичкам везёт.|Ну, неплохо.", tk_3_yf: "Ха! Большое спасибо.|Смотри, как надо.", tk_3_win: "Я же говорил. Я здесь главный.", tk_3_lose: "Стой, стой. Реванш!", tk_4_pot: "Шар знает дорогу.|Простой угол.", tk_4_miss: "И старое дерево гнётся.|Интересно. Я чему-то научился.", tk_4_yp: "Хороший глаз.|Видно, думал на ход вперёд.", tk_4_yf: "Терпение придёт.|Биток убежал от тебя.", tk_4_win: "Хорошая игра. Возвращайся.", tk_4_lose: "Ученик победил учителя.",
       c_net3d: 'Файл 3D не загрузился. Пока плоский вид, в следующей игре попробуем снова',
       rv_1: 'Компьютер', rv_2: 'Рут', rv_3: 'Бенни', rv_4: 'Шимон', c_view: 'Вид', c_view3: '3D', c_view2: 'Плоский', c_view_d: 'В 3D камера стоит за кием. Если телефон медленный, включите плоский вид.', c_no3d: '3D недоступно, включён плоский вид', c_fps: 'Показывать частоту кадров (FPS)',
       g_c3: 'Три борта', d_c3: 'Карамболь: три борта до второго шара', ru_c3: '<p>Стол без луз и три шара: белый, жёлтый и красный. У каждого игрока свой биток (белый или жёлтый). Очко даётся, когда ваш шар касается двух других шаров, а до касания второго успел коснуться не менее трёх бортов. После очка ход остаётся у вас, после промаха переходит. Побеждает первый, набравший 10 очков.</p>', c_m_c3few: 'Меньше трёх бортов', c_m_c3one: 'Не задел оба шара', c_m_win3: 'Цель достигнута! Победа', c_c3_hint: 'Заденьте оба шара после трёх бортов или больше',
@@ -2376,6 +2584,7 @@ ar: {
       ru_snk6: '<p>Как снукер, но всего с 6 красными. Партия короче и быстрее; цветные те же: жёлтый 2 … чёрный 7. Те же правила фолов и свободного шара.</p>'
     },
     es: {
+      h_play: "Jugar", h_vs: "contra {n}", h_opts: "Más opciones", c_map: "Mapa de la mesa", c_talk: "Los rivales hablan", v_relay: "La conexión pasa por un servidor intermedio y no hay llamada abierta. Mantén pulsado para hablar; se envía al soltar", v_sent: "Voz entregada", v_unsent: "La voz no llegó. Inténtalo otra vez", on_nf_wait: "Buscando la sala… pide a tu amigo que deje el juego abierto", tk_2_pot: "Despacio y seguro.|Con calma sale mejor.", tk_2_miss: "Ay, casi.|No importa, tengo paciencia.", tk_2_yp: "¡Precioso tiro!|Qué limpio.", tk_2_yf: "Le pasa a cualquiera.|Gracias por el regalo.", tk_2_win: "Ha sido un placer. ¿Otra?", tk_2_lose: "¡Bien hecho! Te lo mereces.", tk_3_pot: "¡Bum! ¿Lo has visto?|Acostúmbrate.", tk_3_miss: "¡¿Qué?! ¡La mesa está torcida!|Increíble.", tk_3_yp: "Suerte de principiante.|Bueno, no está mal.", tk_3_yf: "¡Ja! Muchas gracias.|Mira cómo se hace.", tk_3_win: "Te lo dije. Aquí mando yo.", tk_3_lose: "Espera, espera. ¡Revancha!", tk_4_pot: "La bola sabe adónde ir.|Un ángulo sencillo.", tk_4_miss: "Hasta el árbol viejo se dobla.|Interesante. He aprendido algo.", tk_4_yp: "Buen ojo.|Pensaste un tiro por delante.", tk_4_yf: "La paciencia llegará.|Se te escapó la blanca.", tk_4_win: "Jugaste bien. Cuando quieras, otra.", tk_4_lose: "El alumno venció al maestro.",
       c_net3d: 'No se cargó un archivo 3D. Vista plana por ahora; lo intentaremos en la próxima partida',
       rv_1: 'Ordenador', rv_2: 'Ruth', rv_3: 'Benny', rv_4: 'Simón', c_view: 'Vista', c_view3: '3D', c_view2: 'Plana', c_view_d: 'En 3D la cámara está detrás del taco. Si el teléfono va lento, usa la vista plana.', c_no3d: '3D no disponible, se usa la vista plana', c_fps: 'Mostrar fotogramas (FPS)',
       g_c3: 'Tres bandas', d_c3: 'Carambola: tres bandas antes de la segunda bola', ru_c3: '<p>Una mesa sin troneras y tres bolas: blanca, amarilla y roja. Cada jugador tiene una bola (blanca o amarilla). Se anota cuando tu bola toca las otras dos y antes de tocar la segunda ha tocado al menos tres bandas. Un punto mantiene el turno, un fallo lo pasa. Gana quien llegue primero a 10 puntos.</p>', c_m_c3few: 'Menos de tres bandas', c_m_c3one: 'No tocó las dos bolas', c_m_win3: '¡Objetivo alcanzado! Victoria', c_c3_hint: 'Toca las dos bolas tras al menos tres bandas',
@@ -2404,6 +2613,7 @@ ar: {
       ru_snk6: '<p>Como el snooker, pero con solo 6 rojas. La partida es más corta y rápida; los colores valen igual, amarilla 2 hasta negra 7. Mismas faltas y regla de bola libre.</p>'
     },
     ar: {
+      h_play: "العب", h_vs: "ضد {n}", h_opts: "خيارات أخرى", c_map: "خريطة الطاولة", c_talk: "الخصوم يتكلمون", v_relay: "الاتصال يمر عبر خادم وسيط فلا توجد مكالمة مفتوحة. اضغط مطولاً وتكلم وسيُرسل عند الإفلات", v_sent: "وصل الصوت", v_unsent: "لم يصل الصوت. حاول مرة أخرى", on_nf_wait: "نبحث عن الغرفة… اطلب من صديقك إبقاء اللعبة مفتوحة", tk_2_pot: "ببطء وثقة.|بهدوء تنجح الأمور.", tk_2_miss: "أوه، كادت تدخل.|لا بأس، لدي صبر.", tk_2_yp: "ضربة جميلة!|يا لها من ضربة نظيفة.", tk_2_yf: "يحدث للجميع.|شكراً على الهدية.", tk_2_win: "كانت متعة. جولة أخرى؟", tk_2_lose: "أحسنت! تستحق الفوز.", tk_3_pot: "بوم! هل رأيت ذلك؟|تعوّد على هذا.", tk_3_miss: "ماذا؟! الطاولة مائلة!|لا يُصدق.", tk_3_yp: "حظ المبتدئين.|حسناً، ليس سيئاً.", tk_3_yf: "ها! شكراً جزيلاً.|شاهد كيف تُلعب.", tk_3_win: "قلت لك. أنا الزعيم هنا.", tk_3_lose: "مهلاً، مهلاً. إعادة!", tk_4_pot: "الكرة تعرف طريقها.|زاوية بسيطة.", tk_4_miss: "حتى الشجرة العتيقة تنحني.|مثير للاهتمام. تعلمت شيئاً.", tk_4_yp: "عين جيدة.|فكرت بضربة إلى الأمام.", tk_4_yf: "سيأتي الصبر.|هربت منك البيضاء.", tk_4_win: "لعبت جيداً. مرة أخرى متى شئت.", tk_4_lose: "غلب التلميذ معلمه.",
       c_net3d: 'لم يُحمَّل ملف العرض ثلاثي الأبعاد. عرض مسطح الآن وسنحاول مجدداً في اللعبة القادمة',
       rv_1: 'الكمبيوتر', rv_2: 'روتي', rv_3: 'بيني', rv_4: 'شمعون', c_view: 'العرض', c_view3: 'ثلاثي الأبعاد', c_view2: 'مسطح', c_view_d: 'في العرض ثلاثي الأبعاد تقف الكاميرا خلف العصا. إذا كان الهاتف بطيئاً فاختر العرض المسطح.', c_no3d: 'العرض ثلاثي الأبعاد غير متاح، ننتقل إلى العرض المسطح', c_fps: 'إظهار معدل الإطارات (FPS)',
       g_c3: 'ثلاث حواف', d_c3: 'كارومبول: ثلاث حواف قبل الكرة الثانية', ru_c3: '<p>طاولة بلا جيوب وثلاث كرات: بيضاء وصفراء وحمراء. لكل لاعب كرة واحدة (بيضاء أو صفراء). تُحتسب نقطة عندما تلمس كرتك الكرتين الأخريين وقد لمست ثلاث حواف على الأقل قبل أن تلمس الثانية. النقطة تُبقي الدور لك والإخفاق ينقله. أول من يصل إلى 10 نقاط يفوز.</p>', c_m_c3few: 'أقل من ثلاث حواف', c_m_c3one: 'لم تلمس الكرتين', c_m_win3: 'تم بلوغ الهدف! فوز', c_c3_hint: 'المس الكرتين بعد ثلاث حواف على الأقل',
@@ -2438,7 +2648,7 @@ ar: {
 /* ===== src/app.js ===== */
 'use strict';
 /* CueNest — מעטפת: שפות, אחסון, ניווט, מסכים, אונליין (NestLink). המשחקים נרשמים ב-Games. */
-const APP_VERSION = '2.0.1';
+const APP_VERSION = '2.1.0';
 const $ = (s, r) => (r || document).querySelector(s);
 const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 const store = {
@@ -2449,7 +2659,7 @@ const AVATARS = ['04', '01', '05', '08', '10', '07', '09', '12', '06', '02', '03
 const avHTML = (a, mood) => /^av-\d\d$/.test(a) ? `<img class="face" src="cast/${a}${mood ? '-' + mood : ''}.webp" alt="">` : a;
 const THEMES = ['gold', 'silver', 'emerald', 'ruby', 'ocean'];
 const defLang = () => { const l = (navigator.language || 'he').slice(0, 2); return LANG[l] ? l : 'he'; };
-const S = Object.assign({ lang: store.get('cn_lang_default', null) || 'he', theme: 'gold', mode: 'night', sound: true, vib: true, aid: '1', felt: '0', lefty: false, view: '3d', cam3: 'cue', fps: true, name: '', av: AVATARS[0], guide: false }, store.get('cn_set', {}));
+const S = Object.assign({ lang: store.get('cn_lang_default', null) || 'he', theme: 'gold', mode: 'night', sound: true, vib: true, aid: '1', felt: '0', lefty: false, view: '3d', cam3: 'cue', fps: false, talk: true, name: '', av: AVATARS[0], guide: false }, store.get('cn_set', {}));
 if (!/^av-\d\d$/.test(S.av)) S.av = AVATARS[0]; if (THEMES.indexOf(S.theme) < 0) S.theme = 'gold'; if (!S.mode) S.mode = 'night';
 const saveS = () => store.set('cn_set', S);
 const P = store.get('cn_prog', {});            // התקדמות: P[game] = {lv:{n:stars}, games, wins}
@@ -2638,16 +2848,17 @@ const Net = {
     if (this.link) return this.link;
     const self = this;
     this.link = NestLink.create({
-      app: 'cuenest', version: APP_VERSION, maxPlayers: 2,
+      app: 'cuenest', version: APP_VERSION, maxPlayers: 2, relay: true,
       name: () => S.name || ((self.link && self.link.session && self.link.session.role === 'host') ? T('p1') : (self.link && self.link.session && self.link.session.role ? T('p2') : T('you'))),
       persist: sess => store.set('cn_net', sess),
-      onStatus: (st, err) => { self.status = st; if (['notfound', 'full', 'error'].includes(st)) { self.lastFail = st; setTimeout(() => { if (self.status === st) { self.leave(); self.renderLobby(); } }, 0); } else if (st === 'open') self.lastFail = null; if (self.handler && self.handler.onNetStatus) self.handler.onNetStatus(st, err); self.renderLobby(); },
+      onStatus: (st, err) => { self.status = st; if (['full', 'error'].includes(st)) {      // 'notfound' only means the friend has not opened the room yet: keep trying
+        self.lastFail = st; setTimeout(() => { if (self.status === st) { self.leave(); self.renderLobby(); } }, 0); } else if (st === 'open') self.lastFail = null; if (self.handler && self.handler.onNetStatus) self.handler.onNetStatus(st, err); self.renderLobby(); },
       onRoster: r => { self.roster = r; if (self.handler && self.handler.onRoster) self.handler.onRoster(r); self.renderLobby(); },
       onMessage: (m, from) => self.onMessage(m, from),
       onEmoji: (e, from) => { if (self.handler && self.handler.onEmoji) self.handler.onEmoji(e, from); else toast(e, 1200); },
       onTalk: (seat, on) => { self.talkingSeat = on ? seat : -1; $$('.talking').forEach(x => { const p = self.roster.find(r => r.seat === seat); x.textContent = on && p ? '🎙 ' + T('v_talking', { n: p.name || '…' }) : ''; }); },
       onVoiceMsg: (url, sec, seat, mine) => { if (!mine) { try { const a = new Audio(url); a.play().catch(() => toast('🔈 ' + T('v_tap'), 4000)); } catch (e) {} } },
-      onMicError: () => toast(T('v_denied')),
+      onMicError: () => toast(T('v_denied')), onRelayNoLive: () => toast(T('v_relay'), 3500), onVoiceSent: ok => toast(T(ok ? 'v_sent' : 'v_unsent'), 1500),
       onVersion: () => toast(T('on_ver'), 4000),
       onCode: c => { self.code = c; self.renderLobby(); }
     });
@@ -2657,6 +2868,7 @@ const Net = {
     if (m.type === 'start') { this.gameStart = m; const g = Games[m.game]; if (g && g.startOnline) { curGame = m.game; g.startOnline(m); } return; }
     if (this.handler && this.handler.onMessage) this.handler.onMessage(m, from);
   },
+  info() { const L = this.link; return 'v' + APP_VERSION + (L ? ' · ' + (L.relayed ? 'relay' : 'direct') + ' · ' + L.status + (L.problem ? ' · ' + L.problem : '') + (L.isLive() ? ' · live' : '') : ''); },      // one small line to photograph when something goes wrong
   openLobby() { show('lobby'); render('lobby'); },
   host() { const L = this.ensure(); this.handler = null; L.host(); this.code = L.session ? L.session.code : ''; this.renderLobby(); },
   join(code) { const L = this.ensure(); this.handler = null; L.join(code); this.renderLobby(); },
@@ -2690,7 +2902,7 @@ RENDER.lobby = () => {
       ${['notfound', 'full', 'error'].includes(Net.lastFail) ? `<div class="card" style="color:var(--bad)">${T('on_' + (Net.lastFail === 'error' ? 'err' : Net.lastFail))}</div>` : ''}</div>`;
   } else {
     const seats = (Net.roster.length ? Net.roster : [{ seat: 0, name: '', online: true }]);
-    const stText = { connecting: T('on_connecting'), waiting: T('on_waiting'), open: T('on_open'), reconnecting: T('on_reconn') }[st] || '';
+    const stText = { connecting: T('on_connecting'), waiting: T('on_waiting'), open: T('on_open'), reconnecting: T('on_reconn'), notfound: T('on_nf_wait') }[st] || '';
     h += `<div class="wrap-lobby">
       ${isHost ? `<div class="card"><div class="lbl" style="margin-top:0">${T('on_code')}</div><div class="code">${esc(sess.code)}</div>
         <div class="row" style="margin-top:10px"><button class="btn sm" id="nWa" style="flex:1">💬 ${T('on_invite')}</button><button class="btn sm" id="nCp" style="flex:1">🔗 ${T('on_copy')}</button></div></div>` : `<div class="card"><div class="lbl" style="margin-top:0">${T('on_code')}</div><div class="code">${esc(sess.code)}</div></div>`}
@@ -2698,7 +2910,7 @@ RENDER.lobby = () => {
       <div class="hint">${stText}</div>
       ${isHost ? `<button class="btn pri" id="nStart" ${st === 'open' && Net.roster.filter(p => p.online).length >= 2 ? '' : 'disabled'}>▶ ${T('on_start')}</button>` : `<div class="hint">${T('on_wait_host')}</div>`}
       ${Net.voiceBar()}<div class="hint">${T('v_privacy')}</div>
-      <button class="btn sm" id="nLeave">${T('on_leave')}</button></div>`;
+      <button class="btn sm" id="nLeave">${T('on_leave')}</button><div class="hint" style="direction:ltr;opacity:.6;font-size:11px">${Net.info()}</div></div>`;
   }
   el.innerHTML = h; wireBack(el);
   const bk = $('[data-back]', el); if (bk) bk.onclick = () => { if (active) Net.leave(); goBack(); };
@@ -2996,12 +3208,14 @@ const CueView = (function () {
       <div class="pwr ${S.lefty ? 'left' : ''}" data-pwr><div class="trk"><div class="fill"></div><div class="knob"></div></div><small>${T('c_power')}</small></div>
       <div class="spin ${S.lefty ? 'right' : ''}" data-spin aria-label="${T('c_spin')}"><div class="sph"><i class="ch"></i><i class="cv2"></i><i class="dot"></i></div></div>
       <div class="tl ${S.lefty ? 'right' : ''}"><button data-zoom aria-label="${T('c_zoom')}">${IC.zoom}</button><button data-view aria-label="${T('c_view')}">${IC.top}</button><button data-replay aria-label="${T('c_replay')}" style="display:none">${IC.replay}</button></div>
+      <button class="tmap" data-map aria-label="${T('c_map')}" style="display:none"><canvas></canvas></button><div class="say" data-say></div>
       <div class="fine" data-fine aria-label="${T('c_fine')}"><b>◀</b><div class="tk"></div><b>▶</b></div>
       ${this.net ? '<div class="vwrap">' + Net.voiceBar() + '</div>' : ''}<div class="countdown" data-cd></div>`;
       this.cv = $('.cvs', el); this.ctx = this.cv.getContext('2d');
       $('[data-pause]', el).onclick = () => this.onBack(); $('[data-snd]', el).onclick = e => { S.sound = !S.sound; saveS(); e.currentTarget.innerHTML = S.sound ? IC.snd : IC.mute; };
       $('[data-zoom]', el).onclick = () => { this.poke(); this.zoomPref = this.zoomPref < 1.5 ? 2 : this.zoomPref < 2.5 ? 3.2 : 1; this.cam.zoom = this.zoomPref; this.camManual = false; SFX.tap(); };
       $('[data-replay]', el).onclick = () => this.startReplay();
+      $('[data-map]', el).onclick = () => $('[data-view]', el).click();
       $('[data-view]', el).onclick = () => { if (!this.v3 || !this.canAct()) return; this.poke(); this.viewNow = S.cam3 = this.cam.mode === 'top' ? 'cue' : 'top'; saveS(); SFX.tap(); };
       if (this.net) Net.wireVoice(el);
       this.bindInput(); this.bindControls(); setTimeout(() => this.layout(), 0);
@@ -3164,6 +3378,7 @@ const CueView = (function () {
       } else if (R.pts > 0 && (snk || g.kind === 'pb' || g.kind === 'p14' || g.kind === 'c3')) this.banner(T('c_pts', { n: R.pts }), 'good');
       else if (R.potted.length) this.banner(T('c_pot'), 'good');
       else if (R.keep === false && !g.over && this.mode !== 'two' && g.kind !== 'c3') this.banner(T('c_miss'), '');
+      if (!g.over) { const good = !R.foul.length && R.keep && (R.pts > 0 || R.potted.length); if (who === 1) this.say(good ? 'pot' : 'miss'); else if (R.foul.length) this.say('yf'); else if (good) this.say('yp'); }
       for (const m of R.msg) this.banner(T('c_m_' + m), 'info');
       if (R.swap) this.rebuildBalls();
       if (this.mode === 'two' && !g.over && g.turn !== who) this.banner(T('c_turn', { n: this.nameOf(g.turn) }), '');
@@ -3218,7 +3433,8 @@ const CueView = (function () {
         const r = end.res; let title, win = false;
         if (m === 'two') title = T('p_wins', { n: this.nameOf(r) }); else { win = r === (this.net ? this.me : 0); title = win ? T('win') : T('lose'); }
         if (m === 'two') { Meta.after(this.kind, 'two', true); SFX.win(); } else { st.games++; if (win) st.wins++; saveP(); Meta.after(this.kind, m, win); win ? SFX.win() : SFX.lose(); }
-        html = `<h3>${title}</h3>${sc}`; btns = `<button class="btn pri" data-e="again">${T(this.net ? 'rematch' : 'retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`;
+        const rv = m === 'cpu' ? `<div class="rvend">${avHTML(RIVAL[this.botLvl], win ? 'upset' : 'happy')}${this.botLvl > 1 && S.talk ? `<p>${esc(T('tk_' + this.botLvl + '_' + (win ? 'lose' : 'win')))}</p>` : ''}</div>` : '';
+        html = `<h3>${title}</h3>${rv}${sc}`; btns = `<button class="btn pri" data-e="again">${T(this.net ? 'rematch' : 'retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`;
       }
       setTimeout(() => { const o = openOv(html + btns); o.dataset.nobk = 1; $$('[data-e]', o).forEach(b => b.onclick = () => { closeOv(o); this.endAct(b.dataset.e); }); }, 350);
     }
@@ -3369,10 +3585,32 @@ const CueView = (function () {
     draw3() {
       const g = this.g, s = this.rp ? this.rp.s : g.s, aiming = this.state === 'aim' && !this.rp && s.on[0], mine = this.humanTurn(), a = this.cueAnim; let cue = null;
       if (aiming && !(this.bot && !a)) { let pull = this.pw; if (a) { pull = a.pShow; const t2 = a.t - a.tRot - a.tPull; if (t2 > 0) pull = a.pShow * Math.max(0, 1 - t2 / a.tStrike); } cue = { ang: this.ang, pull, sa: this.sa, sb: this.sb }; }
-      this.v3.draw({ s, cue, hand: aiming && g.ih && mine && !this.bot ? g.ih : null, aid: aiming && mine && !a && !this.bot && +S.aid > 0 ? this.aidLines(+S.aid) : null });
+      this.aidT = aiming && mine && !a && !this.bot && +S.aid > 0 ? this.aidTarget() : null; this.drawMap(aiming && mine && !this.bot && this.cam.mode === 'cue');
+      this.v3.draw({ s, cue, target: this.aidT, hand: aiming && g.ih && mine && !this.bot ? g.ih : null, aid: aiming && mine && !a && !this.bot && +S.aid > 0 ? this.aidLines(+S.aid) : null });
       const vb = $('[data-view]', this.el), top = this.cam.mode === 'top'; if (vb && this._top !== top) { this._top = top; vb.innerHTML = top ? IC.cue : IC.top; }
       if (S.fps && this._fps !== this.v3.fps) { this._fps = this.v3.fps; let f = $('.fpsb', this.el); if (!f) { f = document.createElement('div'); f.className = 'fpsb'; this.el.appendChild(f); } f.textContent = this.v3.fps + ' FPS · ' + Math.round(this.v3.q * 100) + '%'; }
       this.updateDom(); if (this._pwrUpdate) { this._pwrUpdate(); this._spinUpdate(); }
+    }
+    aidTarget() {      // where the ball that will be hit is heading: up to the next ball, the cushion, or a pocket
+      const g = this.g, s = g.s, sp = g.sp, d = this.cueDir(), r = C.ray(s, sp, d[0], d[1]); if (!r || r.hit < 0) return null;
+      const ox = s.x[r.hit], oy = s.y[r.hit]; let nx = ox - r.gx, ny = oy - r.gy; const l = Math.hypot(nx, ny) || 1; nx /= l; ny /= l;
+      const q = C.ray(s, sp, nx, ny, [ox, oy]); if (!q) return null; const T = { hit: r.hit, from: [ox, oy], end: [q.gx, q.gy], pocket: -1 }, far = Math.hypot(q.gx - ox, q.gy - oy);
+      sp.pk.forEach((p, i) => { const ax = p[0] - ox, ay = p[1] - oy, t = ax * nx + ay * ny, off = Math.abs(ax * ny - ay * nx); if (t <= 0 || off > sp.R * 1.15 || (q.hit >= 0 && far < t - 2 * sp.R) || Math.hypot(q.gx - p[0], q.gy - p[1]) > 0.17) return; T.pocket = i; T.end = [p[0], p[1]]; });
+      return T;
+    }
+    drawMap(on) {      // behind the cue a side pocket can be outside the picture: a small map always shows the whole table and the line up to the pocket
+      const el = $('[data-map]', this.el); if (!el) return; if (el._on !== on) { el._on = on; el.style.display = on ? '' : 'none'; } if (!on) return;
+      const g = this.g, s = g.s, sp = g.sp, P = V.PAD, rot = this.cam.rot, cv = el.firstChild, d = Math.min(3, window.devicePixelRatio || 1), LL = sp.L + 2 * P, WW = sp.W + 2 * P, k = rot ? Math.min(92 / WW, 164 / LL) : 118 / LL, w = (rot ? WW : LL) * k, h = (rot ? LL : WW) * k;
+      if (cv.width !== Math.round(w * d) || cv._r !== rot) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); cv.style.width = w + 'px'; cv.style.height = h + 'px'; cv._r = rot; const b = cv._bg = document.createElement('canvas'); b.width = cv.width; b.height = cv.height; const x = b.getContext('2d'); x.imageSmoothingQuality = 'high'; if (rot) { x.translate(0, b.height); x.rotate(-Math.PI / 2); x.drawImage(this.tex.cv, 0, 0, b.height, b.width); } else x.drawImage(this.tex.cv, 0, 0, b.width, b.height); }
+      const c = cv.getContext('2d'), q = k * d, U = (x, y) => rot ? [(sp.W - y + P) * q, (sp.L - x + P) * q] : [(x + P) * q, (sp.W - y + P) * q]; c.drawImage(cv._bg, 0, 0);
+      const T = this.aidT, dir = this.cueDir(), me = U(s.x[0], s.y[0]), ln = (a, b, col, wd, dash) => { c.strokeStyle = col; c.lineWidth = wd * d; c.setLineDash(dash ? [3 * d, 2 * d] : []); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); c.setLineDash([]); };
+      ln(U(s.x[0] - dir[0] * 0.55, s.y[0] - dir[1] * 0.55), me, '#e8c48c', 2.2);
+      if (+S.aid > 0) { const r = C.ray(s, sp, dir[0], dir[1]); if (r) ln(me, U(r.gx, r.gy), '#fff', 1.4); if (T) { const e = U(T.end[0], T.end[1]); ln(U(T.from[0], T.from[1]), e, '#ffd257', 1.6, T.pocket < 0); if (T.pocket >= 0) { c.strokeStyle = '#ffd257'; c.lineWidth = 2.2 * d; c.beginPath(); c.arc(e[0], e[1], (5.5 + Math.sin(this.t * 6)) * d, 0, 7); c.stroke(); } } }
+      const br = Math.max(2.5 * d, sp.R * q * 1.25); for (let i = s.n - 1; i >= 0; i--) { if (!s.on[i]) continue; const p = U(s.x[i], s.y[i]), l = this.balls[i].look; c.fillStyle = l.cue ? '#fff' : l.col; c.beginPath(); c.arc(p[0], p[1], br, 0, 7); c.fill(); c.lineWidth = 0.8 * d; c.strokeStyle = l.stripe ? '#fff' : 'rgba(0,0,0,.55)'; c.stroke(); }
+    }
+    say(ev, sure) {      // the rival comments on what just happened; never delays anything
+      if (this.mode !== 'cpu' || this.botLvl < 2 || !S.talk) return; const now = performance.now(); if (!sure && (now - (this._said || -1e9) < 7000 || Math.random() > 0.55)) return; this._said = now;
+      const o = T('tk_' + this.botLvl + '_' + ev).split('|'), e = $('[data-say]', this.el); if (!e) return; e.textContent = o[(Math.random() * o.length) | 0]; e.classList.add('on'); clearTimeout(this._st); this._st = setTimeout(() => e.classList.remove('on'), 3000);
     }
     aidLines(level) {      // the same aiming help as the flat view, as plain lines
       const g = this.g, s = g.s, sp = g.sp, d = this.cueDir();
@@ -3382,7 +3620,7 @@ const CueView = (function () {
         const P = this.pred; if (!P) return null; const lines = []; P.paths.forEach((pa, i) => { if (pa && pa.length > 1) lines.push({ pts: pa, main: i === 0, dash: i !== 0 }); }); const r = C.ray(s, sp, d[0], d[1]); return { lines, ghost: r ? [r.gx, r.gy] : null };
       }
       const r = C.ray(s, sp, d[0], d[1]); if (!r) return null; const lines = [{ pts: [[s.x[0], s.y[0]], [r.gx, r.gy]], main: true }];
-      if (r.hit >= 0) { const ox = s.x[r.hit], oy = s.y[r.hit]; let nx = ox - r.gx, ny = oy - r.gy; const nl = Math.hypot(nx, ny) || 1; nx /= nl; ny /= nl; lines.push({ pts: [[ox, oy], [ox + nx * 0.45, oy + ny * 0.45]], dash: true }); const dn = d[0] * nx + d[1] * ny; let tx = d[0] - dn * nx, ty = d[1] - dn * ny; const tl = Math.hypot(tx, ty); if (tl > 0.02) { tx /= tl; ty /= tl; const len = 0.28 * tl; lines.push({ pts: [[r.gx, r.gy], [r.gx + tx * len, r.gy + ty * len]], main: true }); } }
+      if (r.hit >= 0) { const ox = s.x[r.hit], oy = s.y[r.hit]; let nx = ox - r.gx, ny = oy - r.gy; const nl = Math.hypot(nx, ny) || 1; nx /= nl; ny /= nl; lines.push({ pts: [[ox, oy], this.aidT ? this.aidT.end : [ox + nx * 0.45, oy + ny * 0.45]], dash: true }); const dn = d[0] * nx + d[1] * ny; let tx = d[0] - dn * nx, ty = d[1] - dn * ny; const tl = Math.hypot(tx, ty); if (tl > 0.02) { tx /= tl; ty /= tl; const len = 0.28 * tl; lines.push({ pts: [[r.gx, r.gy], [r.gx + tx * len, r.gy + ty * len]], main: true }); } }
       return { lines, ghost: [r.gx, r.gy] };
     }
     drawHandRegion(c) {
@@ -3522,24 +3760,30 @@ const Meta = {
 };
 /* ---------- בית ---------- */
 function nextLevelOf(g) { const L = pg(g).lv, N = NLEV(g); for (let i = 1; i <= N; i++) if (!L[i]) return i; return 0; }
+function quickOf(g) {      // the big button repeats what was played last in this game
+  const m = (META.mode || {})[g] || { m: 'cpu', lv: 2 }; if (m.m === 'two') return { txt: T('m_two'), run: () => Games[g].startTwo() };
+  const lv = Math.max(1, Math.min(4, m.lv || 2)); return { txt: T('h_vs', { n: T('rv_' + lv) }), run: () => Games[g].startCpu(lv) };
+}
 RENDER.home = () => {
   const el = $('#home'), dt = dailyTarget(), done = !!META.daily.done[dt.date], last = META.last && META.last.g, nl = last ? nextLevelOf(last) : 0;
   const streak = META.daily.last && dayNo() - dayNo(META.daily.last) <= 1 ? META.daily.streak : 0;
   const wk = []; for (let i = 6; i >= 0; i--) { const d = new Date(Date.now() - i * 864e5), k = dayKey(d); wk.push(`<i class="${META.daily.done[k] ? 'on' : ''} ${i === 0 ? 'today' : ''}">${['א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ש'][d.getDay()] && S.lang === 'he' ? ['א', 'ב', 'ג', 'ד', 'ה', 'ו', 'ש'][d.getDay()] : ['S', 'M', 'T', 'W', 'T', 'F', 'S'][d.getDay()]}</i>`); }
-  el.innerHTML = `<div class="hero">
-    <div class="toprow"><button class="me" data-act="me"><span class="av">${avHTML(S.av)}</span><span>${esc(nameOr())}</span></button>
-    <div class="quick"><button data-act="theme" aria-label="${T('theme')}">🎨</button><button data-act="mode" aria-label="${T('daymode')}">${S.mode === 'day' ? '☀️' : '🌙'}</button><button data-act="about" aria-label="${T('about')}">ℹ️</button></div></div>
-    <div class="wordmark">Cue<i>Nest</i></div><div class="sub">${T('app_sub')}</div>
-    <div class="floaty" aria-hidden="true"><span>🎱</span><span>🔴</span><span>🟡</span><span>🟢</span><span>🔵</span></div></div>
+  const L = GAME_IDS.filter(g => Games[g] && Games[g].ready); if (!L.includes(META.pick)) META.pick = L.includes(last) ? last : L[0]; const g = META.pick, q = quickOf(g);
+  el.innerHTML = `<div class="toprow"><button class="me" data-act="me"><span class="av">${avHTML(S.av)}</span><span>${esc(nameOr())}</span></button><div class="wordmark sm">Cue<i>Nest</i></div>
+    <div class="quick"><button data-act="mode" aria-label="${T('daymode')}">${S.mode === 'day' ? '☀️' : '🌙'}</button><button data-act="settings" aria-label="${T('settings')}">⚙️</button></div></div>
+  <div class="hcard" data-hero><img src="art/hero-${g}.webp" alt=""><button class="har pv" data-act="prev" aria-label="‹">‹</button><button class="har nx" data-act="nextg" aria-label="›">›</button>
+    <div class="hin"><h2>${T('g_' + g)}</h2><p>${T('d_' + g)}</p><button class="hplay" data-act="play"><b>▶ ${T('h_play')}</b><small>${q.txt}</small></button><button class="hopt" data-act="opts">${T('h_opts')}</button></div></div>
+  <div class="gstrip">${L.map(x => `<button class="gt ${x === g ? 'on' : ''}" data-g="${x}">${artImg('tile-' + x) || Games[x].art()}<span>${T('g_' + x)}</span></button>`).join('')}</div>
   ${nl ? `<button class="resume" data-act="resume"><span style="font-size:28px">${GICON[last]}</span><span style="flex:1">${T('cont')}: ${esc(gTitle(last))} · ${T('s_level')} ${nl}</span><span>▶</span></button>` : ''}
-  <button class="dailyb ${done ? 'done' : ''}" data-act="daily"><span class="ic">${done ? '✅' : '📅'}</span><span style="flex:1"><b>${T('daily')}</b><small>${esc(gTitle(dt.g))} · ${T('s_level')} ${dt.n}${streak ? ' · 🔥 ' + T('streak_n', { n: streak }) : ''}</small></span></button>
+  <button class="dailyb ${done ? 'done' : ''}" data-act="daily"><span class="ic">${done ? '✅' : '🎯'}</span><span style="flex:1"><b>${T('daily')}</b><small>${esc(gTitle(dt.g))} · ${T('s_level')} ${dt.n}${streak ? ' · 🔥 ' + T('streak_n', { n: streak }) : ''}</small></span></button>
   <div class="week">${wk.join('')}</div>
-  <div class="tiles">${Object.keys(Games).filter(g => Games[g].ready).map(g => `<div class="tile" data-g="${g}"><div class="art">${artImg('tile-' + g) || Games[g].art()}</div><b>${T('g_' + g)}</b><small>${T('d_' + g)}</small></div>`).join('')}${Object.keys(Games).filter(g => Games[g].ready).length % 2 ? `<div class="tile" style="opacity:.6;cursor:default"><div class="art">${artImg('tile-next1') || '<span style="font-size:52px">🪺</span>'}</div><b>${({he:'בקרוב',en:'Coming soon',ru:'Скоро',es:'Próximamente',ar:'قريباً'})[S.lang] || ''}</b><small>&nbsp;</small></div>` : ''}</div>
-  <div class="tools"><button data-act="rules"><i>📖</i><span>${T('rules')}</span></button><button data-act="album"><i>🃏</i><span>${T('album')}</span></button><button data-act="stats"><i>🏅</i><span>${T('stats')}</span></button><button data-act="settings"><i>⚙️</i><span>${T('settings')}</span></button></div>
+  <div class="tools"><button data-act="rules"><i>📖</i><span>${T('rules')}</span></button><button data-act="album"><i>🃏</i><span>${T('album')}</span></button><button data-act="stats"><i>🏅</i><span>${T('stats')}</span></button><button data-act="about"><i>ℹ️</i><span>${T('about')}</span></button></div>
   <div class="badge">AppNest · <b>CueNest</b> · v${APP_VERSION}</div>`;
-  $$('[data-g]', el).forEach(t => t.onclick = () => { SFX.tap(); openGame(t.dataset.g); });
+  const pick = x => { META.pick = x; saveMeta(); SFX.tap(); const y = el.scrollTop; render('home'); el.scrollTop = y; }, step = d => pick(L[(L.indexOf(g) + d + L.length) % L.length]);
+  $$('[data-g]', el).forEach(t => t.onclick = () => pick(t.dataset.g));
+  const hc = $('[data-hero]', el); let sx = null; hc.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true }); hc.addEventListener('touchend', e => { if (sx === null) return; const d = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(d) > 45) step((d < 0 ? 1 : -1) * (document.documentElement.dir === 'rtl' ? -1 : 1)); });
   const A = (a, f) => { const b = $('[data-act=' + a + ']', el); if (b) b.onclick = () => { SFX.tap(); f(); }; };
-  A('me', playersBox); A('theme', () => { S.theme = THEMES[(THEMES.indexOf(S.theme) + 1) % THEMES.length]; saveS(); applyTheme(); toast(T('theme') + ': ' + T('th_' + S.theme), 1200); });
+  A('me', playersBox); A('prev', () => step(-1)); A('nextg', () => step(1)); A('opts', () => openGame(g)); A('play', () => { curGame = g; q.run(); });
   A('mode', () => { S.mode = S.mode === 'day' ? 'night' : 'day'; saveS(); applyTheme(); render('home'); });
   A('about', () => { show('about'); render('about'); }); A('settings', () => { show('settings'); render('settings'); });
   A('rules', () => { show('rules'); render('rules'); }); A('album', () => { show('album'); render('album'); }); A('stats', () => { show('stats'); render('stats'); });
@@ -3575,7 +3819,7 @@ RENDER.settings = () => {
   <div class="card"><div class="lbl" style="margin-top:0">${T('name')}</div><input class="txt" id="sName" maxlength="14" value="${esc(S.name)}" placeholder="${T('you')}"><div class="lbl">${T('pick_av')}</div><div class="avs" id="sAv">${AVATARS.map(a => `<button data-a="${a}" class="${S.av === a ? 'on' : ''}">${avHTML(a)}</button>`).join('')}</div></div>
   <div class="card"><h3>${T('lang')}</h3>${seg('lang', [['he', 'עברית'], ['en', 'English'], ['ru', 'Русский'], ['es', 'Español'], ['ar', 'العربية']], S.lang)}</div>
   <div class="card"><h3>${T('look')}</h3><div class="lbl" style="margin-top:0">${T('theme')}</div>${seg('theme', THEMES.map(t => [t, T('th_' + t)]), S.theme)}<div class="lbl">${T('daymode')}</div>${seg('mode', [['night', '🌙 ' + T('night')], ['day', '☀️ ' + T('day')]], S.mode)}</div>
-  <div class="card"><h3>${T('gameplay')}</h3>${[['sound', 'sound'], ['vib', 'vib'], ['lefty', 'c_lefty'], ['fps', 'c_fps']].map(([k, t]) => `<div class="sw"><span>${T(t)}</span><input type="checkbox" data-k="${k}" ${S[k] ? 'checked' : ''}></div>`).join('')}</div>
+  <div class="card"><h3>${T('gameplay')}</h3>${[['sound', 'sound'], ['vib', 'vib'], ['lefty', 'c_lefty'], ['talk', 'c_talk'], ['fps', 'c_fps']].map(([k, t]) => `<div class="sw"><span>${T(t)}</span><input type="checkbox" data-k="${k}" ${S[k] ? 'checked' : ''}></div>`).join('')}</div>
   <div class="card"><h3>${T('c_view')}</h3>${seg('view', [['3d', T('c_view3')], ['2d', T('c_view2')]], S.view)}<p class="hint" style="text-align:start;margin-bottom:0">${T('c_view_d')}</p></div>
   <div class="card"><h3>${T('c_aid')}</h3>${seg('aid', [['0', T('c_aid0')], ['1', T('c_aid1')], ['2', T('c_aid2')]], String(S.aid))}<div class="lbl">${T('c_felt')}</div>${seg('felt', [['0', T('c_felt0')], ['1', T('c_felt1')], ['2', T('c_felt2')], ['3', T('c_felt3')]], String(S.felt))}</div>
   <div class="card"><h3>${T('backup')}</h3><p class="hint" style="text-align:start">${T('backup_d')}</p><div class="row"><button class="btn" id="bkOut" style="flex:1">⬇️ ${T('export')}</button><button class="btn" id="bkIn" style="flex:1">⬆️ ${T('import')}</button></div><input type="file" id="bkFile" accept="application/json,.json" style="display:none"></div>
@@ -3631,6 +3875,7 @@ function showGuide() {
 }
 if (navigator.storage && navigator.storage.persist) navigator.storage.persist().catch(() => {});
 
+GAME_IDS.forEach(g => { const G = Games[g], c = G.startCpu, t = G.startTwo, keep = o => { META.mode = Object.assign({}, META.mode, { [g]: o }); META.pick = g; saveMeta(); }; G.startCpu = function (lv) { keep({ m: 'cpu', lv }); return c.call(G, lv); }; G.startTwo = function () { keep({ m: 'two' }); return t.call(G); }; });
 GAME_IDS.forEach(g => { const G0 = Games[g], f = G0.startSolo; if (!f) return; G0.startSolo = function (n) { META.last = { g, n }; saveMeta(); return f.call(G0, n); }; });
 
 </script>
