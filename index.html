@@ -302,6 +302,37 @@ input.txt:focus{border-color:var(--acc)}
 .hplay{background:linear-gradient(180deg,#ffd978,#e6b54a)}
 @media (max-width:380px){.wordmark.sm{font-size:22px}#home .me{max-width:40%;font-size:14px;gap:6px;padding-inline-end:10px}#home .me .av{width:38px;height:38px}}
 @media (orientation:landscape) and (min-width:560px){.hcard{display:grid;grid-template-columns:1.15fr 1fr}.hcard>img{aspect-ratio:auto;height:230px;object-position:50% 60%}.hcard .hin{margin:0;padding:12px 58px;display:flex;flex-direction:column;justify-content:center;background:none}.hopt{align-self:center}.har{top:calc(50% - 29px)}.gstrip{grid-template-columns:repeat(8,1fr)}}
+/* ---------- 2.2: the club ---------- */
+.cn{display:inline-flex;align-items:center;gap:4px;font-weight:800;direction:ltr}.cn i{width:1.05em;height:1.05em;border-radius:50%;background:radial-gradient(circle at 35% 30%,#fff2b8,#f0bd3c 45%,#b67a12);box-shadow:inset 0 0 0 .1em rgba(120,70,0,.55);flex:none}
+.earn{display:flex;justify-content:center;align-items:center;gap:3px;font-size:24px;font-weight:900;color:var(--acc);margin:0 0 12px;direction:ltr}
+.carb,.cm{display:flex;align-items:center;gap:12px;width:100%;padding:10px 12px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:inherit;text-align:start;cursor:pointer;margin-bottom:8px;flex-shrink:0}
+.carb{border-color:var(--acc);margin:0 0 8px}.carb .face{width:58px;height:58px;border:2px solid var(--acc)}.cm .face{width:50px;height:50px}
+.ct{flex:1;min-width:0}.ct b{display:block;font-size:17px;line-height:1.2}.ct small{display:block;font-size:13px;color:var(--muted);line-height:1.3;margin-top:2px}.ce{font-weight:800;font-size:15px;color:var(--acc);white-space:nowrap}
+.pbar{display:block;height:6px;border-radius:4px;background:rgba(128,128,128,.3);margin-top:7px;overflow:hidden}.pbar i{display:block;height:100%;background:var(--acc);border-radius:4px}
+.cgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:12px;flex-shrink:0}.cgrid button{padding:10px 2px 8px;border-radius:15px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:inherit;cursor:pointer;min-width:0}.cgrid i{font-style:normal;font-size:26px;display:block;line-height:1.15}.cgrid b{display:block;font-size:13px;line-height:1.15;min-height:30px;display:grid;place-items:center}.cgrid small{font-size:12px;color:var(--acc);display:flex;justify-content:center}.cgrid .cn i{font-size:1em;display:inline-block}
+.lg{margin-bottom:14px}.lg h3{display:flex;justify-content:space-between;margin:12px 4px 8px;font-size:18px;color:var(--acc)}.lg h3 small{color:var(--muted);font-size:13px}.lg.off{opacity:.55}
+.cm.now{border-color:var(--acc)}.lg .cm.now{box-shadow:0 0 0 1px var(--acc) inset}.cm.lock .face{filter:grayscale(1) brightness(.6)}.cm.won{opacity:.85}.cup{font-size:34px;line-height:1;flex:none;width:44px;text-align:center}
+.champ{text-align:center;border-color:var(--acc)}.champ b{font-size:22px;color:var(--acc)}.champ p{margin:6px 0 0}
+.sticky{position:sticky;bottom:0;padding:10px 0 4px;background:linear-gradient(180deg,transparent,var(--bg) 40%);z-index:2}
+.brk{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}.bc3{display:flex;flex-direction:column;justify-content:space-around;gap:5px;min-width:0}.bc3 small{text-align:center;color:var(--muted);font-size:12px;order:-1;flex:none}
+.bp{display:flex;align-items:center;gap:6px;padding:3px 6px 3px 3px;min-height:38px;border-radius:19px;background:rgba(128,128,128,.14);border:1px solid var(--line);min-width:0}.bp .face{width:32px;height:32px;flex:none}.bp b{font-size:13px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.bp.me{border-color:var(--acc);color:var(--acc)}.bp.out{opacity:.4;text-decoration:line-through}.bp:not(:has(.face)){justify-content:center}
+.trl{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.trk1{padding:8px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:inherit;cursor:pointer}.trk1 svg{width:100%;display:block;border-radius:8px}.trk1 b{display:block;margin-top:6px;font-size:15px}.trk1 small{color:var(--acc);font-size:17px;letter-spacing:2px;min-height:22px;display:block}.trk1.lock svg{filter:brightness(.25) blur(1.5px)}
+.purse{display:flex;justify-content:center;font-size:30px;color:var(--acc);margin:0 0 10px}
+.shopg{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.shopg.cue,.shopg.room{grid-template-columns:1fr}.si{padding:10px;border-radius:16px;border:1px solid var(--line);background:var(--card);color:inherit;font-family:inherit;cursor:pointer;display:grid;grid-template-columns:1fr auto;gap:8px 10px;align-items:center;text-align:start}.si>:first-child{grid-column:1/3}.si b{font-size:16px}.si small{font-size:14px;color:var(--acc);font-weight:700}.si.on{border-color:var(--acc);box-shadow:0 0 0 1px var(--acc) inset}
+.pcue{direction:ltr;padding:9px 8px;border-radius:10px;background:linear-gradient(180deg,#1d8a55,#0f5a36)}.pcue svg{width:100%;height:20px;display:block}.pfelt{height:62px;border-radius:10px;border:7px solid #5d3519;background:radial-gradient(circle at 50% 40%,var(--a),var(--b))}.proom{width:100%;aspect-ratio:2.3;object-fit:cover;border-radius:10px;display:block}
+.stat3{row-gap:14px}.rvs{display:grid;grid-template-columns:repeat(4,1fr);text-align:center;gap:6px}.rvs .face{width:46px;height:46px}.rvs b{display:block;font-size:20px;color:var(--acc)}.rvs span{font-size:12px;color:var(--muted)}
+.stt{width:100%;border-collapse:collapse;font-size:14px}.stt th{font-size:12px;color:var(--muted);font-weight:600;padding:4px 2px}.stt td{padding:8px 2px;border-top:1px solid var(--line);text-align:center}.stt td:first-child,.stt th:first-child{text-align:start;font-weight:700}
+.frs{font-size:30px;font-weight:900;color:var(--acc);direction:ltr;margin:0 0 10px}.pc .fr{font-style:normal;display:inline-block;min-width:18px;margin-inline-start:5px;padding:0 4px;border-radius:6px;background:var(--acc);color:#1a1206;text-align:center;font-size:12px}
+.tmap.far{left:auto;right:56px}#play.lefty .tmap.far{right:auto;left:56px}
+.prb{position:absolute;left:8px;bottom:calc(122px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:8px;z-index:3}.lefty .prb{left:auto;right:8px}
+.prb button{width:64px;height:58px;padding:0 2px;border-radius:14px;border:1px solid rgba(255,255,255,.25);background:rgba(12,9,8,.78);color:#fff;font-family:inherit;font-weight:700;font-size:12px;line-height:1.1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;cursor:pointer}.prb button svg{width:22px;height:22px;flex:none}.prb button.on{background:var(--acc);color:#1a1206}
+.topv .prb{flex-direction:row;bottom:calc(116px + env(safe-area-inset-bottom))}.topv .prb button{flex-direction:row;width:auto;height:44px;padding:0 10px;gap:6px;font-size:13px}
+@media (orientation:landscape) and (max-height:520px){.prb{left:auto;right:66px;bottom:14px;flex-direction:row}.lefty .prb{right:auto;left:66px}.trl{grid-template-columns:repeat(4,1fr)}}
+@media (max-width:370px){.cgrid b{font-size:12px}.ct b{font-size:15.5px}}
+.sticky .btn{width:100%;display:block}#tour .btn{width:100%;margin-top:10px}#tour .card{margin-bottom:10px;flex-shrink:0}#practice .cm .cup{font-size:30px}.bp b{font-size:12.5px}
+#play.nine .tmap{top:calc(60px + var(--hud,52px) + env(safe-area-inset-top))}@media (orientation:landscape) and (max-height:520px){#play.nine .tmap{top:calc(12px + var(--hud,44px))}}
+@media (orientation:landscape) and (max-height:520px){.topv .prb{flex-direction:column;right:50px;bottom:14px}.lefty.topv .prb{right:auto;left:50px}.topv .prb button{flex-direction:column;width:60px;height:56px;padding:0 2px;font-size:11.5px;gap:3px}}
+@media (orientation:landscape) and (max-height:385px){.tmap{top:calc(2px + var(--hud,44px))!important}}
 </style>
 </head>
 <body>
@@ -315,8 +346,13 @@ input.txt:focus{border-color:var(--acc)}
 <div id="stats" class="sc"></div>
 <div id="album" class="sc"></div>
 <div id="about" class="sc"></div>
+<div id="career" class="sc"></div>
+<div id="tour" class="sc"></div>
+<div id="tricks" class="sc"></div>
+<div id="practice" class="sc"></div>
+<div id="shop" class="sc"></div>
 <script>
-const ART_FILES = ["hero-c3","hero-p10","hero-p14","hero-p8","hero-p9","hero-pb","hero-snk","hero-snk6","snk-cue","snk-felt","snk-wood","tile-c3","tile-p10","tile-p14","tile-p8","tile-p9","tile-pb","tile-snk","tile-snk6"];
+const ART_FILES = ["hero-c3","hero-p10","hero-p14","hero-p8","hero-p9","hero-pb","hero-snk","hero-snk6","room-arena","room-club","room-sky","snk-cue","snk-felt","snk-wood","tile-c3","tile-p10","tile-p14","tile-p8","tile-p9","tile-pb","tile-snk","tile-snk6"];
 /* ===== src/nestlink.js ===== */
 /* =====================================================================
    NestRelay 1.0 — a detour for NestLink when two phones cannot reach each
@@ -1532,6 +1568,42 @@ const NestLink = (() => {
   if (isNode) module.exports = API; else root.CueLevels = API;
 })(typeof self !== 'undefined' ? self : this);
 
+/* ===== engines/cue_tricks.js ===== */
+/* CueNest — trick shots (pure). Made by tools/tricks_make.js + tricks_pack.js: every shot has a stored solution that was played on the real engine.
+   need: pot = balls that must drop (any = how many of them are enough), keep = must stay, rail = cushions the first target touches, kick = cushions before contact, zone = where the white must stop. */
+(function (root) {
+  'use strict';
+  const LIST = [{"idea":"plant","cue":[1.632,0.367],"balls":[[1.90584,0.83029],[1.63216,0.4729]],"need":{"pot":[2]},"sol":{"a":1.126197,"p":0.45,"sa":0,"sb":0},"ease":1.45},
+    {"idea":"bank","cue":[0.868,0.76],"balls":[[0.922,0.5508]],"need":{"pot":[1],"rail":1},"sol":{"a":-1.318184,"p":0.45,"sa":0,"sb":0},"ease":1.45},
+    {"idea":"plant","cue":[0.63,0.557],"balls":[[1.08604,0.76244],[0.85281,0.87144]],"need":{"pot":[2]},"sol":{"a":0.998653,"p":0.3,"sa":0,"sb":0},"ease":1.225},
+    {"idea":"bank","cue":[1.466,0.323],"balls":[[1.4083,0.34017]],"need":{"pot":[1],"rail":1},"sol":{"a":3.175225,"p":0.45,"sa":0,"sb":0},"ease":1.4},
+    {"idea":"split","cue":[0.737,0.877],"balls":[[1.01102,0.78581],[1.00458,0.8436]],"need":{"pot":[1,2]},"sol":{"a":-0.047068,"p":0.65,"sa":0,"sb":0},"ease":0.875},
+    {"idea":"rail","cue":[1.269,0.464],"balls":[[1.66275,0.02928],[1.66568,0.73968]],"need":{"pot":[1],"keep":[2]},"sol":{"a":-0.809626,"p":0.45,"sa":0,"sb":0},"ease":1.25},
+    {"idea":"split","cue":[0.698,0.788],"balls":[[1.21911,0.73253],[1.21242,0.79029]],"need":{"pot":[1,2]},"sol":{"a":0.067899,"p":0.65,"sa":0,"sb":0},"ease":0.825},
+    {"idea":"stop","cue":[1.113,0.491],"balls":[[1.55381,0.73133]],"need":{"pot":[1],"zone":[1.504,0.704,0.075]},"sol":{"a":0.499151,"p":0.5,"sa":0,"sb":-0.3},"ease":0.65},
+    {"idea":"draw","cue":[1.051,0.99],"balls":[[1.34259,0.79632]],"need":{"pot":[1],"zone":[0.949,1.058,0.13]},"sol":{"a":-0.586307,"p":0.4,"sa":0,"sb":-0.7},"ease":0.575},
+    {"idea":"stop","cue":[1.144,0.832],"balls":[[1.58704,0.5683]],"need":{"pot":[1],"zone":[1.538,0.598,0.075]},"sol":{"a":-0.544053,"p":0.5,"sa":0,"sb":-0.3},"ease":0.625},
+    {"idea":"draw","cue":[1.09,0.79],"balls":[[1.3978,0.62285]],"need":{"pot":[1],"zone":[0.983,0.849,0.13]},"sol":{"a":-0.49749,"p":0.4,"sa":0,"sb":-0.7},"ease":0.525},
+    {"idea":"bank2","cue":[1.642,0.896],"balls":[[1.56176,0.87875]],"need":{"pot":[1],"rail":2},"sol":{"a":-2.929836,"p":0.65,"sa":0,"sb":0},"ease":1.35},
+    {"idea":"fan3","cue":[0.841,0.451],"balls":[[1.13751,0.50176],[1.08009,0.51094],[1.10466,0.45378]],"need":{"pot":[1,2,3]},"sol":{"a":0.132553,"p":0.95,"sa":0,"sb":0},"ease":0.9},
+    {"idea":"kick","cue":[0.777,0.787],"balls":[[2.19549,1.0054],[1.48622,0.89602],[1.47647,0.95923],[1.49597,0.8328]],"need":{"pot":[1],"kick":1},"sol":{"a":5.462881,"p":0.45,"sa":0,"sb":0},"ease":0.325},
+    {"idea":"fan3","cue":[0.854,0.747],"balls":[[1.15587,0.63003],[1.21333,0.63901],[1.12584,0.67982]],"need":{"pot":[1,2,3]},"sol":{"a":-0.243731,"p":0.95,"sa":0,"sb":0},"ease":0.725},
+    {"idea":"kick","cue":[0.829,0.427],"balls":[[2.0786,1.01261],[1.4539,0.71958],[1.42674,0.77749],[1.48107,0.66167]],"need":{"pot":[1],"kick":1},"sol":{"a":0.994838,"p":0.65,"sa":0,"sb":0},"ease":0.275},
+    {"idea":"follow","cue":[1.206,0.799],"balls":[[1.23213,0.476],[1.30218,0.22791]],"need":{"pot":[1,2]},"sol":{"a":-1.478636,"p":0.45,"sa":0,"sb":0.5},"ease":0.35},
+    {"idea":"fan4","cue":[0.703,0.52],"balls":[[1.00015,0.51987],[1.04649,0.48474],[1.05374,0.54244],[1.10008,0.50732]],"need":{"pot":[1,2,3,4],"any":3},"sol":{"a":0.061992,"p":0.75,"sa":0,"sb":0},"ease":0.725},
+    {"idea":"follow","cue":[1.073,0.227],"balls":[[1.17216,0.75296],[1.29159,1.09905]],"need":{"pot":[1,2]},"sol":{"a":1.37755,"p":0.45,"sa":0,"sb":0.5},"ease":0.3}];
+  function check(t, s, ev) {
+  const n = t.need; if (ev.potted.includes(0)) return false; let got = 0; for (const i of n.pot) if (ev.potted.includes(i)) got++; if (got < (n.any || n.pot.length)) return false;
+  if (n.keep && n.keep.some(i => ev.potted.includes(i))) return false;
+  if (n.rail && !(ev.cus.filter(c => c.i === n.pot[0] && !c.tip).length >= n.rail)) return false;
+  if (n.kick) { let k = 0; for (const c of ev.cus) if (c.i === 0 && c.t < ev.firstT) k++; if (k < n.kick || ev.first !== n.pot[0]) return false; }
+  if (n.zone) { const dx = s.x[0] - n.zone[0], dy = s.y[0] - n.zone[1]; if (dx * dx + dy * dy > n.zone[2] * n.zone[2]) return false; }
+  return true;
+}
+  const API = { LIST, check };
+  if (typeof module !== 'undefined' && module.exports) module.exports = API; else root.CueTricks = API;
+})(typeof self !== 'undefined' ? self : this);
+
 /* ===== src/i18n.js ===== */
 /* CueNest — shell strings: he, en, ru, es, ar. Missing key falls back to English. Game strings live in i18n_cue.js */
 const LANG = {
@@ -2645,10 +2717,114 @@ ar: {
   for (const l in A) Object.assign(LANG[l], A[l]);
 })();
 
+/* ===== src/i18n_club.js ===== */
+/* CueNest 2.2 — strings of the club: career, tournament, trick shots, practice, shop, statistics. One row per key: he, en, ru, es, ar. */
+(function () {
+  const R = {
+    k_career: ['קריירה', 'Career', 'Карьера', 'Carrera', 'المسيرة'],
+    k_tour: ['טורניר', 'Tournament', 'Турнир', 'Torneo', 'البطولة'],
+    k_tricks: ['מכות תרגיל', 'Trick shots', 'Трюки', 'Tiros de fantasía', 'ضربات استعراضية'],
+    k_prac: ['אימון', 'Practice', 'Тренировка', 'Práctica', 'تدريب'],
+    k_shop: ['חנות', 'Shop', 'Магазин', 'Tienda', 'المتجر'],
+    k_coins: ['מטבעות', 'Coins', 'Монеты', 'Monedas', 'عملات'],
+    k_of: ['{a} מתוך {b}', '{a} of {b}', '{a} из {b}', '{a} de {b}', '{a} من {b}'],
+    k_career_d: ['15 משחקים מול 11 יריבים, מהמועדון השכונתי ועד הגמר הגדול.', '15 matches against 11 rivals, from the local club to the grand final.', '15 матчей против 11 соперников: от местного клуба до большого финала.', '15 partidas contra 11 rivales, del club del barrio a la gran final.', '15 مباراة ضد 11 خصماً، من نادي الحي إلى النهائي الكبير.'],
+    k_lg1: ['מועדון השכונה', 'The Local Club', 'Местный клуб', 'El club del barrio', 'نادي الحي'],
+    k_lg2: ['ליגת העיר', 'City League', 'Городская лига', 'Liga de la ciudad', 'دوري المدينة'],
+    k_lg3: ['הסיבוב הארצי', 'National Tour', 'Национальный тур', 'Circuito nacional', 'الجولة الوطنية'],
+    k_lg4: ['הפנטהאוז', 'The Penthouse', 'Пентхаус', 'El ático', 'البنتهاوس'],
+    k_lg5: ['הגמר הגדול', 'The Grand Final', 'Большой финал', 'La gran final', 'النهائي الكبير'],
+    k_first: ['עד {n} ניצחונות', 'First to {n}', 'До {n} побед', 'Al mejor: {n} victorias', 'الأول إلى {n}'],
+    k_playnow: ['שחק נגד {n}', 'Play {n}', 'Играть: {n}', 'Jugar contra {n}', 'العب ضد {n}'],
+    k_beaten: ['ניצחת', 'Beaten', 'Победа', 'Vencido', 'فزت عليه'],
+    k_locked: ['נצחו קודם את היריב הקודם', 'Beat the previous rival first', 'Сначала победите предыдущего соперника', 'Primero vence al rival anterior', 'اهزم الخصم السابق أولاً'],
+    k_champ: ['אלוף CueNest!', 'CueNest champion!', 'Чемпион CueNest!', '¡Campeón de CueNest!', 'بطل CueNest!'],
+    k_champ_d: ['ניצחת את כולם. מקל האלופים מחכה לך בחנות.', 'You beat everyone. The champion cue is waiting in the shop.', 'Вы победили всех. Кий чемпиона ждёт в магазине.', 'Los venciste a todos. El taco de campeón te espera en la tienda.', 'هزمت الجميع. عصا البطل بانتظارك في المتجر.'],
+    k_frame_w: ['הפריים שלך!', 'Your frame!', 'Партия ваша!', '¡Mano para ti!', 'الشوط لك!'],
+    k_frame_l: ['הפריים ליריב', 'Frame to the rival', 'Партия за соперником', 'Mano para el rival', 'الشوط للخصم'],
+    k_nextf: ['לפריים הבא', 'Next frame', 'Следующая партия', 'Siguiente mano', 'الشوط التالي'],
+    k_cont: ['המשך', 'Continue', 'Дальше', 'Continuar', 'متابعة'],
+    k_tour_d: ['שמונה שחקנים, שלושה סיבובים. הפסד אחד ואתם בחוץ.', 'Eight players, three rounds. One loss and you are out.', 'Восемь игроков, три раунда. Одно поражение — и вы вылетели.', 'Ocho jugadores, tres rondas. Una derrota y quedas fuera.', 'ثمانية لاعبين وثلاث جولات. خسارة واحدة وتخرج.'],
+    k_t1: ['גביע המועדון', 'Club Cup', 'Кубок клуба', 'Copa del club', 'كأس النادي'],
+    k_t2: ['גביע העיר', 'City Cup', 'Кубок города', 'Copa de la ciudad', 'كأس المدينة'],
+    k_t3: ['גביע האלופים', 'Champions Cup', 'Кубок чемпионов', 'Copa de campeones', 'كأس الأبطال'],
+    k_r0: ['רבע גמר', 'Quarter-final', 'Четвертьфинал', 'Cuartos de final', 'ربع النهائي'],
+    k_r1: ['חצי גמר', 'Semi-final', 'Полуфинал', 'Semifinal', 'نصف النهائي'],
+    k_r2: ['גמר', 'Final', 'Финал', 'Final', 'النهائي'],
+    k_pickg: ['באיזה משחק?', 'Which game?', 'Какая игра?', '¿Qué juego?', 'أي لعبة؟'],
+    k_prize: ['פרס: {n}', 'Prize: {n}', 'Приз: {n}', 'Premio: {n}', 'الجائزة: {n}'],
+    k_cup: ['הגביע שלך!', 'The cup is yours!', 'Кубок ваш!', '¡La copa es tuya!', 'الكأس لك!'],
+    k_out: ['הודחת בשלב: {r}', 'Knocked out: {r}', 'Вылет: {r}', 'Eliminado: {r}', 'خرجت في: {r}'],
+    k_newt: ['טורניר חדש', 'New tournament', 'Новый турнир', 'Torneo nuevo', 'بطولة جديدة'],
+    k_quit_t: ['לעזוב את הטורניר?', 'Leave the tournament?', 'Покинуть турнир?', '¿Abandonar el torneo?', 'هل تريد ترك البطولة؟'],
+    k_leave: ['עזיבת הטורניר', 'Leave tournament', 'Покинуть турнир', 'Abandonar torneo', 'ترك البطولة'],
+    k_you: ['אתם', 'You', 'Вы', 'Tú', 'أنت'],
+    k_tricks_d: ['מכה אחת, הרבה ניסיונות. הכדורים המסומנים בזהב הם המטרה.', 'One shot, as many tries as you like. The balls ringed in gold are the target.', 'Один удар, сколько угодно попыток. Цель — шары в золотом кольце.', 'Un solo tiro, todos los intentos que quieras. Las bolas con aro dorado son el objetivo.', 'ضربة واحدة ومحاولات كثيرة. الكرات ذات الحلقة الذهبية هي الهدف.'],
+    k_try: ['ניסיון {n}', 'Try {n}', 'Попытка {n}', 'Intento {n}', 'محاولة {n}'],
+    k_again: ['כמעט! עוד פעם', 'Close! Again', 'Почти! Ещё раз', '¡Casi! Otra vez', 'كدت! مرة أخرى'],
+    k_demo: ['הדגמה', 'Show me', 'Показать', 'Enséñame', 'أرني'],
+    k_demo_n: ['ככה עושים את זה. עכשיו אתם', 'That is how. Now you', 'Вот так. Теперь вы', 'Así se hace. Ahora tú', 'هكذا تُنفّذ. الآن دورك'],
+    k_trydone: ['הצלחת בניסיון {n}', 'Done on try {n}', 'Получилось с попытки {n}', 'Logrado al intento {n}', 'نجحت في المحاولة {n}'],
+    k_t_split: ['פרידה', 'The Split', 'Разделение', 'La separación', 'الانفصال'],
+    k_g_split: ['שני הכדורים לכיסים במכה אחת', 'Pot both balls in one shot', 'Забейте оба шара одним ударом', 'Mete las dos bolas de un tiro', 'أدخل الكرتين بضربة واحدة'],
+    k_t_plant: ['שרשרת', 'The Chain', 'Цепочка', 'La cadena', 'السلسلة'],
+    k_g_plant: ['הכניסו את הכדור המסומן דרך הכדור השני', 'Pot the ringed ball through the other one', 'Забейте отмеченный шар через другой', 'Mete la bola marcada usando la otra', 'أدخل الكرة المحددة عبر الأخرى'],
+    k_t_bank: ['דופן אחת', 'One Cushion', 'Один борт', 'Una banda', 'حافة واحدة'],
+    k_g_bank: ['הכדור חייב לגעת בדופן לפני הכיס', 'The ball must touch a cushion before the pocket', 'Шар должен коснуться борта до лузы', 'La bola debe tocar una banda antes de la tronera', 'يجب أن تلمس الكرة الحافة قبل الجيب'],
+    k_t_bank2: ['שתי דפנות', 'Two Cushions', 'Два борта', 'Dos bandas', 'حافتان'],
+    k_g_bank2: ['הכדור חייב לגעת בשתי דפנות לפני הכיס', 'The ball must touch two cushions before the pocket', 'Шар должен коснуться двух бортов до лузы', 'La bola debe tocar dos bandas antes de la tronera', 'يجب أن تلمس الكرة حافتين قبل الجيب'],
+    k_t_rail: ['צמוד לדופן', 'Along the Rail', 'Вдоль борта', 'Pegada a la banda', 'بمحاذاة الحافة'],
+    k_g_rail: ['הכניסו את הכדור הצמוד, בלי להכניס את השני', 'Pot the ball on the rail, not the other one', 'Забейте шар у борта, но не второй', 'Mete la bola pegada, no la otra', 'أدخل الكرة الملاصقة للحافة دون الأخرى'],
+    k_t_draw: ['חזור אליי', 'Come Back', 'Вернись', 'Vuelve', 'عُد إليّ'],
+    k_g_draw: ['הכניסו את הכדור, והלבן חוזר לתוך העיגול', 'Pot the ball and bring the white back into the circle', 'Забейте шар и верните биток в круг', 'Mete la bola y trae la blanca al círculo', 'أدخل الكرة وأعد البيضاء إلى الدائرة'],
+    k_t_stop: ['עצור במקום', 'Stop Dead', 'Стоп', 'Frena en seco', 'توقف مكانك'],
+    k_g_stop: ['הכניסו את הכדור, והלבן נעצר בתוך העיגול', 'Pot the ball and stop the white inside the circle', 'Забейте шар, биток должен остановиться в круге', 'Mete la bola y frena la blanca dentro del círculo', 'أدخل الكرة وأوقف البيضاء داخل الدائرة'],
+    k_t_follow: ['רודף אחריו', 'The Chase', 'Погоня', 'La persecución', 'المطاردة'],
+    k_g_follow: ['הלבן ממשיך קדימה: שני הכדורים לכיסים', 'The white follows through: pot both balls', 'Биток идёт следом: забейте оба шара', 'La blanca sigue adelante: mete las dos bolas', 'البيضاء تتابع للأمام: أدخل الكرتين'],
+    k_t_kick: ['מאחורי הקיר', 'Behind the Wall', 'За стеной', 'Tras el muro', 'خلف الجدار'],
+    k_g_kick: ['הלבן נוגע קודם בדופן ועוקף את הקיר', 'The white goes off a cushion first, around the wall', 'Биток сначала от борта, в обход стены', 'La blanca toca banda primero y rodea el muro', 'البيضاء تلمس الحافة أولاً وتلتف حول الجدار'],
+    k_t_fan3: ['שלישייה', 'Three at Once', 'Сразу три', 'Tres a la vez', 'ثلاث معاً'],
+    k_g_fan3: ['שלושה כדורים במכה אחת', 'Three balls in one shot', 'Три шара одним ударом', 'Tres bolas de un tiro', 'ثلاث كرات بضربة واحدة'],
+    k_t_fan4: ['זיקוקים', 'Fireworks', 'Фейерверк', 'Fuegos artificiales', 'ألعاب نارية'],
+    k_g_fan4: ['לפחות שלושה מארבעת הכדורים במכה אחת', 'At least three of the four balls in one shot', 'Не меньше трёх из четырёх шаров одним ударом', 'Al menos tres de las cuatro bolas de un tiro', 'ثلاث على الأقل من أربع كرات بضربة واحدة'],
+    k_prac_d: ['בלי יריב ובלי חוקים. אפשר להזיז כדורים ולחזור על אותה מכה שוב ושוב.', 'No rival, no rules. Move the balls and repeat the same shot again and again.', 'Без соперника и правил. Двигайте шары и повторяйте удар сколько угодно.', 'Sin rival ni reglas. Mueve las bolas y repite el mismo tiro las veces que quieras.', 'بلا خصم وبلا قواعد. حرّك الكرات وكرر الضربة نفسها مراراً.'],
+    k_p_open: ['כדורים מפוזרים', 'Open table', 'Открытый стол', 'Mesa abierta', 'طاولة مفتوحة'],
+    k_p_open_d: ['שמונה כדורים פזורים, מתחילים לקלוע', 'Eight loose balls, start potting', 'Восемь разбросанных шаров', 'Ocho bolas sueltas, a meterlas', 'ثماني كرات متفرقة، ابدأ التسديد'],
+    k_p_p8: ['פתיחה: 8 כדורים', 'Break: 8-ball', 'Разбой: восьмёрка', 'Saque: bola 8', 'ضربة البداية: 8 كرات'],
+    k_p_p9: ['פתיחה: 9 כדורים', 'Break: 9-ball', 'Разбой: девятка', 'Saque: bola 9', 'ضربة البداية: 9 كرات'],
+    k_p_snk: ['שולחן סנוקר מלא', 'Full snooker table', 'Полный снукерный стол', 'Mesa de snooker completa', 'طاولة سنوكر كاملة'],
+    k_p_rack_d: ['המשולש המלא מחכה למכה הראשונה', 'A full rack waiting for the first shot', 'Полная пирамида ждёт первого удара', 'Todas las bolas esperan el primer tiro', 'المثلث الكامل بانتظار الضربة الأولى'],
+    k_retry: ['אותה מכה', 'Same shot', 'Тот же удар', 'Mismo tiro', 'الضربة نفسها'],
+    k_hand: ['הזזה', 'Move', 'Двигать', 'Mover', 'تحريك'],
+    k_rack: ['מחדש', 'Reset', 'Заново', 'Reiniciar', 'من جديد'],
+    k_hand_on: ['גררו כל כדור למקום שרוצים', 'Drag any ball where you want it', 'Перетащите любой шар куда нужно', 'Arrastra cualquier bola', 'اسحب أي كرة إلى المكان الذي تريده'],
+    k_prac_h: ['אימון חופשי', 'Free practice', 'Свободная тренировка', 'Práctica libre', 'تدريب حر'],
+    k_potted: ['נכנסו', 'Potted', 'Забито', 'Metidas', 'دخلت'],
+    k_cues: ['מקלות', 'Cues', 'Кии', 'Tacos', 'العصي'],
+    k_felts: ['בדים', 'Cloths', 'Сукно', 'Paños', 'القماش'],
+    k_rooms: ['חדרים', 'Rooms', 'Залы', 'Salas', 'القاعات'],
+    k_shop_d: ['הכול למראה בלבד. המקל לא משנה את המכה.', 'Looks only. A cue never changes the shot.', 'Только внешний вид. Кий не влияет на удар.', 'Solo apariencia. El taco no cambia el tiro.', 'للمظهر فقط. العصا لا تغيّر الضربة.'],
+    k_buy_q: ['לקנות את "{n}" ב־{p} מטבעות?', 'Buy "{n}" for {p} coins?', 'Купить «{n}» за {p} монет?', '¿Comprar "{n}" por {p} monedas?', 'شراء "{n}" مقابل {p} عملة؟'],
+    k_need: ['חסרים {n} מטבעות. מנצחים משחקים ושלבים כדי להרוויח', '{n} coins short. Win matches and levels to earn more', 'Не хватает {n} монет. Побеждайте, чтобы заработать', 'Faltan {n} monedas. Gana partidas para conseguir más', 'ينقصك {n} عملة. افز بالمباريات والمراحل لتكسب المزيد'],
+    k_inuse: ['בשימוש', 'In use', 'Используется', 'En uso', 'مستخدم'],
+    k_use: ['בחירה', 'Use', 'Выбрать', 'Usar', 'اختيار'],
+    k_career_only: ['פרס הקריירה', 'Career prize', 'Приз карьеры', 'Premio de carrera', 'جائزة المسيرة'],
+    k_q0: ['קלאסי', 'Classic', 'Классика', 'Clásico', 'كلاسيكي'], k_q1: ['אלון', 'Oak', 'Дуб', 'Roble', 'بلوط'], k_q2: ['אוקיינוס', 'Ocean', 'Океан', 'Océano', 'محيط'], k_q3: ['אזמרגד', 'Emerald', 'Изумруд', 'Esmeralda', 'زمرد'],
+    k_q4: ['אש', 'Fire', 'Огонь', 'Fuego', 'نار'], k_q5: ['לילה', 'Midnight', 'Полночь', 'Medianoche', 'منتصف الليل'], k_q6: ['מלכותי', 'Royal', 'Королевский', 'Real', 'ملكي'], k_q7: ['מקל האלופים', 'Champion', 'Чемпион', 'Campeón', 'عصا البطل'],
+    c_felt4: ['טורקיז', 'Teal', 'Бирюза', 'Turquesa', 'فيروزي'], c_felt5: ['סגול', 'Purple', 'Фиолетовый', 'Morado', 'بنفسجي'], c_felt6: ['פחם', 'Charcoal', 'Уголь', 'Carbón', 'فحمي'], c_felt7: ['זהב חולות', 'Sand gold', 'Песочное золото', 'Oro arena', 'ذهبي رملي'],
+    k_rm_club: ['המועדון', 'The Club', 'Клуб', 'El club', 'النادي'], k_rm_sky: ['פנטהאוז בלילה', 'Night Penthouse', 'Ночной пентхаус', 'Ático nocturno', 'بنتهاوس ليلي'], k_rm_arena: ['אולם הגמר', 'The Arena', 'Арена', 'La arena', 'قاعة النهائي'],
+    k_stats: ['המשחק שלי', 'My game', 'Моя игра', 'Mi juego', 'لعبي'],
+    k_s_m: ['משחקים', 'Matches', 'Матчи', 'Partidas', 'مباريات'], k_s_w: ['ניצחונות', 'Wins', 'Победы', 'Victorias', 'انتصارات'], k_s_pot: ['קליעה', 'Potting', 'Точность', 'Acierto', 'الدقة'], k_s_run: ['רצף שיא', 'Best run', 'Лучшая серия', 'Mejor racha', 'أفضل سلسلة'], k_s_foul: ['עבירות למשחק', 'Fouls per match', 'Фолы за матч', 'Faltas por partida', 'أخطاء لكل مباراة'], k_s_brk: ['ברייק שיא', 'Best break', 'Лучший брейк', 'Mejor tacada', 'أعلى بريك'], k_s_cups: ['גביעים', 'Cups', 'Кубки', 'Copas', 'كؤوس'], k_s_lvl: ['ניצחונות לפי יריב', 'Wins by rival', 'Победы по соперникам', 'Victorias por rival', 'الانتصارات حسب الخصم'],
+    k_s_none: ['אחרי המשחק הראשון מול יריב יופיעו כאן המספרים שלך.', 'Your numbers appear here after the first match against a rival.', 'Ваши цифры появятся после первого матча с соперником.', 'Tus números aparecerán tras la primera partida contra un rival.', 'ستظهر أرقامك هنا بعد أول مباراة ضد خصم.'],
+    'k_n_01': ['כרמן', 'Carmen', 'Кармен', 'Carmen', 'كارمن'], 'k_n_02': ['בני', 'Benny', 'Бенни', 'Benny', 'بيني'], 'k_n_03': ['רותי', 'Ruth', 'Рут', 'Ruth', 'روتي'], 'k_n_04': ['ליאו', 'Leo', 'Лео', 'Leo', 'ليو'], 'k_n_05': ['גלוריה', 'Gloria', 'Глория', 'Gloria', 'غلوريا'], 'k_n_06': ['הברון', 'The Baron', 'Барон', 'El Barón', 'البارون'], 'k_n_07': ['מאיה', 'Maya', 'Майя', 'Maya', 'مايا'], 'k_n_08': ['מרקו', 'Marco', 'Марко', 'Marco', 'ماركو'], 'k_n_09': ['עומר', 'Omer', 'Омер', 'Omer', 'عومر'], 'k_n_10': ['סקרלט', 'Scarlett', 'Скарлетт', 'Scarlett', 'سكارليت'], 'k_n_11': ['שמעון', 'Simon', 'Шимон', 'Simón', 'شمعون'], 'k_n_12': ['לונה', 'Luna', 'Луна', 'Luna', 'لونا']
+  };
+  ['he', 'en', 'ru', 'es', 'ar'].forEach((l, i) => { for (const k in R) LANG[l][k] = R[k][i]; });
+})();
+
 /* ===== src/app.js ===== */
 'use strict';
 /* CueNest — מעטפת: שפות, אחסון, ניווט, מסכים, אונליין (NestLink). המשחקים נרשמים ב-Games. */
-const APP_VERSION = '2.1.0';
+const APP_VERSION = '2.2.0';
 const $ = (s, r) => (r || document).querySelector(s);
 const $$ = (s, r) => Array.from((r || document).querySelectorAll(s));
 const store = {
@@ -2777,7 +2953,7 @@ RENDER.home = () => {
   $('[data-act=theme]', el).onclick = () => { S.theme = THEMES[(THEMES.indexOf(S.theme) + 1) % THEMES.length]; saveS(); applyTheme(); };
 };
 function openGame(g) { curGame = g; show('gmenu'); render('gmenu'); }
-function backName() { const p = stack[stack.length - 1] || 'home'; return { home: T('home'), gmenu: curGame ? T('g_' + curGame) : T('home'), map: T('m_solo'), lobby: T('m_online'), settings: T('settings'), about: T('about'), rules: T('rules'), stats: T('stats'), album: T('album') }[p] || T('back'); }
+function backName() { const p = stack[stack.length - 1] || 'home'; return { home: T('home'), gmenu: curGame ? T('g_' + curGame) : T('home'), map: T('m_solo'), lobby: T('m_online'), settings: T('settings'), about: T('about'), rules: T('rules'), stats: T('stats'), album: T('album'), career: T('k_career'), tour: T('k_tour'), tricks: T('k_tricks'), practice: T('k_prac'), shop: T('k_shop') }[p] || T('back'); }
 function backBar(title) { return `<div class="top"><button class="back" data-back>${LANG[S.lang].dir === 'rtl' ? '→' : '←'} ${esc(backName())}</button><h1>${title || ''}</h1></div>`; }
 function wireBack(el) { const b = $('[data-back]', el); if (b) b.onclick = () => { SFX.tap(); goBack(); }; }
 RENDER.gmenu = () => {
@@ -2942,7 +3118,7 @@ window.__sn = { get run() { return activeRun; }, get sc() { return curSc; }, get
    Frame used for everything on screen: "UI frame" (u right, v down) = (x, W - y) of the world; the camera then rotates it for portrait phones. */
 const CueView = (function () {
   const C = Cue, K = CueRules;
-  const FELTS = [['#23a064', '#127046'], ['#2f7ec8', '#154f8c'], ['#b83a46', '#7a1f2b'], ['#7b828e', '#4a505a']];
+  const FELTS = [['#23a064', '#127046'], ['#2f7ec8', '#154f8c'], ['#b83a46', '#7a1f2b'], ['#7b828e', '#4a505a'], ['#1b939a', '#0c5a62'], ['#7450bd', '#43297a'], ['#434c5e', '#232935'], ['#c0954f', '#7d5a29']];
   const CW = 0.052, RW = 0.118, PAD = CW + RW;      // cushion thickness, rail wood width, total frame beyond the nose line (metres)
   const hex = h => [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)];
   const mix = (a, b, t) => '#' + [0, 1, 2].map(i => Math.round(hex(a)[i] * (1 - t) + hex(b)[i] * t).toString(16).padStart(2, '0')).join('');
@@ -3080,7 +3256,7 @@ const CueView = (function () {
     resize(w, h, ins) { this.w = w; this.h = h; this.rot = h > w * 1.08 ? 1 : 0; this.ins = ins || this.ins; this.snap(); }
     fitScale() {
       const sp = this.sp, fw = sp.L + 2 * PAD * 0.92, fh = sp.W + 2 * PAD * 0.92, i = this.ins, aw = this.w - i.l - i.r, ah = this.h - i.t - i.b;
-      return this.rot ? Math.min(aw / fh, ah / fw) : Math.min(aw / fw, ah / fh);
+      return Math.max(8, this.rot ? Math.min(aw / fh, ah / fw) : Math.min(aw / fw, ah / fh));
     }
     scale() { return this.fitScale() * this.zoom; }
     centre() {      // screen point where the view centre sits
@@ -3112,6 +3288,7 @@ const CueView = (function () {
    Modes: solo (challenge levels), cpu (4 levels), two (one phone, passed around), online (NestLink).
    The physics is Cue (pure, deterministic); this file only draws, takes touches and carries the turn flow.
    The shot that travels between phones is the raw {dx,dy,p,a,b} plus where the cue ball was placed; both phones run the same steps. */
+let Play = null;      // how the club screens start a match, a trick shot or practice
 (function () {
   const C = Cue, K = CueRules, B = CueBot, V = CueView;
   const LV = { p8: CueLevels.make('p8'), p9: CueLevels.make('p9'), snk: CueLevels.make('snk'), snk6: [], p10: [], pb: [], p14: [], c3: [] };
@@ -3145,19 +3322,19 @@ const CueView = (function () {
   let p3 = null;
   const hasGL = () => { try { const c = document.createElement('canvas'), g = c.getContext('webgl2'); if (!g) return false; const x = g.getExtension('WEBGL_lose_context'); if (x) x.loseContext(); return true; } catch (e) { return false; } };
   const addScript = q => new Promise((ok, no) => { if (window.Cue3D) { ok(); return; } const s = document.createElement('script'); s.src = 'cue3d.js?v=' + APP_VERSION + q; s.onload = () => window.Cue3D ? ok() : no(new Error('file')); s.onerror = () => no(new Error('file')); document.head.appendChild(s); });
-  const get3D = q => addScript(q).then(() => Cue3D.init('room/club.webp' + (q ? '?r=' + Date.now() : ''))), wait = ms => new Promise(f => setTimeout(f, ms));
-  const load3D = () => p3 || (p3 = healed.then(() => { if (!window.Cue3D && !hasGL()) throw new Error('webgl'); return get3D('').catch(e => { if (window.Cue3D && Cue3D.noGL) throw new Error('webgl'); return wait(700).then(healCache).then(() => get3D('&r=' + Date.now())); }); }).catch(e => { p3 = null; throw e; }));
+  let roomNow = 'club'; const get3D = q => addScript(q).then(() => Cue3D.init('room/' + roomNow + '.webp', q ? '?r=' + Date.now() : '').catch(e => { if (Cue3D.noGL || roomNow === 'club' || !q) throw e; return Cue3D.init('room/club.webp', ''); })), wait = ms => new Promise(f => setTimeout(f, ms));
+  const load3D = room => { if (room !== roomNow) { roomNow = room; p3 = null; } return p3 || (p3 = healed.then(() => { if (!window.Cue3D && !hasGL()) throw new Error('webgl'); return get3D('').catch(e => { if (window.Cue3D && Cue3D.noGL) throw new Error('webgl'); return wait(700).then(healCache).then(() => get3D('&r=' + Date.now())); }); }).catch(e => { p3 = null; throw e; })); };
   const svg = p => `<svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">${p}</svg>`;
-  const IC = { pause: svg('<path d="M8.5 5v14M15.5 5v14" stroke-width="3.4"/>'), snd: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.3a8 8 0 0 1 0 11.4"/>'), mute: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="m16 9.5 5 5m0-5-5 5"/>'), zoom: svg('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>'), replay: svg('<path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v5h5"/>'), top: svg('<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="12" cy="8" r="1.6" fill="currentColor"/><circle cx="12" cy="16" r="1.6"/>'), cue: svg('<path d="M3.5 21 14 10.5"/><circle cx="17.5" cy="7" r="4"/>') };
+  const IC = { pause: svg('<path d="M8.5 5v14M15.5 5v14" stroke-width="3.4"/>'), snd: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="M15.5 9a4.2 4.2 0 0 1 0 6M18 6.3a8 8 0 0 1 0 11.4"/>'), mute: svg('<path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5z" fill="currentColor"/><path d="m16 9.5 5 5m0-5-5 5"/>'), zoom: svg('<circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/>'), hand: svg('<path d="M12 3v18M3 12h18M12 3l-3 3m3-3 3 3M12 21l-3-3m3 3 3-3M3 12l3-3m-3 3 3 3M21 12l-3-3m3 3-3 3"/>'), rack: svg('<path d="M12 4 3.5 19.5h17z"/><circle cx="12" cy="14.5" r="2" fill="currentColor"/>'), eye: svg('<path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="2.8"/>'), replay: svg('<path d="M4 12a8 8 0 1 0 2.6-5.9"/><path d="M4 4v5h5"/>'), top: svg('<rect x="6" y="2.5" width="12" height="19" rx="2.5"/><circle cx="12" cy="8" r="1.6" fill="currentColor"/><circle cx="12" cy="16" r="1.6"/>'), cue: svg('<path d="M3.5 21 14 10.5"/><circle cx="17.5" cy="7" r="4"/>') };
   const texCache = {};
   const getTable = (sp, felt) => { const k = sp.kind + felt; if (!texCache[k]) texCache[k] = V.makeTable(sp, felt, { wood: Art.get('snk-wood'), felt: Art.get('snk-felt') }); return texCache[k]; };
 
   class Run {
     constructor(cfg) {
       this.cfg = cfg; this.kind = cfg.kind; this.mode = cfg.mode; this.net = cfg.mode === 'online'; this.dead = false; this.paused = false;
-      this.lv = cfg.mode === 'solo' ? cfg.lv : null; this.botLvl = cfg.mode === 'cpu' ? cfg.lv : 0;
+      this.lv = cfg.mode === 'solo' ? cfg.lv : null; this.botLvl = cfg.mode === 'cpu' ? cfg.lv : 0; this.rival = cfg.rival || null; this.tk = this.rival ? this.rival.tk : this.botLvl; this.trick = cfg.trick || null; this.free = cfg.free || null; this.tries = 1; this.pots = 0; this.hand = false;
       this.seed = cfg.seed || 1; this.me = this.net ? (Net.link.session.role === 'host' ? 0 : 1) : 0;
-      this.g = this.lv ? K.newGame('prac', this.seed, { lv: this.lv }) : K.newGame(this.kind, this.seed, { first: this.net ? (this.seed & 1) : 0 });
+      this.g = this.lv ? K.newGame('prac', this.seed, { lv: this.lv }) : K.newGame(this.kind, this.seed, { first: this.net ? (this.seed & 1) : cfg.first || 0 });
       this.Rb = C.prng(this.seed * 7 + 3); this.q = {}; this.sums = {}; this.theirSums = {};
       this.balls = []; for (let i = 0; i < this.g.s.n; i++) this.balls.push(new V.Ball(K.look(this.g, i), i));
       this.tex = getTable(this.g.sp, this.g.sp.kind === 'carom' && S.felt === '0' ? '1' : S.felt);
@@ -3176,9 +3353,9 @@ const CueView = (function () {
       if (this.mode === 'solo') return nameOr();
       if (this.mode === 'two') return T(i ? 'p2' : 'p1');
       if (this.net) { if (i === this.me) return S.name || T('you'); const o = (Net.roster || []).find(p => p.seat !== this.me); return (o && o.name) || T('opp'); }
-      return i === 0 ? nameOr() : T('rv_' + this.botLvl);
+      return i === 0 ? nameOr() : this.rival ? this.rival.name : T('rv_' + this.botLvl);
     }
-    avOf(i) { const other = S.av === 'av-06' ? 'av-12' : 'av-06'; if (this.mode === 'cpu') return i === 0 ? S.av : RIVAL[this.botLvl]; if (this.mode === 'two') return i ? other : S.av; return i === (this.net ? this.me : 0) ? S.av : other; }
+    avOf(i) { const other = S.av === 'av-06' ? 'av-12' : 'av-06'; if (this.mode === 'cpu') return i === 0 ? S.av : this.rival ? this.rival.av : RIVAL[this.botLvl]; if (this.mode === 'two') return i ? other : S.av; return i === (this.net ? this.me : 0) ? S.av : other; }
     moodOf(i) {      // faces react to what everyone can already see on the table
       const R = this.rep, g = this.g; if (g.over) return g.winner === i ? 'happy' : 'upset';
       if (this.state === 'res' && R && R.who === i) return R.foul.length ? 'upset' : R.keep && (R.pts > 0 || R.potted.length) ? 'happy' : '';
@@ -3187,7 +3364,7 @@ const CueView = (function () {
     /* ---------- the 3D view ---------- */
     start3D() {
       if (S.view !== '3d' || Run.no3D) return;
-      load3D().then(() => { if (this.dead || this.v3) return; this.v3 = new Cue3D.View(this, this.g.sp.kind === 'carom' && S.felt === '0' ? 1 : +S.felt || 0, () => this.drop3D()); this.cam2 = this.cam; this.cam = this.v3.rig; this.el.prepend(this.v3.canvas); this.el.classList.add('is3'); this.camMode(); this.layout(); })
+      load3D(this.cfg.room || Club.room()).then(() => { if (this.dead || this.v3) return; this.v3 = new Cue3D.View(this, this.g.sp.kind === 'carom' && S.felt === '0' ? 1 : +S.felt || 0, () => this.drop3D()); this.cam2 = this.cam; this.cam = this.v3.rig; this.el.prepend(this.v3.canvas); this.el.classList.add('is3'); this.camMode(); this.layout(); })
         .catch(e => { console.warn('3D off', e); const gl = e && e.message === 'webgl'; if (gl) Run.no3D = true; /* a file that did not arrive is tried again in the next game */ if (!this.dead) { this.v3 = null; if (this.cam2) this.cam = this.cam2; this.el.classList.remove('is3'); this.layout(); toast(T(gl ? 'c_no3d' : 'c_net3d'), 3500); } });
     }
     drop3D() { if (!this.v3) return; const c = this.v3.canvas; this.v3 = null; Run.no3D = true; this.cam = this.cam2; if (c && c.parentNode) c.remove(); this.el.classList.remove('is3'); this.layout(); toast(T('c_no3d'), 3000); }
@@ -3201,13 +3378,14 @@ const CueView = (function () {
     }
     /* ---------- build / layout ---------- */
     build() {
-      const el = $('#play'); this.el = el; this.solo = this.mode === 'solo'; el.classList.toggle('lefty', !!S.lefty);
+      const el = $('#play'); this.el = el; this.solo = this.mode === 'solo'; el.classList.toggle('lefty', !!S.lefty); el.classList.remove('topv', 'is3'); el.classList.toggle('nine', !!this.g.top);
       el.innerHTML = `<canvas class="cvs"></canvas>
       <div class="hud"><button class="ib" data-pause aria-label="${T('pause')}">${IC.pause}</button><div class="cards" data-cards></div><button class="ib" data-snd aria-label="${T('sound')}">${S.sound ? IC.snd : IC.mute}</button></div>
       <div class="status" data-status></div><div class="p9row" data-row></div><div class="banner" data-banner></div>
       <div class="pwr ${S.lefty ? 'left' : ''}" data-pwr><div class="trk"><div class="fill"></div><div class="knob"></div></div><small>${T('c_power')}</small></div>
       <div class="spin ${S.lefty ? 'right' : ''}" data-spin aria-label="${T('c_spin')}"><div class="sph"><i class="ch"></i><i class="cv2"></i><i class="dot"></i></div></div>
       <div class="tl ${S.lefty ? 'right' : ''}"><button data-zoom aria-label="${T('c_zoom')}">${IC.zoom}</button><button data-view aria-label="${T('c_view')}">${IC.top}</button><button data-replay aria-label="${T('c_replay')}" style="display:none">${IC.replay}</button></div>
+      ${this.free || this.trick ? `<div class="prb">${this.free ? `<button data-pr="retry">${IC.replay}<span>${T('k_retry')}</span></button><button data-pr="hand">${IC.hand}<span>${T('k_hand')}</span></button><button data-pr="rack">${IC.rack}<span>${T('k_rack')}</span></button>` : `<button data-pr="demo">${IC.eye}<span>${T('k_demo')}</span></button>`}</div>` : ''}
       <button class="tmap" data-map aria-label="${T('c_map')}" style="display:none"><canvas></canvas></button><div class="say" data-say></div>
       <div class="fine" data-fine aria-label="${T('c_fine')}"><b>◀</b><div class="tk"></div><b>▶</b></div>
       ${this.net ? '<div class="vwrap">' + Net.voiceBar() + '</div>' : ''}<div class="countdown" data-cd></div>`;
@@ -3218,12 +3396,13 @@ const CueView = (function () {
       $('[data-map]', el).onclick = () => $('[data-view]', el).click();
       $('[data-view]', el).onclick = () => { if (!this.v3 || !this.canAct()) return; this.poke(); this.viewNow = S.cam3 = this.cam.mode === 'top' ? 'cue' : 'top'; saveS(); SFX.tap(); };
       if (this.net) Net.wireVoice(el);
+      $$('[data-pr]', el).forEach(b => b.onclick = () => { SFX.tap(); this.prAct(b.dataset.pr); });
       this.bindInput(); this.bindControls(); setTimeout(() => this.layout(), 0);
     }
     layout() {
       this.poke(); const r = this.el.getBoundingClientRect(), w = Math.max(200, r.width), h = Math.max(200, r.height), d = Math.min(window.devicePixelRatio || 1, 2);
       this.cv.width = Math.round(w * d); this.cv.height = Math.round(h * d); this.cv.style.width = w + 'px'; this.cv.style.height = h + 'px'; this.dpr = d; this.W = w; this.H = h;
-      const por = h > w * 1.08; this.cam.resize(w, h, por ? { t: (this.v3 ? 100 : 74) + (this.g.top ? 24 : this.g.kind === 'p8' ? 18 : 0), b: 112, l: S.lefty ? 48 : 4, r: S.lefty ? 4 : 48 } : { t: this.v3 ? 68 : 14, b: 14, l: this.v3 ? 104 : 6, r: this.v3 ? 64 : 12 });
+      const por = h > w * 1.08; this.cam.resize(w, h, por ? { t: (this.v3 ? 100 : 74) + (this.g.top ? 24 : this.g.kind === 'p8' ? 18 : 0), b: this.free || this.trick ? 164 : 112, l: S.lefty ? 48 : 4, r: S.lefty ? 4 : 48 } : { t: this.v3 ? 68 : 14, b: 14, l: this.v3 ? 104 : 6, r: this.v3 ? 64 : 12 });
       if (this.v3) this.v3.resize(w, h, this.cam.ins);
       this.cam.zoom = this.zoomPref; this.cam.snap(); this.fineFocus();
     }
@@ -3243,6 +3422,7 @@ const CueView = (function () {
         if (this.ptrs.size === 2) { const a = [...this.ptrs.values()], d = Math.hypot(a[0].x - a[1].x, a[0].y - a[1].y); this.gesture = { type: 'pinch', d0: d, z0: this.cam.zoom, mx: (a[0].x + a[1].x) / 2, my: (a[0].y + a[1].y) / 2 }; return; }
         if (!this.canAct()) { this.gesture = { type: 'none' }; return; }
         const cs = this.cueScreen(), R = this.g.sp.R * this.cam.s, g = this.g;
+        if (this.hand) { let bi = -1, bd = 34; for (let i = 0; i < g.s.n; i++) { if (!g.s.on[i]) continue; const u = this.cam.toScreen(g.s.x[i], g.s.y[i]), d = Math.hypot(u[0] - p[0], u[1] - p[1]); if (d < bd) { bd = d; bi = i; } } if (bi > 0) { this.gesture = { type: 'move', i: bi }; return; } }
         if (g.ih && Math.hypot(p[0] - cs[0], p[1] - cs[1]) < Math.max(34, R * 2.6)) { this.gesture = { type: 'place' }; return; }
         this.gesture = { type: 'aim', a0: Math.atan2(p[1] - cs[1], p[0] - cs[0]), ang0: this.ang, moved: false };
       });
@@ -3263,6 +3443,7 @@ const CueView = (function () {
           const cs = this.cueScreen(), dx = p[0] - cs[0], dy = p[1] - cs[1];
           if (Math.hypot(pt.x0 - p[0], pt.y0 - p[1]) > 6) gs.moved = true;
           if (Math.hypot(dx, dy) > 26 && gs.moved) { this.ang = gs.ang0 - wrap(Math.atan2(dy, dx) - gs.a0); this.predKey = ''; }
+        } else if (gs.type === 'move') { const w = this.cam.toWorld(p[0], p[1]); this.moveBall(gs.i, w[0], w[1]);
         } else if (gs.type === 'place') {
           const w = this.cam.toWorld(p[0], p[1]); this.tryPlace(w[0], w[1]);
         }
@@ -3279,6 +3460,17 @@ const CueView = (function () {
       };
       cv.addEventListener('pointerup', up); cv.addEventListener('pointercancel', up); cv.addEventListener('lostpointercapture', up); window.addEventListener('blur', () => { if (this.dead) return; this.ptrs.clear(); this.gesture = null; }); document.addEventListener('visibilitychange', () => { if (this.dead) return; this.ptrs.clear(); this.gesture = null; this.last = performance.now(); }); cv.oncontextmenu = e => e.preventDefault();
     }
+    moveBall(i, x, y) {      // practice: any ball can be dragged, never into another ball
+      const s = this.g.s, sp = this.g.sp, R = sp.R, px = clamp(x, R, sp.L - R), py = clamp(y, R, sp.W - R); for (let j = 0; j < s.n; j++) if (j !== i && s.on[j] && Math.hypot(s.x[j] - px, s.y[j] - py) < 2 * R + 0.0004) return; s.x[i] = px; s.y[i] = py; this.predKey = '';
+    }
+    prAct(a) {      // the extra buttons of practice and trick shots
+      if (!this.canAct()) return; const g = this.g; this.poke();
+      if (a === 'hand') { this.hand = !this.hand; g.ih = this.hand ? 'any' : null; this.viewNow = this.hand ? 'top' : S.cam3; $('[data-pr=hand]', this.el).classList.toggle('on', this.hand); this.statusSig = ''; }
+      else if (a === 'rack') { this.destroy(); Play.practice(this.free); }
+      else if (a === 'retry') { if (this.lastShot) this.restore(this.lastShot.s0, this.lastShot.raw); }
+      else if (a === 'demo') { this.demo = true; this.demoed = true; const q = this.trick.sol; this.startStrike({ dx: Math.cos(q.a), dy: Math.sin(q.a), p: q.p, a: q.sa, b: q.sb }, null, { rot: 0.8, pull: 0.7 }); }
+    }
+    restore(s0, raw) { const g = this.g; C.copyInto(g.s, s0); g.ih = null; g.k++; this.hand = false; const h = $('[data-pr=hand]', this.el); if (h) h.classList.remove('on'); this.drops = []; this.beginTurn(); if (raw) this.ang = Math.atan2(raw.dy, raw.dx); }
     tryPlace(x, y) {      // drag the cue ball while it is in hand: nearest legal spot
       const g = this.g, s = g.s, sp = g.sp, R = sp.R; let px = clamp(x, R, sp.L - R), py = clamp(y, R, sp.W - R);
       if (g.ih === 'kitchen') px = Math.min(px, K.kitchenX(g));
@@ -3320,7 +3512,7 @@ const CueView = (function () {
       // start the aim at the nearest legal ball
       let best = -1, bd = 1e9; for (const i of K.targets(g)) { if (!s.on[i]) continue; const d = (s.x[i] - s.x[0]) ** 2 + (s.y[i] - s.y[0]) ** 2; if (d < bd) { bd = d; best = i; } }
       this.ang = best >= 0 ? Math.atan2(s.y[best] - s.y[0], s.x[best] - s.x[0]) : 0;
-      if (!this.v3) this.cam.zoom = this.zoomPref; this.camManual = false; this.fineFocus(); this.viewNow = g.ih === 'any' && this.humanTurn() ? 'top' : S.cam3;
+      if (!this.v3) this.cam.zoom = this.zoomPref; this.camManual = false; this.fineFocus(); if (this.hand) { this.hand = false; g.ih = null; const h = $('[data-pr=hand]', this.el); if (h) h.classList.remove('on'); } this.viewNow = g.ih === 'any' && this.humanTurn() ? 'top' : S.cam3;
       if (this.mode === 'cpu' && g.turn === 1 && !g.over) this.bot = { it: B.botPlan(g, this.botLvl, this.Rb), t: 0, res: null, wait: 0.7 + this.Rb() * 0.5 };
       if (this.net) { const q = this.q[g.k]; if (q) { delete this.q[g.k]; this.onMessage(q); } }
       this.statusSig = '';
@@ -3365,12 +3557,16 @@ const CueView = (function () {
     }
     finishRoll() {
       const g = this.g, s = g.s; for (let i = 0; i < s.n; i++) { s.vx[i] = 0; s.vy[i] = 0; s.wx[i] = 0; s.wy[i] = 0; s.wz[i] = 0; }
+      if (this.trick) this.trickOk = CueTricks.check(this.trick, s, this.ev);
       const R = K.settle(g, this.ev, this.pre); this.rep = R; this.state = 'res'; this.resT = 0; this.report(R);
       if (this.net) { const h = C.hash(g.s); this.sums[g.k] = h; Net.link.send({ type: 'sum', k: g.k, h }); this.checkSum(g.k); }
       this.zoomPref = this.zoomBefore || this.zoomPref;
     }
     report(R) {
       const g = this.g, who = R.who, opp = 1 - who, snk = K.isSnk(g.kind), nm = this.nameOf(opp);
+      if ((this.mode === 'cpu' || this.net) && who === (this.net ? this.me : 0)) Club.shot(this, R);
+      if (this.trick) { if (this.demo) this.banner(T('k_demo_n'), 'info'); else if (!this.trickOk) { this.banner(T('k_again'), ''); } return; }
+      if (this.free) this.pots += R.potted.length;
       if (this.lv) { if (R.potted && R.potted.length) this.banner('+' + R.pts, 'good'); else this.banner(T('c_miss'), ''); if (R.foul.length && !R.potted.length) Snd.foul(); return; }
       if (R.foul.length) {
         const w = R.foul.map(f => T('c_f_' + f)).join(' · '); Snd.foul();
@@ -3386,6 +3582,8 @@ const CueView = (function () {
     rebuildBalls() { if (this.g.kind === 'c3') { this.balls = []; for (let i = 0; i < this.g.s.n; i++) this.balls.push(new V.Ball(K.look(this.g, i), i)); if (this.v3) this.v3.setBalls(); } }
     advance() {
       const g = this.g; let end = null;
+      if (this.trick) { if (this.trickOk && !this.demo) { this.state = 'end'; setTimeout(() => this.finish({ trick: true }), 500); return; } if (!this.demo) this.tries++; this.demo = false; this.restore(this.lastShot.s0, this.trickOk ? null : this.lastShot.raw); return; }
+      if (this.free) { let left = 0; for (let i = 1; i < g.s.n; i++) left += g.s.on[i]; if (!left) { this.destroy(); Play.practice(this.free); return; } this.beginTurn(); return; }
       if (this.lv) { const st = K.levelState(this.lv, g); if (st.done) end = st; }
       else if (g.over) end = { res: g.winner };
       if (end) { this.state = 'end'; setTimeout(() => this.finish(end), 600); return; }
@@ -3423,33 +3621,40 @@ const CueView = (function () {
     finish(end) {
       if (this.state === 'fin') return; this.state = 'fin'; const m = this.mode, st = pg(this.kind), g = this.g; let html = '', btns = '';
       const sc = (K.isSnk(g.kind) || g.kind === 'pb' || g.kind === 'p14' || g.kind === 'c3') ? `<p>${T('c_final', { a: g.sc[0], b: g.sc[1] })}</p>` : '';
-      if (m === 'solo') {
+      if (end.trick) { const r = Club.trickDone(this.trick.n, this.tries, this.demoed); SFX.win(); html = `<h3>${T('done')}</h3><div class="big-st">${'★'.repeat(r.stars)}${'☆'.repeat(3 - r.stars)}</div><p>${T('k_trydone', { n: this.tries })}</p>${r.extra}`; if (this.trick.n < CueTricks.LIST.length) btns = `<button class="btn pri" data-e="next">${T('next_level')}</button>`; btns += `<button class="btn" data-e="again">${T('retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`; }
+      else if (this.cfg.club) {
+        const win = end.res === 0, r = Club.frame(this.cfg, end.res); st.games++; if (win) st.wins++; saveP(); Club.result(this, win); Meta.after(this.kind, m, win); win ? SFX.win() : SFX.lose();
+        html = `<h3>${r.title}</h3><div class="rvend">${avHTML(this.rival.av, win ? 'upset' : 'happy')}${S.talk ? `<p>${esc(T('tk_' + this.tk + '_' + (win ? 'lose' : 'win')))}</p>` : ''}</div>${sc}${r.sc ? `<div class="frs">${r.sc[0]} : ${r.sc[1]}</div>` : ''}${r.extra || ''}`;
+        btns = r.more ? `<button class="btn pri" data-e="nextf">${T('k_nextf')}</button>` : `${r.again ? `<button class="btn pri" data-e="again">${T('retry')}</button>` : ''}<button class="btn ${r.again ? '' : 'pri'}" data-e="quit">${T('k_cont')}</button>`;
+      } else if (m === 'solo') {
         const win = !!end.win, n = this.lv.n;
         if (win) {
-          if (end.stars > (st.lv[n] || 0)) st.lv[n] = end.stars; st.games++; st.wins++; saveP(); Meta.after(this.kind, 'solo', true, n); SFX.win();
-          html = `<h3>${T('done')}</h3><div class="big-st">${'★'.repeat(end.stars)}${'☆'.repeat(3 - end.stars)}</div><p>${g.shots} ${T('c_shots')}</p>`; if (n < LV[this.kind].length) btns += `<button class="btn pri" data-e="next">${T('next_level')}</button>`; btns += `<button class="btn" data-e="again">${T('retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`;
+          const up = Math.max(0, end.stars - (st.lv[n] || 0)); if (up) st.lv[n] = end.stars; st.games++; st.wins++; saveP(); Meta.after(this.kind, 'solo', true, n); SFX.win();
+          html = `<h3>${T('done')}</h3><div class="big-st">${'★'.repeat(end.stars)}${'☆'.repeat(3 - end.stars)}</div><p>${g.shots} ${T('c_shots')}</p>${up ? Club.earn(up * 8) : ''}`; if (n < LV[this.kind].length) btns += `<button class="btn pri" data-e="next">${T('next_level')}</button>`; btns += `<button class="btn" data-e="again">${T('retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`;
         } else { st.games++; saveP(); Meta.after(this.kind, 'solo', false, n); SFX.lose(); html = `<h3>${T('failed')}</h3><p>${T('c_goal')} ${this.lv.goal} · ${g.sc[0]}</p>`; btns = `<button class="btn pri" data-e="again">${T('retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`; }
       } else {
-        const r = end.res; let title, win = false;
+        const r = end.res; let title, win = false, pay = '';
         if (m === 'two') title = T('p_wins', { n: this.nameOf(r) }); else { win = r === (this.net ? this.me : 0); title = win ? T('win') : T('lose'); }
-        if (m === 'two') { Meta.after(this.kind, 'two', true); SFX.win(); } else { st.games++; if (win) st.wins++; saveP(); Meta.after(this.kind, m, win); win ? SFX.win() : SFX.lose(); }
+        if (m === 'two') { Meta.after(this.kind, 'two', true); SFX.win(); } else { st.games++; if (win) st.wins++; saveP(); Meta.after(this.kind, m, win); Club.result(this, win); if (win) pay = Club.earn(this.net ? 25 : Club.cpuPay[this.botLvl]); win ? SFX.win() : SFX.lose(); }
         const rv = m === 'cpu' ? `<div class="rvend">${avHTML(RIVAL[this.botLvl], win ? 'upset' : 'happy')}${this.botLvl > 1 && S.talk ? `<p>${esc(T('tk_' + this.botLvl + '_' + (win ? 'lose' : 'win')))}</p>` : ''}</div>` : '';
-        html = `<h3>${title}</h3>${rv}${sc}`; btns = `<button class="btn pri" data-e="again">${T(this.net ? 'rematch' : 'retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`;
+        html = `<h3>${title}</h3>${rv}${sc}${pay}`; btns = `<button class="btn pri" data-e="again">${T(this.net ? 'rematch' : 'retry')}</button><button class="btn" data-e="quit">${T('home')}</button>`;
       }
       setTimeout(() => { const o = openOv(html + btns); o.dataset.nobk = 1; $$('[data-e]', o).forEach(b => b.onclick = () => { closeOv(o); this.endAct(b.dataset.e); }); }, 350);
     }
     endAct(a) {
       const cfg = this.cfg, G = Games[this.kind];
       if (a === 'quit') { if (this.net) Net.leave(); activeRun = null; this.destroy(); let prev = stack.pop() || 'home'; if (prev === 'lobby' || prev === 'play') prev = 'gmenu'; while (stack.length && stack[stack.length - 1] === prev) stack.pop(); show(prev, false); render(prev); return; }
+      if (a === 'nextf') { this.destroy(); Play.match(Object.assign({}, cfg, { first: 1 - (cfg.first || 0) })); return; }
+      if (a === 'next' && this.trick) { this.destroy(); Play.trick(this.trick.n + 1); return; }
       if (a === 'next') { this.destroy(); G.startSolo(cfg.lv.n + 1); return; }
       if (a === 'again') {
         if (this.net) { if (Net.link.session.role === 'host') { const msg = G.onlineStartMsg(); Net.link.send(msg); Net.onMessage(msg, 0); } else { Net.link.send({ type: 'again' }); toast(T('on_wait_host')); } return; }
-        this.destroy(); if (cfg.mode === 'solo') G.startSolo(cfg.lv.n); else if (cfg.mode === 'cpu') G.startCpu(cfg.lv); else G.startTwo();
+        this.destroy(); if (this.trick) Play.trick(this.trick.n); else if (this.free) Play.practice(this.free); else if (cfg.club) Play.match(Object.assign({}, cfg, { first: 0, set: { need: cfg.set.need, w: [0, 0] } })); else if (cfg.mode === 'solo') G.startSolo(cfg.lv.n); else if (cfg.mode === 'cpu') G.startCpu(cfg.lv); else G.startTwo();
       }
     }
     onBack() {
       if (this.state === 'fin') { this.endAct('quit'); return; } if (this.state === 'end' || this.paused) return; this.paused = true; const online = this.net, solo = this.mode === 'solo';
-      const o = openOv(`<h3>${T('pause')}</h3><button class="btn pri" data-r>${T('resume')}</button>${online ? '' : `<button class="btn" data-x>${T('restart')}</button>`}${solo ? '' : `<button class="btn" data-c>🏳 ${T('c_concede')}</button>`}<button class="btn" data-q>${T('quit')}</button>`);
+      const o = openOv(`<h3>${T('pause')}</h3><button class="btn pri" data-r>${T('resume')}</button>${online || this.cfg.club ? '' : `<button class="btn" data-x>${T('restart')}</button>`}${solo ? '' : `<button class="btn" data-c>🏳 ${T('c_concede')}</button>`}<button class="btn" data-q>${T('quit')}</button>`);
       o.onclose = () => { this.paused = false; this.last = performance.now(); };
       $('[data-r]', o).onclick = () => closeOv(o);
       const x = $('[data-x]', o); if (x) x.onclick = () => { o.onclose = null; closeOv(o); this.paused = false; this.endAct('again'); };
@@ -3512,10 +3717,12 @@ const CueView = (function () {
     chip(i, off, cls) { const l = K.ballLook(this.g.kind === 'prac' ? 'p8' : this.g.kind, i); return `<i class="bc ${l.stripe ? 'st' : ''} ${off ? 'off' : ''} ${cls || ''}" style="--c:${l.col}">${l.num || ''}</i>`; }
     updateDom() {
       const g = this.g, el = this.el, st = K.status(g), snk = K.isSnk(g.kind), cards = $('[data-cards]', el);
-      let sig = [this.mode, this.moodOf(0) + '/' + this.moodOf(1), this.net ? (Net.roster || []).length : 0, g.turn, g.sc.join(), this.lv ? g.shots : '', g.grp ? g.grp.join() : '', g.open, g.phase, g.brk, g.k, this.state === 'aim'].join('|'); for (let i = 1; i < g.s.n; i++) sig += g.s.on[i]; sig += this.pwSig();
+      let sig = [this.mode, this.moodOf(0) + '/' + this.moodOf(1), this.net ? (Net.roster || []).length : 0, g.turn, g.sc.join(), this.lv ? g.shots + '/' + this.tries : '', g.grp ? g.grp.join() : '', g.open, g.phase, g.brk, g.k, this.state === 'aim'].join('|'); for (let i = 1; i < g.s.n; i++) sig += g.s.on[i]; sig += this.pwSig();
       if (sig !== this.hudSig) {
         this.hudSig = sig; let h = '';
-        if (this.lv) {
+        if (this.trick) h = `<div class="pc on"><span class="av">✨</span><div class="in"><b>${this.trick.n}. ${T('k_t_' + this.trick.idea)}</b><div class="sub">${T('k_try', { n: this.tries })}</div></div></div>`;
+        else if (this.free) h = `<div class="pc on"><span class="av">🎯</span><div class="in"><b>${T('k_prac_h')}</b><div class="sub">${T('k_potted')}</div></div><span class="big">${this.pots}</span></div>`;
+        else if (this.lv) {
           const lv = this.lv, left = Math.max(0, lv.shots - g.shots);
           h = `<div class="pc on"><span class="av">🎯</span><div class="in"><b>${T('c_goal')}</b></div><span class="big">${g.sc[0]}/${lv.goal}</span></div><div class="pc"><span class="av">🎱</span><div class="in"><b>${T('c_shots')}</b></div><span class="big">${left}</span></div>`;
         } else {
@@ -3525,7 +3732,7 @@ const CueView = (function () {
             else if (g.kind === 'p9' || g.kind === 'p10') { sub = g.fouls[i] ? '⚠'.repeat(g.fouls[i]) : ''; }
             else if (g.kind === 'pb' || g.kind === 'p14' || g.kind === 'c3') { big = g.sc[i]; sub = T('c_race', { n: g.race }); }
             else { big = g.sc[i]; sub = g.turn === i && g.brk ? T('c_brk', { n: g.brk }) : ''; }
-            h += `<div class="pc ${g.turn === i && !g.over ? 'on' : ''}"><span class="av">${avHTML(this.avOf(i), this.moodOf(i))}</span><div class="in"><b>${esc(this.nameOf(i))}</b><div class="sub">${sub}</div></div>${big !== '' ? `<span class="big">${big}</span>` : ''}${chips ? `<div class="chips">${chips}</div>` : ''}</div>`;
+            h += `<div class="pc ${g.turn === i && !g.over ? 'on' : ''}"><span class="av">${avHTML(this.avOf(i), this.moodOf(i))}</span><div class="in"><b>${esc(this.nameOf(i))}${this.cfg.set && this.cfg.set.need > 1 ? `<em class="fr">${this.cfg.set.w[i]}</em>` : ''}</b><div class="sub">${sub}</div></div>${big !== '' ? `<span class="big">${big}</span>` : ''}${chips ? `<div class="chips">${chips}</div>` : ''}</div>`;
           }
         }
         cards.innerHTML = h; el.style.setProperty('--hud', cards.parentNode.offsetHeight + 'px');
@@ -3537,8 +3744,10 @@ const CueView = (function () {
       // status line
       let txt = '';
       if (this.state === 'count') txt = ''; else if (this.rp) txt = '↻';
+      else if (this.trick) txt = T('k_g_' + this.trick.idea);
+      else if (this.free) txt = this.hand ? T('k_hand_on') : '';
       else if (g.ih && this.humanTurn() && this.state === 'aim') txt = g.ih === 'kitchen' ? T('c_place_k') : g.ih === 'D' ? T('c_place_d') : T('c_place_a');
-      else if (this.mode === 'cpu' && g.turn === 1 && this.state === 'aim') txt = T('c_think');
+      else if (this.mode === 'cpu' && g.turn === 1 && this.state === 'aim') txt = this.rival ? T('c_turn', { n: this.nameOf(1) }) : T('c_think');
       else if (this.net && g.turn !== this.me && this.state !== 'end') txt = T('c_wait');
       else if (this.mode === 'two') txt = T('c_turn', { n: this.nameOf(g.turn) });
       else if (snk && !this.lv) txt = (g.free ? T('c_freeball') + ' · ' : '') + (g.phase === 'red' ? T('c_on_red') : g.phase === 'colour' ? T('c_on_colour') : T('c_on_col', { c: T('c_col_' + g.nextCol) }));
@@ -3557,7 +3766,7 @@ const CueView = (function () {
     }
     pwSig() { return ''; }
     /* ---------- drawing ---------- */
-    draw(dt) { if (this.v3) { this.draw3(); return; }
+    draw(dt) { if (this.v3) { this.draw3(); return; } if (!this._top) { this._top = true; this.el.classList.add('topv'); }
       const c = this.ctx, cam = this.cam, g = this.g, sp = g.sp, d = this.dpr || 1, W = this.W || 400, H = this.H || 300, R = sp.R, s = this.rp ? this.rp.s : g.s;
       c.setTransform(1, 0, 0, 1, 0, 0); c.fillStyle = '#0a0f0c'; c.fillRect(0, 0, this.cv.width, this.cv.height);
       const m = cam.mat(); c.setTransform(d * m[0], d * m[1], d * m[2], d * m[3], d * m[4], d * m[5]);
@@ -3565,7 +3774,7 @@ const CueView = (function () {
       const aiming = this.state === 'aim' && !this.rp && s.on[0], showAid = aiming && this.humanTurn() && !this.cueAnim && !this.bot;
       if (aiming && g.ih && this.humanTurn()) this.drawHandRegion(c);
       if (showAid && +S.aid > 0) this.drawAid(c, +S.aid);
-      if (aiming) this.drawCue(c);
+      if (this.trick && !this.rp) this.drawMarks(c, 1.6 / cam.s); if (aiming) this.drawCue(c);
       // balls: sprites in screen space
       c.setTransform(d, 0, 0, d, 0, 0); const sc = cam.s, bs = cam.basis(), D = 2 * R * sc, sz = V.pickSize(Math.ceil(D * d)), sh = V.shadow();
       const off = [0.32 * R * sc, 0.5 * R * sc];
@@ -3586,8 +3795,9 @@ const CueView = (function () {
       const g = this.g, s = this.rp ? this.rp.s : g.s, aiming = this.state === 'aim' && !this.rp && s.on[0], mine = this.humanTurn(), a = this.cueAnim; let cue = null;
       if (aiming && !(this.bot && !a)) { let pull = this.pw; if (a) { pull = a.pShow; const t2 = a.t - a.tRot - a.tPull; if (t2 > 0) pull = a.pShow * Math.max(0, 1 - t2 / a.tStrike); } cue = { ang: this.ang, pull, sa: this.sa, sb: this.sb }; }
       this.aidT = aiming && mine && !a && !this.bot && +S.aid > 0 ? this.aidTarget() : null; this.drawMap(aiming && mine && !this.bot && this.cam.mode === 'cue');
-      this.v3.draw({ s, cue, target: this.aidT, hand: aiming && g.ih && mine && !this.bot ? g.ih : null, aid: aiming && mine && !a && !this.bot && +S.aid > 0 ? this.aidLines(+S.aid) : null });
-      const vb = $('[data-view]', this.el), top = this.cam.mode === 'top'; if (vb && this._top !== top) { this._top = top; vb.innerHTML = top ? IC.cue : IC.top; }
+      const own = g.turn === (this.net ? this.me : 0) || !!this.lv;
+      this.v3.draw({ s, cue, own, marks: this.marks(), target: this.aidT, hand: aiming && g.ih && mine && !this.bot ? g.ih : null, aid: aiming && mine && !a && !this.bot && +S.aid > 0 ? this.aidLines(+S.aid) : null });
+      const vb = $('[data-view]', this.el), top = this.cam.mode === 'top'; if (vb && this._top !== top) { this._top = top; vb.innerHTML = top ? IC.cue : IC.top; this.el.classList.toggle('topv', top); }
       if (S.fps && this._fps !== this.v3.fps) { this._fps = this.v3.fps; let f = $('.fpsb', this.el); if (!f) { f = document.createElement('div'); f.className = 'fpsb'; this.el.appendChild(f); } f.textContent = this.v3.fps + ' FPS · ' + Math.round(this.v3.q * 100) + '%'; }
       this.updateDom(); if (this._pwrUpdate) { this._pwrUpdate(); this._spinUpdate(); }
     }
@@ -3600,17 +3810,23 @@ const CueView = (function () {
     }
     drawMap(on) {      // behind the cue a side pocket can be outside the picture: a small map always shows the whole table and the line up to the pocket
       const el = $('[data-map]', this.el); if (!el) return; if (el._on !== on) { el._on = on; el.style.display = on ? '' : 'none'; } if (!on) return;
+      if (!(this._mt > this.t)) {      // when the target (or the ball to hit) is hidden under the map, the map moves to the other side
+        this._mt = this.t + 0.25; const T0 = this.aidT, pts = []; if (T0) { pts.push(this.cam.toScreen(T0.end[0], T0.end[1], 0.03), this.cam.toScreen(T0.from[0], T0.from[1])); }
+        const w = el.offsetWidth + 12, h = el.offsetHeight + 14, y0 = el.offsetTop - 7, L0 = S.lefty ? this.W - 6 - w : 0, R0 = S.lefty ? 48 : this.W - 52 - w, under = x0 => pts.filter(p => p[2] < 1 && p[0] > x0 && p[0] < x0 + w && p[1] > y0 && p[1] < y0 + h).length, a = under(L0), b = under(R0), far = this._far ? !(b > a) && (a > 0 || (this._ft || 0) > this.t) : a > b; if (far && a) this._ft = this.t + 1.2;
+        if (far !== !!this._far) { this._far = far; el.classList.toggle('far', far); }
+      }
       const g = this.g, s = g.s, sp = g.sp, P = V.PAD, rot = this.cam.rot, cv = el.firstChild, d = Math.min(3, window.devicePixelRatio || 1), LL = sp.L + 2 * P, WW = sp.W + 2 * P, k = rot ? Math.min(92 / WW, 164 / LL) : 118 / LL, w = (rot ? WW : LL) * k, h = (rot ? LL : WW) * k;
       if (cv.width !== Math.round(w * d) || cv._r !== rot) { cv.width = Math.round(w * d); cv.height = Math.round(h * d); cv.style.width = w + 'px'; cv.style.height = h + 'px'; cv._r = rot; const b = cv._bg = document.createElement('canvas'); b.width = cv.width; b.height = cv.height; const x = b.getContext('2d'); x.imageSmoothingQuality = 'high'; if (rot) { x.translate(0, b.height); x.rotate(-Math.PI / 2); x.drawImage(this.tex.cv, 0, 0, b.height, b.width); } else x.drawImage(this.tex.cv, 0, 0, b.width, b.height); }
       const c = cv.getContext('2d'), q = k * d, U = (x, y) => rot ? [(sp.W - y + P) * q, (sp.L - x + P) * q] : [(x + P) * q, (sp.W - y + P) * q]; c.drawImage(cv._bg, 0, 0);
       const T = this.aidT, dir = this.cueDir(), me = U(s.x[0], s.y[0]), ln = (a, b, col, wd, dash) => { c.strokeStyle = col; c.lineWidth = wd * d; c.setLineDash(dash ? [3 * d, 2 * d] : []); c.beginPath(); c.moveTo(a[0], a[1]); c.lineTo(b[0], b[1]); c.stroke(); c.setLineDash([]); };
       ln(U(s.x[0] - dir[0] * 0.55, s.y[0] - dir[1] * 0.55), me, '#e8c48c', 2.2);
       if (+S.aid > 0) { const r = C.ray(s, sp, dir[0], dir[1]); if (r) ln(me, U(r.gx, r.gy), '#fff', 1.4); if (T) { const e = U(T.end[0], T.end[1]); ln(U(T.from[0], T.from[1]), e, '#ffd257', 1.6, T.pocket < 0); if (T.pocket >= 0) { c.strokeStyle = '#ffd257'; c.lineWidth = 2.2 * d; c.beginPath(); c.arc(e[0], e[1], (5.5 + Math.sin(this.t * 6)) * d, 0, 7); c.stroke(); } } }
+      if (this.trick) { const m = this.marks(); c.strokeStyle = '#ffd257'; c.lineWidth = 1.4 * d; for (const b of m.balls) { const p = U(b[0], b[1]); c.beginPath(); c.arc(p[0], p[1], Math.max(2.5 * d, sp.R * q * 1.25) + 2 * d, 0, 7); c.stroke(); } if (m.zone) { const p = U(m.zone[0], m.zone[1]); c.strokeStyle = '#fff'; c.beginPath(); c.arc(p[0], p[1], m.zone[2] * q, 0, 7); c.stroke(); } }
       const br = Math.max(2.5 * d, sp.R * q * 1.25); for (let i = s.n - 1; i >= 0; i--) { if (!s.on[i]) continue; const p = U(s.x[i], s.y[i]), l = this.balls[i].look; c.fillStyle = l.cue ? '#fff' : l.col; c.beginPath(); c.arc(p[0], p[1], br, 0, 7); c.fill(); c.lineWidth = 0.8 * d; c.strokeStyle = l.stripe ? '#fff' : 'rgba(0,0,0,.55)'; c.stroke(); }
     }
     say(ev, sure) {      // the rival comments on what just happened; never delays anything
-      if (this.mode !== 'cpu' || this.botLvl < 2 || !S.talk) return; const now = performance.now(); if (!sure && (now - (this._said || -1e9) < 7000 || Math.random() > 0.55)) return; this._said = now;
-      const o = T('tk_' + this.botLvl + '_' + ev).split('|'), e = $('[data-say]', this.el); if (!e) return; e.textContent = o[(Math.random() * o.length) | 0]; e.classList.add('on'); clearTimeout(this._st); this._st = setTimeout(() => e.classList.remove('on'), 3000);
+      if (this.mode !== 'cpu' || this.tk < 2 || !S.talk) return; const now = performance.now(); if (!sure && (now - (this._said || -1e9) < 7000 || Math.random() > 0.55)) return; this._said = now;
+      const o = T('tk_' + this.tk + '_' + ev).split('|'), e = $('[data-say]', this.el); if (!e) return; e.textContent = o[(Math.random() * o.length) | 0]; e.classList.add('on'); clearTimeout(this._st); this._st = setTimeout(() => e.classList.remove('on'), 3000);
     }
     aidLines(level) {      // the same aiming help as the flat view, as plain lines
       const g = this.g, s = g.s, sp = g.sp, d = this.cueDir();
@@ -3623,6 +3839,8 @@ const CueView = (function () {
       if (r.hit >= 0) { const ox = s.x[r.hit], oy = s.y[r.hit]; let nx = ox - r.gx, ny = oy - r.gy; const nl = Math.hypot(nx, ny) || 1; nx /= nl; ny /= nl; lines.push({ pts: [[ox, oy], this.aidT ? this.aidT.end : [ox + nx * 0.45, oy + ny * 0.45]], dash: true }); const dn = d[0] * nx + d[1] * ny; let tx = d[0] - dn * nx, ty = d[1] - dn * ny; const tl = Math.hypot(tx, ty); if (tl > 0.02) { tx /= tl; ty /= tl; const len = 0.28 * tl; lines.push({ pts: [[r.gx, r.gy], [r.gx + tx * len, r.gy + ty * len]], main: true }); } }
       return { lines, ghost: [r.gx, r.gy] };
     }
+    marks() { const t = this.trick, s = this.g.s; return t && !this.rp ? { zone: t.need.zone || null, balls: this.state === 'aim' ? t.need.pot.filter(i => s.on[i]).map(i => [s.x[i], s.y[i]]) : [] } : null; }
+    drawMarks(c, lw) { const m = this.marks(), W = this.g.sp.W, R = this.g.sp.R; c.lineWidth = lw * 1.4; if (m.zone) { c.strokeStyle = '#fff'; c.fillStyle = 'rgba(255,255,255,.12)'; c.beginPath(); c.arc(m.zone[0], W - m.zone[1], m.zone[2], 0, 7); c.fill(); c.stroke(); } c.strokeStyle = '#ffd257'; for (const b of m.balls) { c.beginPath(); c.arc(b[0], W - b[1], R * 1.55, 0, 7); c.stroke(); } }
     drawHandRegion(c) {
       const g = this.g, sp = g.sp; c.save(); c.fillStyle = 'rgba(255,255,255,.07)'; c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 0.004;
       const v = y => sp.W - y;
@@ -3667,7 +3885,7 @@ const CueView = (function () {
       let q0 = U(bx + 0.012, by - 0.014), q1 = U(ex + 0.02, ey - 0.026); c.strokeStyle = 'rgba(0,0,0,.28)'; c.lineWidth = 0.02; c.beginPath(); c.moveTo(q0[0], q0[1]); c.lineTo(q1[0], q1[1]); c.stroke();
       const seg = (t0, t1, w0, w1, col) => { const x0 = bx - dx * Lc * t0, y0 = by - dy * Lc * t0, x1 = bx - dx * Lc * t1, y1 = by - dy * Lc * t1, nx = -dy, ny = dx; const A = U(x0 + nx * w0 / 2, y0 + ny * w0 / 2), Bq = U(x1 + nx * w1 / 2, y1 + ny * w1 / 2), Cq = U(x1 - nx * w1 / 2, y1 - ny * w1 / 2), Dq = U(x0 - nx * w0 / 2, y0 - ny * w0 / 2); c.fillStyle = col; c.beginPath(); c.moveTo(A[0], A[1]); c.lineTo(Bq[0], Bq[1]); c.lineTo(Cq[0], Cq[1]); c.lineTo(Dq[0], Dq[1]); c.closePath(); c.fill(); };
       const wt = (t) => 0.0092 + (0.027 - 0.0092) * t;
-      seg(0, 0.008, wt(0), wt(0.008), '#3f7fc4'); seg(0.008, 0.03, wt(0.008), wt(0.03), '#f1ede0'); seg(0.03, 0.62, wt(0.03), wt(0.62), '#e2bd84'); seg(0.62, 0.64, wt(0.62), wt(0.64), '#2a1a10'); seg(0.64, 1, wt(0.64), wt(1), '#3b2417');
+      seg(0, 0.008, wt(0), wt(0.008), '#3f7fc4'); seg(0.008, 0.03, wt(0.008), wt(0.03), '#f1ede0'); const sk = this.g.turn === (this.net ? this.me : 0) || this.lv ? Club.skin() : Club.CUES[0]; seg(0.03, 0.62, wt(0.03), wt(0.62), sk.s); seg(0.62, 0.64, wt(0.62), wt(0.64), sk.m); seg(0.64, 1, wt(0.64), wt(1), sk.b); seg(0.66, 0.74, wt(0.66) * 0.5, wt(0.74) * 0.5, sk.i[0]);
       // highlight on the shaft
       const h0 = U(bx - dx * Lc * 0.03 + rx * 0.0016, by - dy * Lc * 0.03 + ry * 0.0016), h1 = U(bx - dx * Lc * 0.62 + rx * 0.003, by - dy * Lc * 0.62 + ry * 0.003); c.strokeStyle = 'rgba(255,255,255,.35)'; c.lineWidth = 0.0022; c.beginPath(); c.moveTo(h0[0], h0[1]); c.lineTo(h1[0], h1[1]); c.stroke();
       c.restore();
@@ -3678,6 +3896,16 @@ const CueView = (function () {
     }
   }
 
+  const PRLV = (kind) => {      // practice table as a level that never ends; ball numbers keep their colours
+    const seed = seedNow(), snk = kind === 'snk', big = 1e9, base = { n: 0, kind: snk ? 'snk' : 'p8', table: snk ? 'snooker' : 'pool', goal: big, shots: big, s2: 0, s3: 0, order: false, seed };
+    if (kind === 'open') { const sp = C.table('pool'), R0 = C.prng(seed), balls = [], cue = [sp.L * 0.25, sp.W / 2]; for (let q = 0; balls.length < 8 && q < 4000; q++) { const x = 0.15 + R0() * (sp.L - 0.3), y = 0.15 + R0() * (sp.W - 0.3); if (Math.hypot(x - cue[0], y - cue[1]) > 0.25 && balls.every(b => Math.hypot(b.x - x, b.y - y) > 0.16)) balls.push({ x, y, v: 1 }); } return Object.assign(base, { cue, balls }); }
+    const g = K.newGame(kind, seed), s = g.s, balls = []; for (let i = 1; i < s.n; i++) balls.push({ x: s.x[i], y: s.y[i], v: snk && i > 15 ? i - 14 : 1 }); return Object.assign(base, { cue: [s.x[0], s.y[0]], balls });
+  };
+  Play = {
+    match(o) { return launch(Object.assign({}, o, { mode: 'cpu', seed: seedNow() })); },
+    trick(n) { const t = CueTricks.LIST[n - 1], lv = { n, kind: 'p8', table: 'pool', cue: t.cue, balls: t.balls.map(b => ({ x: b[0], y: b[1], v: 1 })), goal: 1e9, shots: 1e9, s2: 0, s3: 0, order: false }; return launch({ kind: 'p8', mode: 'solo', lv, seed: 5, trick: Object.assign({ n }, t) }); },
+    practice(k) { return launch({ kind: k === 'snk' ? 'snk' : 'p8', mode: 'solo', lv: PRLV(k), seed: 5, free: k }); }
+  };
   function closeAllOv() { while (overlays.length) { const o = overlays[overlays.length - 1]; if (o === guideEl) break; closeOv(o); } }
   function launch(cfg) {
     if (activeRun) { try { activeRun.destroy(); } catch (e) {} activeRun = null; }
@@ -3743,7 +3971,7 @@ const Meta = {
     const dt = dailyTarget(); let fresh = [];
     if (win && mode === 'solo' && dt.g === g && dt.n === n && !META.daily.done[dt.date]) {
       META.daily.done[dt.date] = 1; const y = dayKey(new Date(Date.now() - 864e5));
-      META.daily.streak = META.daily.last === y ? META.daily.streak + 1 : 1; META.daily.last = dt.date; META.daily.best = Math.max(META.daily.best, META.daily.streak); fresh.push('daily');
+      META.daily.streak = META.daily.last === y ? META.daily.streak + 1 : 1; META.daily.last = dt.date; META.daily.best = Math.max(META.daily.best, META.daily.streak); fresh.push('daily'); Club.earn(25);
     }
     META.last = META.last || {}; if (mode === 'solo') META.last = { g, n };
     const got = [], add = id => { if (!META.stk[id]) { META.stk[id] = Date.now(); got.push(id); } };
@@ -3774,11 +4002,13 @@ RENDER.home = () => {
   <div class="hcard" data-hero><img src="art/hero-${g}.webp" alt=""><button class="har pv" data-act="prev" aria-label="‹">‹</button><button class="har nx" data-act="nextg" aria-label="›">›</button>
     <div class="hin"><h2>${T('g_' + g)}</h2><p>${T('d_' + g)}</p><button class="hplay" data-act="play"><b>▶ ${T('h_play')}</b><small>${q.txt}</small></button><button class="hopt" data-act="opts">${T('h_opts')}</button></div></div>
   <div class="gstrip">${L.map(x => `<button class="gt ${x === g ? 'on' : ''}" data-g="${x}">${artImg('tile-' + x) || Games[x].art()}<span>${T('g_' + x)}</span></button>`).join('')}</div>
+  ${Club.homeHtml()}
   ${nl ? `<button class="resume" data-act="resume"><span style="font-size:28px">${GICON[last]}</span><span style="flex:1">${T('cont')}: ${esc(gTitle(last))} · ${T('s_level')} ${nl}</span><span>▶</span></button>` : ''}
   <button class="dailyb ${done ? 'done' : ''}" data-act="daily"><span class="ic">${done ? '✅' : '🎯'}</span><span style="flex:1"><b>${T('daily')}</b><small>${esc(gTitle(dt.g))} · ${T('s_level')} ${dt.n}${streak ? ' · 🔥 ' + T('streak_n', { n: streak }) : ''}</small></span></button>
   <div class="week">${wk.join('')}</div>
   <div class="tools"><button data-act="rules"><i>📖</i><span>${T('rules')}</span></button><button data-act="album"><i>🃏</i><span>${T('album')}</span></button><button data-act="stats"><i>🏅</i><span>${T('stats')}</span></button><button data-act="about"><i>ℹ️</i><span>${T('about')}</span></button></div>
   <div class="badge">AppNest · <b>CueNest</b> · v${APP_VERSION}</div>`;
+  Club.wireHome(el);
   const pick = x => { META.pick = x; saveMeta(); SFX.tap(); const y = el.scrollTop; render('home'); el.scrollTop = y; }, step = d => pick(L[(L.indexOf(g) + d + L.length) % L.length]);
   $$('[data-g]', el).forEach(t => t.onclick = () => pick(t.dataset.g));
   const hc = $('[data-hero]', el); let sx = null; hc.addEventListener('touchstart', e => { sx = e.touches[0].clientX; }, { passive: true }); hc.addEventListener('touchend', e => { if (sx === null) return; const d = e.changedTouches[0].clientX - sx; sx = null; if (Math.abs(d) > 45) step((d < 0 ? 1 : -1) * (document.documentElement.dir === 'rtl' ? -1 : 1)); });
@@ -3803,6 +4033,7 @@ RENDER.rules = () => {
 RENDER.stats = () => {
   const el = $('#stats'), d = META.daily, streak = d.last && dayNo() - dayNo(d.last) <= 1 ? d.streak : 0;
   let h = backBar(T('stats')) + `<div class="card"><h3>🔥 ${T('daily')}</h3><div class="stat3"><div><b>${streak}</b><span>${T('s_streak')}</span></div><div><b>${d.best}</b><span>${T('s_best')}</span></div><div><b>${Object.keys(d.done).length}</b><span>${T('s_dailies')}</span></div></div></div>`;
+  h += Club.statsHtml();
   for (const g of GAME_IDS.filter(NLEV)) { const p = pg(g); h += `<div class="card"><h3>${GICON[g]} ${esc(gTitle(g))}</h3><div class="stat3"><div><b>${doneOf(g)}/${NLEV(g)}</b><span>${T('s_done')}</span></div><div><b>${starsOf(g)}</b><span>${T('s_stars')}</span></div><div><b>${Object.values(p.lv).filter(x => x >= 3).length}</b><span>${T('s_three')}</span></div></div><div class="stat3" style="margin-top:8px"><div><b>${p.wins || 0}</b><span>${T('s_wins')}</span></div><div><b>${p.games || 0}</b><span>${T('s_games')}</span></div><div></div></div></div>`; }
   el.innerHTML = h; wireBack(el);
 };
@@ -3821,7 +4052,7 @@ RENDER.settings = () => {
   <div class="card"><h3>${T('look')}</h3><div class="lbl" style="margin-top:0">${T('theme')}</div>${seg('theme', THEMES.map(t => [t, T('th_' + t)]), S.theme)}<div class="lbl">${T('daymode')}</div>${seg('mode', [['night', '🌙 ' + T('night')], ['day', '☀️ ' + T('day')]], S.mode)}</div>
   <div class="card"><h3>${T('gameplay')}</h3>${[['sound', 'sound'], ['vib', 'vib'], ['lefty', 'c_lefty'], ['talk', 'c_talk'], ['fps', 'c_fps']].map(([k, t]) => `<div class="sw"><span>${T(t)}</span><input type="checkbox" data-k="${k}" ${S[k] ? 'checked' : ''}></div>`).join('')}</div>
   <div class="card"><h3>${T('c_view')}</h3>${seg('view', [['3d', T('c_view3')], ['2d', T('c_view2')]], S.view)}<p class="hint" style="text-align:start;margin-bottom:0">${T('c_view_d')}</p></div>
-  <div class="card"><h3>${T('c_aid')}</h3>${seg('aid', [['0', T('c_aid0')], ['1', T('c_aid1')], ['2', T('c_aid2')]], String(S.aid))}<div class="lbl">${T('c_felt')}</div>${seg('felt', [['0', T('c_felt0')], ['1', T('c_felt1')], ['2', T('c_felt2')], ['3', T('c_felt3')]], String(S.felt))}</div>
+  <div class="card"><h3>${T('c_aid')}</h3>${seg('aid', [['0', T('c_aid0')], ['1', T('c_aid1')], ['2', T('c_aid2')]], String(S.aid))}<div class="lbl">${T('c_felt')}</div>${seg('felt', Club.ownFelts().map(i => [String(i), T('c_felt' + i)]), String(S.felt))}</div>
   <div class="card"><h3>${T('backup')}</h3><p class="hint" style="text-align:start">${T('backup_d')}</p><div class="row"><button class="btn" id="bkOut" style="flex:1">⬇️ ${T('export')}</button><button class="btn" id="bkIn" style="flex:1">⬆️ ${T('import')}</button></div><input type="file" id="bkFile" accept="application/json,.json" style="display:none"></div>
   <div class="card"><div class="row"><button class="btn" id="stGuide" style="flex:1">🧭 ${T('guide')}</button><button class="btn" id="stAbout" style="flex:1">ℹ️ ${T('about')}</button></div></div>
   <button class="btn" id="sReset" style="margin-top:12px;border-color:var(--bad);color:var(--bad)">🗑 ${T('reset_all2')}</button>`;
@@ -3877,6 +4108,138 @@ if (navigator.storage && navigator.storage.persist) navigator.storage.persist().
 
 GAME_IDS.forEach(g => { const G = Games[g], c = G.startCpu, t = G.startTwo, keep = o => { META.mode = Object.assign({}, META.mode, { [g]: o }); META.pick = g; saveMeta(); }; G.startCpu = function (lv) { keep({ m: 'cpu', lv }); return c.call(G, lv); }; G.startTwo = function () { keep({ m: 'two' }); return t.call(G); }; });
 GAME_IDS.forEach(g => { const G0 = Games[g], f = G0.startSolo; if (!f) return; G0.startSolo = function (n) { META.last = { g, n }; saveMeta(); return f.call(G0, n); }; });
+
+/* ===== src/club.js ===== */
+'use strict';
+/* CueNest 2.2 — the club: coins, shop, career, tournament, trick shots, practice, statistics. All of it lives in META.club, so the backup covers it.
+   Nothing here changes physics, rules or bots: a cue or a cloth is looks only. */
+const Club = (function () {
+  const CUES = [      // shaft, butt, three inlay colours, wrap, ring metal
+    { p: 0, s: '#e3bd84', b: '#1c0d10', i: ['#d9a848', '#8a1622', '#f0e2c0'], w: '#0c0c0e', m: '#e0b050' }, { p: 80, s: '#edcf9c', b: '#7a4a22', i: ['#c98f4c', '#4a2a12', '#f0d9a8'], w: '#3a2010', m: '#d8b070' },
+    { p: 150, s: '#e8d6b4', b: '#0c2a4a', i: ['#3aa0e0', '#0f4a86', '#d6f0ff'], w: '#081624', m: '#c8d8e8' }, { p: 200, s: '#e6cc98', b: '#06301f', i: ['#2fc07a', '#0c5a3a', '#f2e6b8'], w: '#04180f', m: '#e8c050' },
+    { p: 260, s: '#e8c890', b: '#3a0806', i: ['#ff8a2a', '#d42a14', '#ffe08a'], w: '#160404', m: '#f0b040' }, { p: 350, s: '#d4d8de', b: '#0a0b10', i: ['#8a94a8', '#2a3040', '#eef2fa'], w: '#050508', m: '#dfe6f0' },
+    { p: 500, s: '#eddcc0', b: '#2a0e4a', i: ['#b07af0', '#5a24a0', '#ffe49a'], w: '#12061f', m: '#ffd060' }, { p: -1, s: '#f6e2a8', b: '#b8860b', i: ['#fff4c0', '#7a1020', '#ffffff'], w: '#4a0a14', m: '#ffe070' }];
+  const FELT = [0, 0, 0, 0, 100, 100, 100, 140], ROOMS = [['club', 0], ['sky', 400], ['arena', 600]];
+  const D0 = { coins: 0, own: { cue: [0], felt: [0, 1, 2, 3], room: ['club'] }, cue: 0, room: 'club', car: 0, tour: null, cups: [0, 0, 0], tr: {}, st: {}, lvw: [0, 0, 0, 0, 0] };
+  if (!META.club) { META.club = JSON.parse(JSON.stringify(D0)); META.club.coins = 100 + totalStars() * 5; saveMeta(); }
+  const M = () => META.club; for (const k in D0) if (!(k in M())) M()[k] = JSON.parse(JSON.stringify(D0[k]));
+  const coin = n => `<span class="cn"><i></i>${n}</span>`;
+  const earn = n => { M().coins += n; saveMeta(); return `<div class="earn">+${coin(n)}</div>`; };
+  const nm = id => T('k_n_' + id), face = id => 'av-' + id === S.av ? 'av-04' : 'av-' + id;      // the player's own face never sits opposite
+  const TK = { '02': 3, '06': 3, '08': 3, '09': 3, '11': 4 }, rival = id => ({ id, av: face(id), get name() { return nm(id); }, tk: TK[id] || 2 });
+
+  /* ---------- career: five leagues of three matches ---------- */
+  const CAR = [['12', 'p9', 1, 1], ['09', 'p8', 1, 1], ['07', 'p9', 2, 1], ['08', 'p10', 2, 1], ['03', 'p8', 2, 1], ['05', 'pb', 2, 1], ['01', 'p9', 2, 2], ['10', 'snk6', 2, 1], ['02', 'p8', 3, 1], ['06', 'p14', 3, 1], ['01', 'p10', 3, 2], ['10', 'snk6', 3, 1], ['05', 'p9', 3, 2], ['02', 'p9', 4, 2], ['11', 'p8', 4, 2]];
+  const lgOf = i => (i / 3) | 0, carPay = i => 30 + 15 * lgOf(i) + (i % 3 === 2 ? 40 : 0), LROOM = [null, null, null, 'sky', 'arena'];
+  function carPlay(i) { const [id, kind, lv, need] = CAR[i]; Play.match({ kind, lv, club: { type: 'car', i }, rival: rival(id), set: { need, w: [0, 0] }, room: LROOM[lgOf(i)] }); }
+  RENDER.career = () => {
+    const el = $('#career'), c = M().car; let h = backBar(T('k_career')) + `<p class="hint">${T('k_career_d')}</p>`;
+    if (c >= CAR.length) h += `<div class="card champ"><b>🏆 ${T('k_champ')}</b><p>${T('k_champ_d')}</p></div>`;
+    for (let L = 0; L < 5; L++) {
+      h += `<div class="lg ${c < L * 3 ? 'off' : ''}"><h3><span>${T('k_lg' + (L + 1))}</span><small>${T('k_of', { a: Math.max(0, Math.min(3, c - L * 3)), b: 3 })}</small></h3>`;
+      for (let i = L * 3; i < L * 3 + 3; i++) { const [id, kind, lv, need] = CAR[i], st = i < c ? 'won' : i === c ? 'now' : 'lock';
+        h += `<button class="cm ${st}" data-i="${i}">${avHTML(face(id), st === 'won' ? 'upset' : '')}<span class="ct"><b>${esc(nm(id))}</b><small>${T('g_' + kind)}${need > 1 ? ' · ' + T('k_first', { n: need }) : ''} · ${T('lv_' + ['', 'easy', 'normal', 'hard', 'expert'][lv])}</small></span><span class="ce">${st === 'won' ? '✅' : st === 'lock' ? '🔒' : coin(carPay(i))}</span></button>`; }
+      h += '</div>';
+    }
+    if (c < CAR.length) h += `<div class="sticky"><button class="btn pri" data-go>▶ ${T('k_playnow', { n: esc(nm(CAR[c][0])) })}</button></div>`;
+    el.innerHTML = h; wireBack(el); $$('[data-i]', el).forEach(b => b.onclick = () => { const i = +b.dataset.i; if (i > c) { toast(T('k_locked')); return; } SFX.tap(); carPlay(i); });
+    const g = $('[data-go]', el); if (g) g.onclick = () => { SFX.tap(); carPlay(c); }; const n = $('.cm.now', el); if (n && c > 2) setTimeout(() => n.scrollIntoView({ block: 'center' }), 30);
+  };
+
+  /* ---------- tournament: eight players, the player always sits in slot 0 ---------- */
+  const TLV = [[1, 1, 2], [2, 2, 3], [3, 3, 4]], TPAY = [120, 300, 700], CUP = ['🥉', '🥈', '🏆'], SHORT = ['p8', 'p9', 'p10'], SEED = { '03': 2, '02': 3, '11': 4 };
+  function tourNew(g, tier) { const all = AVATARS.map(a => a.slice(3)).filter(id => 'av-' + id !== S.av); for (let i = all.length - 1; i > 0; i--) { const j = (Math.random() * (i + 1)) | 0; [all[i], all[j]] = [all[j], all[i]]; } M().tour = { g, tier, r: 0, br: [['me'].concat(all.slice(0, 7))], st: 'on' }; saveMeta(); }
+  function tourPlay() { const t = M().tour, id = t.br[t.r][1], kind = t.g; Play.match({ kind, lv: TLV[t.tier][t.r], club: { type: 'tour' }, rival: rival(id), set: { need: t.r === 2 && SHORT.includes(kind) ? 2 : 1, w: [0, 0] }, room: t.r === 2 ? 'arena' : null }); }
+  function tourNext(win) {      // the other tables are decided by a coin that leans to the stronger face
+    const t = M().tour, a = t.br[t.r], n = []; for (let i = 0; i < a.length; i += 2) { if (i === 0) { n.push(win ? 'me' : a[1]); continue; } const x = SEED[a[i]] || 1, y = SEED[a[i + 1]] || 1; n.push(Math.random() < x / (x + y) ? a[i] : a[i + 1]); }
+    t.br.push(n); if (!win) { t.st = 'out'; } else if (++t.r > 2) { t.st = 'cup'; M().cups[t.tier]++; } saveMeta();
+  }
+  let tg = 'p9', tt = 0;
+  RENDER.tour = () => {
+    const el = $('#tour'), t = M().tour; let h = backBar(T('k_tour'));
+    if (!t || t.st !== 'on') {
+      if (t && t.st === 'out') h += `<div class="card" style="text-align:center"><b>${T('k_out', { r: T('k_r' + t.r) })}</b></div>`;
+      h += `<p class="hint">${T('k_tour_d')}</p><div class="card"><h3>${T('k_pickg')}</h3><div class="gstrip" style="margin:0">${GAME_IDS.map(x => `<button class="gt ${x === tg ? 'on' : ''}" data-tg="${x}">${artImg('tile-' + x) || Games[x].art()}<span>${T('g_' + x)}</span></button>`).join('')}</div></div>`;
+      h += [0, 1, 2].map(i => `<button class="cm now" data-t="${i}"><span class="cup">${CUP[i]}</span><span class="ct"><b>${T('k_t' + (i + 1))}${M().cups[i] ? ' × ' + M().cups[i] : ''}</b><small>${T('lv_' + ['', 'easy', 'normal', 'hard', 'expert'][TLV[i][0]])} ← ${T('lv_' + ['', 'easy', 'normal', 'hard', 'expert'][TLV[i][2]])}</small></span><span class="ce">${coin(TPAY[i])}</span></button>`).join('');
+      if (document.documentElement.dir !== 'rtl') h = h.split(' ← ').join(' → ');
+    } else {
+      const cell = (id, r, i) => { const nx = t.br[r + 1], out = nx && nx[i >> 1] !== id; return `<div class="bp ${id === 'me' ? 'me' : ''} ${out ? 'out' : ''}">${id ? avHTML(id === 'me' ? S.av : face(id)) + `<b>${id === 'me' ? T('k_you') : esc(nm(id))}</b>` : '<b>?</b>'}</div>`; };
+      h += `<div class="card"><h3>${CUP[t.tier]} ${T('k_t' + (t.tier + 1))} · ${T('g_' + t.g)}</h3><div class="brk">${[0, 1, 2].map(r => `<div class="bc3"><small>${T('k_r' + r)}</small>${Array.from({ length: 8 >> r }, (_, i) => cell(t.br[r] && t.br[r][i], r, i)).join('')}</div>`).join('')}</div></div>
+      <button class="btn pri" data-go>▶ ${T('k_r' + t.r)}: ${T('k_playnow', { n: esc(nm(t.br[t.r][1])) })}</button><button class="btn sm" data-leave>${T('k_leave')}</button>`;
+    }
+    el.innerHTML = h; wireBack(el); $$('[data-tg]', el).forEach(b => b.onclick = () => { tg = b.dataset.tg; SFX.tap(); const y = el.scrollTop; render('tour'); el.scrollTop = y; }); $$('[data-t]', el).forEach(b => b.onclick = () => { SFX.tap(); tourNew(tg, +b.dataset.t); render('tour'); el.scrollTop = 0; });
+    const g = $('[data-go]', el); if (g) g.onclick = () => { SFX.tap(); tourPlay(); }; const l = $('[data-leave]', el); if (l) l.onclick = () => confirmBox(T('k_quit_t'), () => { M().tour = null; saveMeta(); render('tour'); });
+  };
+
+  /* ---------- after a frame of a career or tournament match ---------- */
+  function frame(cfg, who) {      // → { more } or the closing texts
+    const s = cfg.set; s.w[who]++; if (s.w[who] < s.need) return { more: true, title: T(who === 0 ? 'k_frame_w' : 'k_frame_l'), sc: s.w };
+    const win = who === 0, c = cfg.club; let title = T(win ? 'win' : 'lose'), extra = '', again = !win;
+    if (c.type === 'car') { if (win) { extra = earn(c.i === M().car ? carPay(c.i) : 10); if (c.i === M().car) { M().car++; if (M().car === CAR.length) { title = '🏆 ' + T('k_champ'); extra += `<p>${T('k_champ_d')}</p>`; if (!M().own.cue.includes(7)) M().own.cue.push(7); } else if (c.i % 3 === 2) extra += `<p>⭐ ${T('k_lg' + (lgOf(M().car) + 1))}</p>`; } } }
+    else { const t = M().tour, r = t.r; again = false; tourNext(win); if (win && t.st === 'cup') { title = CUP[t.tier] + ' ' + T('k_cup'); extra = earn(TPAY[t.tier]); } else if (win) extra = earn(15) + `<p>${T('k_r' + t.r)}</p>`; else extra = `<p>${T('k_out', { r: T('k_r' + r) })}</p>` + (r ? earn(10 * r * (t.tier + 1)) : ''); }
+    saveMeta(); return { title, extra, again, win, sc: s.need > 1 ? s.w : null };
+  }
+
+  /* ---------- trick shots ---------- */
+  RENDER.tricks = () => {
+    const el = $('#tricks'), L = CueTricks.LIST, d = M().tr, n = L.filter((t, i) => d[i + 1]).length;
+    el.innerHTML = backBar(T('k_tricks')) + `<p class="hint">${T('k_tricks_d')} · ${T('k_of', { a: n, b: L.length })}</p><div class="trl">${L.map((t, i) => { const s = d[i + 1] || 0, open = i < 3 || n >= i - 2; return `<button class="trk1 ${open ? '' : 'lock'}" data-i="${i + 1}">${mini(t)}<b>${open ? i + 1 + '. ' + T('k_t_' + t.idea) : '🔒'}</b><small>${open ? '★'.repeat(s) + '☆'.repeat(3 - s) : ''}</small></button>`; }).join('')}</div>`;
+    wireBack(el); $$('[data-i]', el).forEach(b => b.onclick = () => { if (b.classList.contains('lock')) { toast('🔒'); return; } SFX.tap(); Play.trick(+b.dataset.i); });
+  };
+  function mini(t) {      // the set-up as a tiny drawing
+    const col = ['#f4f1e8', '#f2c230', '#1f4fb8', '#d8322b', '#5a2a8c', '#ee7a1c'], P = [[0, 0], [1.27, -.02], [2.54, 0], [0, 1.27], [1.27, 1.29], [2.54, 1.27]];
+    return `<svg viewBox="-.12 -.12 2.78 1.51"><rect x="-.12" y="-.12" width="2.78" height="1.51" rx=".09" fill="#5d3519"/><rect width="2.54" height="1.27" fill="#1d8a55"/>${P.map(p => `<circle cx="${p[0]}" cy="${p[1]}" r=".065" fill="#050505"/>`).join('')}${t.need.zone ? `<circle cx="${t.need.zone[0]}" cy="${1.27 - t.need.zone[1]}" r="${t.need.zone[2]}" fill="none" stroke="#fff" stroke-width=".018"/>` : ''}${[t.cue].concat(t.balls).map((b, i) => `<circle cx="${b[0]}" cy="${1.27 - b[1]}" r=".046" fill="${col[i]}"/>${t.need.pot.includes(i) ? `<circle cx="${b[0]}" cy="${1.27 - b[1]}" r=".068" fill="none" stroke="#ffd257" stroke-width=".018"/>` : ''}`).join('')}</svg>`;
+  }
+  function trickDone(n, tries, demo) { const s = Math.min(demo ? 2 : 3, tries === 1 ? 3 : tries <= 4 ? 2 : 1), old = M().tr[n] || 0; if (s > old) M().tr[n] = s; saveMeta(); return { stars: s, extra: old ? '' : earn(20) }; }
+
+  /* ---------- practice ---------- */
+  const PR = [['open', '🎯'], ['p8', '🎱'], ['p9', '🟡'], ['snk', '🔴']];
+  RENDER.practice = () => {
+    const el = $('#practice'); el.innerHTML = backBar(T('k_prac')) + `<p class="hint">${T('k_prac_d')}</p>` + PR.map(([k, ic]) => `<button class="cm now" data-p="${k}"><span class="cup">${ic}</span><span class="ct"><b>${T('k_p_' + k)}</b><small>${T(k === 'open' ? 'k_p_open_d' : 'k_p_rack_d')}</small></span><span class="ce">▶</span></button>`).join('');
+    wireBack(el); $$('[data-p]', el).forEach(b => b.onclick = () => { SFX.tap(); Play.practice(b.dataset.p); });
+  };
+
+  /* ---------- shop ---------- */
+  let tab = 'cue';
+  const cueSvg = q => `<svg viewBox="0 0 300 30" preserveAspectRatio="none"><path d="M2 13.2 170 10.6V19.4L2 16.8z" fill="${q.s}"/><path d="M0 13.3h5v3.4H0z" fill="#3a78c8"/><path d="M170 10.5 296 8.6V21.4L170 19.5z" fill="${q.b}"/><path d="M172 15 230 9.8V20.2z" fill="${q.i[0]}"/><path d="M182 15 230 11.4V18.6z" fill="${q.i[1]}"/><path d="M198 15 230 13.4V16.6z" fill="${q.i[2]}"/><path d="M230 9.6 280 8.9V21.1L230 20.4z" fill="${q.w}"/><path d="M168 10.4h4v9.2h-4zM228 9.6h3v10.8h-3zM280 8.8h3v12.4h-3z" fill="${q.m}"/><path d="M4 13.9 296 10.6V11.6L4 14.3z" fill="#fff" opacity=".35"/></svg>`;
+  RENDER.shop = () => {
+    const el = $('#shop'), m = M(), items = tab === 'cue' ? CUES.map((q, i) => ({ id: i, p: q.p, n: T('k_q' + i), pic: `<div class="pcue">${cueSvg(q)}</div>`, on: m.cue === i })) : tab === 'felt' ? FELT.map((p, i) => ({ id: i, p, n: T('c_felt' + i), pic: `<div class="pfelt" style="--a:${CueView.FELTS[i][0]};--b:${CueView.FELTS[i][1]}"></div>`, on: +S.felt === i })) : ROOMS.map(([id, p]) => ({ id, p, n: T('k_rm_' + id), pic: `<img class="proom" src="art/room-${id}.webp" alt="">`, on: m.room === id }));
+    el.innerHTML = backBar(T('k_shop')) + `<div class="purse">${coin(m.coins)}</div><div class="seg" data-tab>${[['cue', 'k_cues'], ['felt', 'k_felts'], ['room', 'k_rooms']].map(([k, t]) => `<button data-v="${k}" class="${tab === k ? 'on' : ''}">${T(t)}</button>`).join('')}</div><p class="hint">${T('k_shop_d')}</p>
+    <div class="shopg ${tab}">${items.map(x => { const own = m.own[tab].includes(x.id); return `<button class="si ${x.on ? 'on' : ''} ${own ? 'own' : ''}" data-id="${x.id}">${x.pic}<b>${x.n}</b><small>${x.on ? '✔ ' + T('k_inuse') : own ? T('k_use') : x.p < 0 ? '🏆 ' + T('k_career_only') : coin(x.p)}</small></button>`; }).join('')}</div>`;
+    wireBack(el); $$('[data-tab] button', el).forEach(b => b.onclick = () => { tab = b.dataset.v; SFX.tap(); render('shop'); });
+    const use = x => { if (tab === 'cue') m.cue = x.id; else if (tab === 'felt') { S.felt = String(x.id); saveS(); } else m.room = x.id; saveMeta(); const y = el.scrollTop; render('shop'); el.scrollTop = y; };
+    $$('[data-id]', el).forEach(b => b.onclick = () => {
+      const x = items.find(q => String(q.id) === b.dataset.id); SFX.tap(); if (m.own[tab].includes(x.id)) { use(x); return; } if (x.p < 0) { toast('🏆 ' + T('k_career_only')); return; }
+      if (m.coins < x.p) { toast(T('k_need', { n: x.p - m.coins }), 3200); return; } confirmBox(T('k_buy_q', { n: x.n, p: x.p }), () => { if (m.coins < x.p) return; m.coins -= x.p; m.own[tab].push(x.id); SFX.win(); use(x); });
+    });
+  };
+
+  /* ---------- statistics: only matches against someone (computer or online) ---------- */
+  const rec = g => M().st[g] || (M().st[g] = { m: 0, w: 0, sh: 0, pt: 0, fl: 0, run: 0, brk: 0 });
+  function shot(run, R) {      // one shot of the player
+    const r = rec(run.kind), pot = !R.foul.length && (run.kind === 'c3' ? R.pts > 0 : run.kind === 'pb' ? R.pts > 0 : R.potted.length > 0); r.sh++; if (R.foul.length) r.fl++; if (pot) { r.pt++; run.myRun = (run.myRun || 0) + (run.kind === 'c3' || run.kind === 'pb' ? R.pts : R.potted.length); if (run.myRun > r.run) r.run = run.myRun; } else run.myRun = 0;
+    if (CueRules.isSnk(run.kind) && run.g.best) r.brk = Math.max(r.brk, run.g.best[R.who] || 0);
+  }
+  function result(run, win) { const r = rec(run.kind); r.m++; if (win) { r.w++; if (run.mode === 'cpu') M().lvw[run.botLvl]++; } saveMeta(); }
+  const pct = (a, b) => b ? Math.round(a / b * 100) + '%' : '0%';
+  function statsHtml() {
+    const st = M().st, G = GAME_IDS.filter(g => st[g] && st[g].m), t = { m: 0, w: 0, sh: 0, pt: 0, fl: 0, run: 0, brk: 0 }; G.forEach(g => { const r = st[g]; for (const k of ['m', 'w', 'sh', 'pt', 'fl']) t[k] += r[k]; t.run = Math.max(t.run, r.run); t.brk = Math.max(t.brk, r.brk); });
+    const b = (v, k) => `<div><b>${v}</b><span>${T(k)}</span></div>`; if (!t.m) return `<div class="card"><h3>📊 ${T('k_stats')}</h3><p class="hint" style="margin:0">${T('k_s_none')}</p></div>`;
+    return `<div class="card"><h3>📊 ${T('k_stats')}</h3><div class="stat3">${b(t.m, 'k_s_m')}${b(pct(t.w, t.m), 'k_s_w')}${b(pct(t.pt, t.sh), 'k_s_pot')}${b(t.run, 'k_s_run')}${b((t.fl / t.m).toFixed(1), 'k_s_foul')}${b(t.brk || '·', 'k_s_brk')}</div></div>
+    <div class="card"><h3>${T('k_s_lvl')}</h3><div class="rvs">${[1, 2, 3, 4].map(i => `<div>${avHTML(RIVAL[i])}<b>${M().lvw[i]}</b><span>${T('lv_' + ['', 'easy', 'normal', 'hard', 'expert'][i])}</span></div>`).join('')}</div><div class="stat3" style="margin-top:12px">${[0, 1, 2].map(i => `<div><b>${CUP[i]} ${M().cups[i]}</b><span>${T('k_t' + (i + 1))}</span></div>`).join('')}</div></div>
+    <div class="card"><table class="stt"><tr><th></th><th>${T('k_s_m')}</th><th>${T('k_s_w')}</th><th>${T('k_s_pot')}</th><th>${T('k_s_run')}</th></tr>${G.map(g => { const r = st[g]; return `<tr><td>${T('g_' + g)}</td><td>${r.m}</td><td>${pct(r.w, r.m)}</td><td>${pct(r.pt, r.sh)}</td><td>${r.run}</td></tr>`; }).join('')}</table></div>`;
+  }
+
+  /* ---------- home ---------- */
+  function homeHtml() {
+    const m = M(), c = m.car, L = lgOf(Math.min(c, CAR.length - 1)), nx = CAR[Math.min(c, CAR.length - 1)], on = m.tour && m.tour.st === 'on', td = CueTricks.LIST.filter((t, i) => m.tr[i + 1]).length;
+    return `<button class="carb" data-go="career">${avHTML(face(nx[0]))}<span class="ct"><b>${T('k_career')} · ${T('k_lg' + (L + 1))}</b><small>${c >= CAR.length ? '🏆 ' + T('k_champ') : T('h_vs', { n: esc(nm(nx[0])) }) + ' · ' + T('g_' + nx[1])}</small><i class="pbar"><i style="width:${c / CAR.length * 100}%"></i></i></span><span class="ce">${c}/${CAR.length}</span></button>
+    <div class="cgrid"><button data-go="tour"><i>🏆</i><b>${T('k_tour')}</b><small>${on ? T('k_r' + m.tour.r) : '&nbsp;'}</small></button><button data-go="tricks"><i>✨</i><b>${T('k_tricks')}</b><small>${td}/${CueTricks.LIST.length}</small></button><button data-go="practice"><i>🎯</i><b>${T('k_prac')}</b><small>&nbsp;</small></button><button data-go="shop"><i>🛍️</i><b>${T('k_shop')}</b><small>${coin(m.coins)}</small></button></div>`;
+  }
+  function wireHome(el) { $$('[data-go]', el).forEach(b => b.onclick = () => { SFX.tap(); show(b.dataset.go); render(b.dataset.go); }); }
+  const cpuPay = [0, 10, 20, 35, 55];
+  return { CUES, FELT, CAR, get data() { return M(); }, earn, coin, frame, trickDone, shot, result, statsHtml, homeHtml, wireHome, cpuPay, skin: () => CUES[M().cue] || CUES[0], room: () => M().room, ownFelts: () => M().own.felt.slice().sort(), tourNew, tourPlay, carPlay };
+})();
 
 </script>
 </body>
